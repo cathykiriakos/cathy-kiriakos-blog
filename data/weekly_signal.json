@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:28:40.529Z",
+  "generated_at": "2026-11-29T17:32:56.571Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 13
+      "item_count": 9
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 7
+      "item_count": 13
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 2
+      "item_count": 5
     }
   ],
   "institutional_signal": {
@@ -41,22 +41,24 @@
   "items": [
     {
       "rank": 1,
-      "title": "Anthropic CEO rejects AI governance, warns of looming job crisis and democratic peril",
-      "source": "Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-11-26-anthropic-ceo-rejects-ai-governance-job-crisis.html",
-      "summary": "Anthropic CEO Dario Amodei’s warning that AI will cause 20% unemployment and eliminate half of all entry-level white-collar jobs is not a prediction but a confession of the globalist and Big Tech agenda to deliberately obsolete the working class through machi…",
-      "published_date": "2026-11-26",
-      "relevance_score": 18,
+      "title": "UAE taps nine tech firms to train 80,000 government employees in agentic AI",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/uae-nine-tech-firms-agentic-ai-training/",
+      "summary": "UAE's AI training initiative could significantly enhance government efficiency and innovation, positioning the nation as a leader in AI governance.\nThe post UAE taps nine tech firms to train 80,000 government employees in agentic AI appeared first on Crypto B…",
+      "published_date": "2026-11-27",
+      "relevance_score": 16,
       "primary_pillar": "governance_as_code",
       "pillars": [
+        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "agentic",
         "ai governance",
         "governance"
       ],
-      "sentiment": "negative"
+      "sentiment": "positive"
     },
     {
       "rank": 2,
@@ -80,29 +82,113 @@
     },
     {
       "rank": 3,
-      "title": "Google Cloud Requires AI Agents to Access Workspace Through Approved Methods",
-      "source": "Infosecurity Magazine",
-      "url": "https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/",
-      "summary": "Google Cloud users will soon be required to use Workspace MCP servers or command line interface to connect AI agents to tools like Gmail, Google Drive or Docs",
-      "published_date": "2026-11-26",
-      "relevance_score": 12,
+      "title": "tenxyte-langchain 0.1.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/tenxyte-langchain/0.1.0/",
+      "summary": "LangChain/LangGraph connector for AIRS/1.0 — AI agent identity, delegation, and Human-in-the-Loop governance. Pure HTTP client, no dependency on the tenxyte package.",
+      "published_date": "2026-11-28",
+      "relevance_score": 14,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "governance",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 4,
+      "title": "tenxyte-langchain added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/tenxyte-langchain/",
+      "summary": "LangChain/LangGraph connector for AIRS/1.0 — AI agent identity, delegation, and Human-in-the-Loop governance. Pure HTTP client, no dependency on the tenxyte package.",
+      "published_date": "2026-11-28",
+      "relevance_score": 14,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "governance",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
+      "title": "Lawfare Archive: Cullen O’Keefe on \"Chips for Peace”—AI Supply Chain Governance",
+      "source": "Acast.com",
+      "url": "https://shows.acast.com/lawfare/episodes/lawfare-archive-cullen-okeefe-on-chips-for-peaceai-supply-ch",
+      "summary": "From July 26, 2024: Cullen O’Keefe, Research Director at the Institute for Law and AI, joins Kevin Frazier, Assistant Professor at St. Thomas University College of Law and a Tarbell Fellow at Lawfare, to discuss a novel AI governance framework. The two analyz…",
+      "published_date": "2026-11-28",
+      "relevance_score": 13,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "lelu-agent-auth-sdk 0.4.44",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.44/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "published_date": "2026-11-28",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "dnotifier 1.0.14",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/dnotifier/1.0.14/",
+      "summary": "Official Python SDK for DNotifier — AI agents, multi-agent workflows, RAG, and observability",
+      "published_date": "2026-11-28",
+      "relevance_score": 11,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "ai agent",
+        "multi-agent",
+        "RAG"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 4,
-      "title": "aegis-runtime 0.7.0",
+      "rank": 8,
+      "title": "lelu-agent-auth-sdk 0.4.43",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/aegis-runtime/0.7.0/",
-      "summary": "Zero-trust deterministic flight controller for AI agents: circuit breakers, state locks, human-in-the-loop approvals, policy-as-code, atomic rollbacks, and SHA-256 audit logs.",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.43/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
       "published_date": "2026-11-27",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
@@ -118,7 +204,45 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
+      "rank": 9,
+      "title": "clinicalguard 1.1.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/clinicalguard/1.1.0/",
+      "summary": "Constitutional AI governance for clinical decision support — Agents Assemble hackathon",
+      "published_date": "2026-11-28",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "coalex 1.52.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/coalex/1.52.0/",
+      "summary": "Coalex Python SDK for AI governance observability",
+      "published_date": "2026-11-27",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
       "title": "AI Is Taking Over Business. But Who Is Keeping It in Check?",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-is-taking-over-business-but-who-is-keeping-it-in-check/articleshow/136214230.cms",
@@ -137,126 +261,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
-      "title": "maigp 5.3.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/maigp/5.3.0/",
-      "summary": "Mediated AI Governance Protocol (MAIGP) — meta-package for complete AI governance stack",
-      "published_date": "2026-11-26",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 7,
-      "title": "maigp-client 5.10.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/maigp-client/5.10.0/",
-      "summary": "MAIGP (Mediated AI Governance Protocol) client — consent-based runtime AI governance",
-      "published_date": "2026-11-26",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 8,
-      "title": "recallix 0.2.6",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/recallix/0.2.6/",
-      "summary": "Python client and MCP server for Recallix, an LLM-free memory layer for AI agents",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "sloptotal-mcp 0.1.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/sloptotal-mcp/0.1.1/",
-      "summary": "MCP server for SlopTotal: let AI agents check whether a text or website is AI-generated",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 10,
-      "title": "bca-mcp 0.9.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/bca-mcp/0.9.0/",
-      "summary": "Blockchain Academics MCP server + `bca` CLI: crypto news, entity dossiers, market data, proprietary indicators, Stats on exchanges, vaults, yields and chains, and academy explainers for AI agents",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "sloptotal-mcp 0.1.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/sloptotal-mcp/0.1.0/",
-      "summary": "MCP server for SlopTotal: let AI agents check whether a text or website is AI-generated",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 12,
-      "title": "sloptotal-mcp added to PyPI",
+      "title": "deskhand 0.10.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/sloptotal-mcp/",
-      "summary": "MCP server for SlopTotal: let AI agents check whether a text or website is AI-generated",
-      "published_date": "2026-11-27",
+      "url": "https://pypi.org/project/deskhand/0.10.1/",
+      "summary": "MCP server that lets Claude Code and other AI agents use your KDE Plasma (Wayland) desktop safely, on your screen or on an invisible second desktop",
+      "published_date": "2026-11-28",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -271,11 +281,11 @@
     },
     {
       "rank": 13,
-      "title": "memory-v2-mcp added to PyPI",
+      "title": "legacy2mcp 0.6.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/memory-v2-mcp/",
-      "summary": "MCP server for Memory v2: local-first long-term memory for AI agents",
-      "published_date": "2026-11-27",
+      "url": "https://pypi.org/project/legacy2mcp/0.6.0/",
+      "summary": "OWASP legacy2mcp: understand any Python or JS/TS codebase and turn its business flows, SOAP/WSDL services, databases, and REST APIs into safe, typed, audit-logged MCP servers for AI agents.",
+      "published_date": "2026-11-28",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -290,88 +300,11 @@
     },
     {
       "rank": 14,
-      "title": "recallix 0.2.5",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/recallix/0.2.5/",
-      "summary": "Python client and MCP server for Recallix, an LLM-free memory layer for AI agents",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "android-ui-analyser added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/android-ui-analyser/",
-      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "android-ui-analyser 0.48.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/android-ui-analyser/0.48.0/",
-      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
-      "title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
-      "source": "Github.com",
-      "url": "https://github.com/fwilhe2/grind",
-      "summary": "I was frustrated with the LibreOffice UX for a long time, and since AI agents have arrived I finally could build an alternative that works well enough for me in my spare time. The feature set is intentionally limited, I'd be curious what people think of it.\n\n…",
-      "published_date": "2026-11-26",
-      "relevance_score": 9,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "UX"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 18,
-      "title": "SAA promotes responsible AI, women’s leadership in technology",
-      "source": "The Punch",
-      "url": "https://punchng.com/saa-promotes-responsible-ai-womens-leadership-in-technology/",
-      "summary": "South African Airways supported the fourth Uzemi Leadership Summit for Women in Technology in Lagos, promoting responsible AI and skills for young women.\n\nRead More: https://punchng.com/saa-promotes-responsible-ai-womens-leadership-in-technology/",
-      "published_date": "2026-11-27",
+      "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+      "summary": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the movement that helped create it.",
+      "published_date": "2026-11-28",
       "relevance_score": 8,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -379,17 +312,17 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "responsible ai"
+        "ai safety"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
-      "rank": 19,
-      "title": "What would happen if an AI agent interfered with a Canadian election?",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/politics/canadian-elections-artificial-intelligence-9.7436972",
-      "summary": "There are currently no provisions in Canada's electoral laws to address the prospect of AI agents acting without human direction trying to meddle in Canada's elections, says Canada's chief electoral officer.",
-      "published_date": "2026-11-26",
+      "rank": 15,
+      "title": "Google builds a synthetic version of internet called ‘Mirror Dimension’ to test its Chrome AI agents",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-builds-a-synthetic-version-of-internet-called-mirror-dimension-to-test-its-chrome-ai-agents/articleshow/136251294.cms",
+      "summary": "Google introduces the innovative 'Mirror Dimension', a specialized and secure online ecosystem designed for testing browsing agents. This unique environment equips AI agents with the ability to learn and thrive within a risk-free framework, utilizing simulate…",
+      "published_date": "2026-11-28",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -399,10 +332,28 @@
       "matched_keywords": [
         "ai agent"
       ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 16,
+      "title": "highflame 0.12.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/highflame/0.12.1/",
+      "summary": "Python SDK for Highflame AI guardrails",
+      "published_date": "2026-11-28",
+      "relevance_score": 7,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
       "sentiment": "neutral"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "title": "Laravel AI PII Redaction Guard",
       "source": "Github.com",
       "url": "https://github.com/warrenboswell/laravel-ai-guardrails",
@@ -416,6 +367,60 @@
       "institutional_signal": false,
       "matched_keywords": [
         "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "Raghuram Rajan Raises Corporate Governance Concerns At Nvidia",
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/business/raghuram-rajan-raises-corporate-governance-concerns-at-nvidia",
+      "summary": "Raghuram Rajan raised concerns over government intervention, inadequate oversight and debt-funded artificial intelligence investments, cautioning that excessive investor optimism, mounting systemic risks and potential cybersecurity threats could undermine the…",
+      "published_date": "2026-11-25",
+      "relevance_score": 7,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "governance"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 19,
+      "title": "Ex-RBI chief Raghuram Rajan sees Nvidia governance risk in Huang's return",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/ex-rbi-chief-raghuram-rajan-sees-nvidia-governance-risk-in-huang-s-return-126112400550_1.html",
+      "summary": "The former RBI governor questioned whether Nvidia would maintain checks and balances on Huang and investigate potential wrongdoing, while raising concerns over returns on debt-funded AI investment",
+      "published_date": "2026-11-24",
+      "relevance_score": 7,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "governance"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 20,
+      "title": "AI made self-hosting fun again | Hacker News",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50660180",
+      "summary": "This is so true! Previously with self-hosting you had a myriad of options with debatable quality, mixed UX, inconsistent performance, many security issues.With AI you can quickly build your entire ow…",
+      "published_date": "2026-11-28",
+      "relevance_score": 6,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "UX"
       ],
       "sentiment": "neutral"
     }
