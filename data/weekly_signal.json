@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:32:56.571Z",
+  "generated_at": "2026-11-29T21:05:23.969Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,13 +7,13 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 9
+      "item_count": 11
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 13
+      "item_count": 12
     },
     {
       "id": "human_centric_design",
@@ -145,10 +145,10 @@
     },
     {
       "rank": 6,
-      "title": "lelu-agent-auth-sdk 0.4.44",
+      "title": "aegis-runtime 1.0.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.44/",
-      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "url": "https://pypi.org/project/aegis-runtime/1.0.0/",
+      "summary": "Zero-trust deterministic flight controller for AI agents: circuit breakers, state locks, human-in-the-loop approvals, policy-as-code, atomic rollbacks, and SHA-256 audit logs.",
       "published_date": "2026-11-28",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
@@ -165,21 +165,21 @@
     },
     {
       "rank": 7,
-      "title": "dnotifier 1.0.14",
+      "title": "lelu-agent-auth-sdk 0.4.44",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/dnotifier/1.0.14/",
-      "summary": "Official Python SDK for DNotifier — AI agents, multi-agent workflows, RAG, and observability",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.44/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
       "published_date": "2026-11-28",
       "relevance_score": 11,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent",
-        "multi-agent",
-        "RAG"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
@@ -205,6 +205,25 @@
     },
     {
       "rank": 9,
+      "title": "pulumi-thoth 0.1.25",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/pulumi-thoth/0.1.25/",
+      "summary": "Pulumi provider for Aten Security Thoth AI governance control plane.",
+      "published_date": "2026-11-28",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
       "title": "clinicalguard 1.1.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/clinicalguard/1.1.0/",
@@ -223,7 +242,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "title": "coalex 1.52.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/coalex/1.52.0/",
@@ -242,30 +261,11 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 11,
-      "title": "AI Is Taking Over Business. But Who Is Keeping It in Check?",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-is-taking-over-business-but-who-is-keeping-it-in-check/articleshow/136214230.cms",
-      "summary": "With the surge in AI adoption, organizations across India are grappling with heightened risks of data breaches and poor decision-making. Effective AI governance has emerged as essential to safeguard enterprise value and brand integrity. Many businesses have i…",
-      "published_date": "2026-11-27",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 12,
-      "title": "deskhand 0.10.1",
+      "title": "concierge-graph 4.1.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/deskhand/0.10.1/",
-      "summary": "MCP server that lets Claude Code and other AI agents use your KDE Plasma (Wayland) desktop safely, on your screen or on an invisible second desktop",
+      "url": "https://pypi.org/project/concierge-graph/4.1.1/",
+      "summary": "Long-Term Memory (LTM) Palace for AI Agents — hybrid search, semantic graphs, and MCP tools for Cursor, Claude Desktop, and autonomous agents.",
       "published_date": "2026-11-28",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -281,10 +281,10 @@
     },
     {
       "rank": 13,
-      "title": "legacy2mcp 0.6.0",
+      "title": "estus 0.2.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/legacy2mcp/0.6.0/",
-      "summary": "OWASP legacy2mcp: understand any Python or JS/TS codebase and turn its business flows, SOAP/WSDL services, databases, and REST APIs into safe, typed, audit-logged MCP servers for AI agents.",
+      "url": "https://pypi.org/project/estus/0.2.0/",
+      "summary": "Stdio MCP server that gives AI agents structured, policy-gated Linux operations over your own SSH",
       "published_date": "2026-11-28",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -300,6 +300,62 @@
     },
     {
       "rank": 14,
+      "title": "free-music-library-mcp 0.4.4",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/free-music-library-mcp/0.4.4/",
+      "summary": "MCP server that gives AI agents a searchable catalog of the most extensive list of free, open-source, royalty-free music sources — Internet Archive, Wikimedia Commons, Jamendo, Freesound, and the full Incompetech catalog, every result with license + attributi…",
+      "published_date": "2026-11-28",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "wactorz 0.8.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/wactorz/0.8.1/",
+      "summary": "Actor-model multi-agent framework — spawn, coordinate and monitor AI agents at runtime",
+      "published_date": "2026-11-28",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "multi-agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
+      "title": "AI agents are coming for big business",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/055733f6d3c6a722",
+      "summary": "Security verification\nReviewing the security of your connection\nFor help please visit help.ft.com. We apologise for any inconvenience.\nThe following information can help our support team to resolve this issue.\n- Error code\n- CG000 / 403\n- Request ID\n- a61c19b…",
+      "published_date": "2026-11-28",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
       "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
       "source": "Fortune",
       "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
@@ -317,25 +373,7 @@
       "sentiment": "negative"
     },
     {
-      "rank": 15,
-      "title": "Google builds a synthetic version of internet called ‘Mirror Dimension’ to test its Chrome AI agents",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-builds-a-synthetic-version-of-internet-called-mirror-dimension-to-test-its-chrome-ai-agents/articleshow/136251294.cms",
-      "summary": "Google introduces the innovative 'Mirror Dimension', a specialized and secure online ecosystem designed for testing browsing agents. This unique environment equips AI agents with the ability to learn and thrive within a risk-free framework, utilizing simulate…",
-      "published_date": "2026-11-28",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 16,
+      "rank": 18,
       "title": "highflame 0.12.1",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/highflame/0.12.1/",
@@ -353,7 +391,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "title": "Laravel AI PII Redaction Guard",
       "source": "Github.com",
       "url": "https://github.com/warrenboswell/laravel-ai-guardrails",
@@ -371,7 +409,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "title": "Raghuram Rajan Raises Corporate Governance Concerns At Nvidia",
       "source": "Free Press Journal",
       "url": "https://www.freepressjournal.in/business/raghuram-rajan-raises-corporate-governance-concerns-at-nvidia",
@@ -387,42 +425,6 @@
         "governance"
       ],
       "sentiment": "negative"
-    },
-    {
-      "rank": 19,
-      "title": "Ex-RBI chief Raghuram Rajan sees Nvidia governance risk in Huang's return",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/ex-rbi-chief-raghuram-rajan-sees-nvidia-governance-risk-in-huang-s-return-126112400550_1.html",
-      "summary": "The former RBI governor questioned whether Nvidia would maintain checks and balances on Huang and investigate potential wrongdoing, while raising concerns over returns on debt-funded AI investment",
-      "published_date": "2026-11-24",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "governance"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 20,
-      "title": "AI made self-hosting fun again | Hacker News",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50660180",
-      "summary": "This is so true! Previously with self-hosting you had a myriad of options with debatable quality, mixed UX, inconsistent performance, many security issues.With AI you can quickly build your entire ow…",
-      "published_date": "2026-11-28",
-      "relevance_score": 6,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "UX"
-      ],
-      "sentiment": "neutral"
     }
   ]
 }
