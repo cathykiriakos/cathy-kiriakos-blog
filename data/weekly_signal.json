@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:05:23.969Z",
+  "generated_at": "2026-11-30T22:11:42.368Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 11
+      "item_count": 10
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 12
+      "item_count": 11
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 5
+      "item_count": 4
     }
   ],
   "institutional_signal": {
@@ -46,7 +46,7 @@
       "url": "https://cryptobriefing.com/uae-nine-tech-firms-agentic-ai-training/",
       "summary": "UAE's AI training initiative could significantly enhance government efficiency and innovation, positioning the nation as a leader in AI governance.\nThe post UAE taps nine tech firms to train 80,000 government employees in agentic AI appeared first on Crypto B…",
       "published_date": "2026-11-27",
-      "relevance_score": 16,
+      "relevance_score": 15,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "applied_ai",
@@ -62,70 +62,27 @@
     },
     {
       "rank": 2,
-      "title": "AI regulation ideas from hazardous industries",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/submission/17352593/ai-regulation-ideas-from-hazardous-industries",
-      "summary": "From the article by Palie Smart (Professor in Operations Management and Head of School Management, University of Bristol): \"[High reliability theory] provides a very different way of thinking about AI governance. Instead of asking simply, \"how do we regulate …",
-      "published_date": "2026-11-27",
-      "relevance_score": 16,
-      "primary_pillar": "governance_as_code",
+      "title": "rusticai-core 1.5.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/rusticai-core/1.5.1/",
+      "summary": "Rustic AI’s modular, agentic AI framework for building human-centered, multi-agent workflows",
+      "published_date": "2026-11-29",
+      "relevance_score": 13,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance",
-        "ai regulation"
+        "agentic",
+        "multi-agent",
+        "human-centered"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 3,
-      "title": "tenxyte-langchain 0.1.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/tenxyte-langchain/0.1.0/",
-      "summary": "LangChain/LangGraph connector for AIRS/1.0 — AI agent identity, delegation, and Human-in-the-Loop governance. Pure HTTP client, no dependency on the tenxyte package.",
-      "published_date": "2026-11-28",
-      "relevance_score": 14,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "governance",
-        "human-in-the-loop"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 4,
-      "title": "tenxyte-langchain added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/tenxyte-langchain/",
-      "summary": "LangChain/LangGraph connector for AIRS/1.0 — AI agent identity, delegation, and Human-in-the-Loop governance. Pure HTTP client, no dependency on the tenxyte package.",
-      "published_date": "2026-11-28",
-      "relevance_score": 14,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "governance",
-        "human-in-the-loop"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 5,
       "title": "Lawfare Archive: Cullen O’Keefe on \"Chips for Peace”—AI Supply Chain Governance",
       "source": "Acast.com",
       "url": "https://shows.acast.com/lawfare/episodes/lawfare-archive-cullen-okeefe-on-chips-for-peaceai-supply-ch",
@@ -144,7 +101,63 @@
       "sentiment": "neutral"
     },
     {
+      "rank": 4,
+      "title": "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails - CBS News",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186909089",
+      "summary": "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrailsCBS News Romney on AI, Huang scandal: ‘Smells of profit, corruption and perhaps worse’The Hill As US pushes to 'win' AI race, politicians and groups call for regul…",
+      "published_date": "2026-11-29",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 5,
+      "title": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+      "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
+      "published_date": "2026-11-29",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
+      "sentiment": "negative"
+    },
+    {
       "rank": 6,
+      "title": "praxo-core 0.12.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.12.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-11-29",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
       "title": "aegis-runtime 1.0.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/aegis-runtime/1.0.0/",
@@ -164,32 +177,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "lelu-agent-auth-sdk 0.4.44",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.44/",
       "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
       "published_date": "2026-11-28",
-      "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 8,
-      "title": "lelu-agent-auth-sdk 0.4.43",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.43/",
-      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
-      "published_date": "2026-11-27",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -243,30 +236,30 @@
     },
     {
       "rank": 11,
-      "title": "coalex 1.52.0",
+      "title": "dungscraper 0.7.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/coalex/1.52.0/",
-      "summary": "Coalex Python SDK for AI governance observability",
-      "published_date": "2026-11-27",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "url": "https://pypi.org/project/dungscraper/0.7.1/",
+      "summary": "Local-first web access for AI agents: scrape, crawl, search, research and extract. MCP server, REST API and CLI. No API key.",
+      "published_date": "2026-11-29",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 12,
-      "title": "concierge-graph 4.1.1",
+      "title": "FERS 0.2.40",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/concierge-graph/4.1.1/",
-      "summary": "Long-Term Memory (LTM) Palace for AI Agents — hybrid search, semantic graphs, and MCP tools for Cursor, Claude Desktop, and autonomous agents.",
-      "published_date": "2026-11-28",
+      "url": "https://pypi.org/project/fers/0.2.40/",
+      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
+      "published_date": "2026-11-29",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -281,11 +274,11 @@
     },
     {
       "rank": 13,
-      "title": "estus 0.2.0",
+      "title": "FERS 0.2.39",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/estus/0.2.0/",
-      "summary": "Stdio MCP server that gives AI agents structured, policy-gated Linux operations over your own SSH",
-      "published_date": "2026-11-28",
+      "url": "https://pypi.org/project/fers/0.2.39/",
+      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
+      "published_date": "2026-11-29",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -300,11 +293,11 @@
     },
     {
       "rank": 14,
-      "title": "free-music-library-mcp 0.4.4",
+      "title": "virtudoc 0.2.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/free-music-library-mcp/0.4.4/",
-      "summary": "MCP server that gives AI agents a searchable catalog of the most extensive list of free, open-source, royalty-free music sources — Internet Archive, Wikimedia Commons, Jamendo, Freesound, and the full Incompetech catalog, every result with license + attributi…",
-      "published_date": "2026-11-28",
+      "url": "https://pypi.org/project/virtudoc/0.2.1/",
+      "summary": "Local documentation server for AI agents (MCP, SQLite FTS5)",
+      "published_date": "2026-11-29",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -319,30 +312,30 @@
     },
     {
       "rank": 15,
-      "title": "wactorz 0.8.1",
+      "title": "coalex 1.52.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/wactorz/0.8.1/",
-      "summary": "Actor-model multi-agent framework — spawn, coordinate and monitor AI agents at runtime",
-      "published_date": "2026-11-28",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "url": "https://pypi.org/project/coalex/1.52.0/",
+      "summary": "Coalex Python SDK for AI governance observability",
+      "published_date": "2026-11-27",
+      "relevance_score": 9,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "multi-agent"
+        "ai governance",
+        "governance"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "AI agents are coming for big business",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/055733f6d3c6a722",
-      "summary": "Security verification\nReviewing the security of your connection\nFor help please visit help.ft.com. We apologise for any inconvenience.\nThe following information can help our support team to resolve this issue.\n- Error code\n- CG000 / 403\n- Request ID\n- a61c19b…",
-      "published_date": "2026-11-28",
+      "title": "India’s Scaler used AI agents to make about 650,000 call attempts in three months",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/",
+      "summary": "Sarvam reported about 200,000 unique learner interactions over three months and left the counting method unspecified.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "published_date": "2026-11-29",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -374,11 +367,11 @@
     },
     {
       "rank": 18,
-      "title": "highflame 0.12.1",
+      "title": "framework-py 0.1.0.dev42",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/highflame/0.12.1/",
-      "summary": "Python SDK for Highflame AI guardrails",
-      "published_date": "2026-11-28",
+      "url": "https://pypi.org/project/framework-py/0.1.0.dev42/",
+      "summary": "Structured data science projects: a data catalog, integrity tracking, caching, outputs, and AI guardrails",
+      "published_date": "2026-11-29",
       "relevance_score": 7,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -392,11 +385,11 @@
     },
     {
       "rank": 19,
-      "title": "Laravel AI PII Redaction Guard",
-      "source": "Github.com",
-      "url": "https://github.com/warrenboswell/laravel-ai-guardrails",
-      "summary": "Deterministic PHP guardrails for Laravel AI &amp; LLM workflows: redact outbound PII/secrets, sanitize prompt boundaries, audit invoice arithmetic, strip hallucinated database IDs, enforce catalog ...",
-      "published_date": "2026-11-27",
+      "title": "highflame 0.12.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/highflame/0.12.1/",
+      "summary": "Python SDK for Highflame AI guardrails",
+      "published_date": "2026-11-28",
       "relevance_score": 7,
       "primary_pillar": "governance_as_code",
       "pillars": [
