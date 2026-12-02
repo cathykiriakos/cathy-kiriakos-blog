@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:11:42.368Z",
+  "generated_at": "2026-12-02T06:42:44.865Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 10
+      "item_count": 11
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 11
+      "item_count": 8
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 4
+      "item_count": 3
     }
   ],
   "institutional_signal": {
@@ -41,33 +41,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "UAE taps nine tech firms to train 80,000 government employees in agentic AI",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/uae-nine-tech-firms-agentic-ai-training/",
-      "summary": "UAE's AI training initiative could significantly enhance government efficiency and innovation, positioning the nation as a leader in AI governance.\nThe post UAE taps nine tech firms to train 80,000 government employees in agentic AI appeared first on Crypto B…",
-      "published_date": "2026-11-27",
-      "relevance_score": 15,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 2,
-      "title": "rusticai-core 1.5.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/rusticai-core/1.5.1/",
-      "summary": "Rustic AI’s modular, agentic AI framework for building human-centered, multi-agent workflows",
-      "published_date": "2026-11-29",
-      "relevance_score": 13,
+      "title": "Show HN: Secure email infra for AI agents",
+      "source": "Blueping.dev",
+      "url": "https://blueping.dev/",
+      "summary": "Hey HN, I'm Vince, I'm building Blueping with some friends.The idea is simple: we want AI agents to be able to get email addresses / an email infrastructure without any human in the loop (if wanted) and at a (very!) affordable price.-> Agents can get an inbox…",
+      "published_date": "2026-11-30",
+      "relevance_score": 14,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai",
@@ -75,19 +54,18 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "multi-agent",
-        "human-centered"
+        "ai agent",
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 3,
-      "title": "Lawfare Archive: Cullen O’Keefe on \"Chips for Peace”—AI Supply Chain Governance",
-      "source": "Acast.com",
-      "url": "https://shows.acast.com/lawfare/episodes/lawfare-archive-cullen-okeefe-on-chips-for-peaceai-supply-ch",
-      "summary": "From July 26, 2024: Cullen O’Keefe, Research Director at the Institute for Law and AI, joins Kevin Frazier, Assistant Professor at St. Thomas University College of Law and a Tarbell Fellow at Lawfare, to discuss a novel AI governance framework. The two analyz…",
-      "published_date": "2026-11-28",
+      "rank": 2,
+      "title": "UK PM Burnham says he will publish letter from AI Security Institute",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/uk-pm-burnham-publish-ai-security-institute-letter/",
+      "summary": "Publishing the letter could influence global AI governance, highlighting risks and shaping international collaboration on AI safety.\nThe post UK PM Burnham says he will publish letter from AI Security Institute appeared first on Crypto Briefing.",
+      "published_date": "2026-11-30",
       "relevance_score": 13,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -96,17 +74,36 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai governance",
-        "governance"
+        "governance",
+        "ai safety"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 3,
+      "title": "Anthropic Prepares Post-Quantum Encryption Report as Dario Amodei Urges AI Guardrails",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/093e58882313426a",
+      "summary": "Anthropic plans to announce as soon as late Monday (Nov. 30) some findings around the security of post-quantum encryption, Reuters reported Monday, citing unnamed sources. There has been speculation for days that Anthropic has found a significant vulnerabilit…",
+      "published_date": "2026-11-30",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 4,
-      "title": "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails - CBS News",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186909089",
-      "summary": "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrailsCBS News Romney on AI, Huang scandal: ‘Smells of profit, corruption and perhaps worse’The Hill As US pushes to 'win' AI race, politicians and groups call for regul…",
-      "published_date": "2026-11-29",
+      "title": "Adding LLM Guardrails to a Multimodal Chatbot with Qwen3Guard",
+      "source": "Pyimagesearch.com",
+      "url": "https://pyimagesearch.com/2026/11/30/adding-llm-guardrails-to-a-multimodal-chatbot-with-qwen3guard/",
+      "summary": "Table of Contents Adding LLM Guardrails to a Multimodal Chatbot with Qwen3Guard Qwen3Guard Model Details Qwen3Guard-Gen vs. Qwen3Guard-Stream Training Data and Safety Labels Benchmarks for Prompt and Response Moderation Building a Gradio Multimodal Chatbot wi…",
+      "published_date": "2026-11-30",
       "relevance_score": 12,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -116,33 +113,15 @@
       "matched_keywords": [
         "guardrail"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 5,
-      "title": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
-      "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
-      "published_date": "2026-11-29",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 6,
-      "title": "praxo-core 0.12.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/praxo-core/0.12.0/",
-      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
-      "published_date": "2026-11-29",
+      "title": "One Attempt Isn’t Enough: Letting Coding Agents Try Again Changes the Leaderboard",
+      "source": "Databricks.com",
+      "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "summary": "* AI coding agents are useful but it can be hard to measure how useful.\r\n* The way that agentic coding performance is typically benchmarked measures performance after a single agent pass, whereas most real-world workflows involve a human in the loop providing…",
+      "published_date": "2026-11-30",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -151,191 +130,94 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
+        "agentic",
         "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "Secure innovation in financial services: Building lasting trust in the AI era",
+      "source": "Cisco.com",
+      "url": "https://blogs.cisco.com/networking/secure-innovation-in-financial-services-building-lasting-trust-in-the-ai-era",
+      "summary": "AI improves efficiency and relationships in finance but carries security and compliance risks. Learn how network visibility and built-in guardrails help mitigate these risks and preserve customer trust.",
+      "published_date": "2026-11-30",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail",
+        "compliance"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 7,
-      "title": "aegis-runtime 1.0.0",
+      "title": "waymark-browser 0.7.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/aegis-runtime/1.0.0/",
-      "summary": "Zero-trust deterministic flight controller for AI agents: circuit breakers, state locks, human-in-the-loop approvals, policy-as-code, atomic rollbacks, and SHA-256 audit logs.",
-      "published_date": "2026-11-28",
-      "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/waymark-browser/0.7.1/",
+      "summary": "CLI and stdio MCP bridge for Waymark, the open-source desktop browser shared by AI agents and humans.",
+      "published_date": "2026-12-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 8,
-      "title": "lelu-agent-auth-sdk 0.4.44",
+      "title": "pushpage-mcp 1.14.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.4.44/",
-      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
-      "published_date": "2026-11-28",
-      "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/pushpage-mcp/1.14.2/",
+      "summary": "MCP server for pushpage: let AI agents publish HTML as shareable URLs (connect with browser sign-in, or an API key for headless use).",
+      "published_date": "2026-12-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 9,
-      "title": "pulumi-thoth 0.1.25",
+      "title": "novus-rag 11.9.164",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/pulumi-thoth/0.1.25/",
-      "summary": "Pulumi provider for Aten Security Thoth AI governance control plane.",
-      "published_date": "2026-11-28",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "url": "https://pypi.org/project/novus-rag/11.9.164/",
+      "summary": "The brain and the memory for your AI agents: a structural map of your projects, served over MCP.",
+      "published_date": "2026-12-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 10,
-      "title": "clinicalguard 1.1.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/clinicalguard/1.1.0/",
-      "summary": "Constitutional AI governance for clinical decision support — Agents Assemble hackathon",
-      "published_date": "2026-11-28",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "dungscraper 0.7.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/dungscraper/0.7.1/",
-      "summary": "Local-first web access for AI agents: scrape, crawl, search, research and extract. MCP server, REST API and CLI. No API key.",
-      "published_date": "2026-11-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "FERS 0.2.40",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/fers/0.2.40/",
-      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
-      "published_date": "2026-11-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 13,
-      "title": "FERS 0.2.39",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/fers/0.2.39/",
-      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
-      "published_date": "2026-11-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "virtudoc 0.2.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/virtudoc/0.2.1/",
-      "summary": "Local documentation server for AI agents (MCP, SQLite FTS5)",
-      "published_date": "2026-11-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "coalex 1.52.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/coalex/1.52.0/",
-      "summary": "Coalex Python SDK for AI governance observability",
-      "published_date": "2026-11-27",
-      "relevance_score": 9,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "India’s Scaler used AI agents to make about 650,000 call attempts in three months",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/",
-      "summary": "Sarvam reported about 200,000 unique learner interactions over three months and left the counting method unspecified.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "published_date": "2026-11-29",
+      "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
+      "summary": "In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the…",
+      "published_date": "2026-12-01",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -348,12 +230,84 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 17,
-      "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
-      "summary": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the movement that helped create it.",
-      "published_date": "2026-11-28",
+      "rank": 11,
+      "title": "Amazon Web Services unveils all-in-one AWS Amplify instant AI app deployment, launches shared AI agent workspace Kiro Crew",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-web-services-unveils-all-in-one-aws-amplify-instant-ai-app-deployment-launches-shared-ai-agent-workspace-kiro-crew/articleshow/136316563.cms",
+      "summary": "Amazon Web Services has unveiled innovative tools designed to simplify the creation of AI-driven applications. With AWS Amplify, developers can now deploy their apps with a single command, which features managed hosting, backend services, and authentication c…",
+      "published_date": "2026-12-01",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "TSMC’s New AI Design Kit Tackles The Company’s 1.4nm Process’ Insanely Longer Development Cycle; Delivers Results With A 33% Timeline Reduction",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/tsmc-ai-design-kit-1-4nm-process-33-percent-timeline-reduction/",
+      "summary": "The 1.4nm (A14) technology might be progressing smoothly, but there’s an existing hurdle that’ll cause trouble for TSMC’s customers going forward, and that’s physical design complexity that increases as the lithography improves. With the 1.4nm process boastin…",
+      "published_date": "2026-12-01",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai design"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
+      "title": "David Sacks Disputes Anthropic CEO Dario Amodei's AI Regulation Claims",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/23cf876e8c243d03",
+      "summary": "David Sacks said Dario Amodei's assurances that Anthropic's AI rules target only frontier labs do not match the legislation it circulated.",
+      "published_date": "2026-12-01",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai regulation"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-ai-regulation-cleo-capital-lobbying/",
+      "summary": "Anthropic's push for AI regulation highlights the tension between genuine safety efforts and potential regulatory capture, impacting industry dynamics.\nThe post Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying appeared firs…",
+      "published_date": "2026-11-30",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai regulation"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "Anthropic CEO Recommends 60-Day AI Safety Wait, Company Adopts 14 Days",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-01-anthropic-ceo-amodei-recommends-ai-safety-wait.html",
+      "summary": "Anthropic CEO Dario Amodei has recommended a safety wait of 60 to 90 days for artificial intelligence (AI) models, but his company follows a shorter period of 14 days [1]. The period the company is implementing is shorter than the 60-to-90-day waiting time Am…",
+      "published_date": "2026-12-01",
       "relevance_score": 8,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -363,15 +317,15 @@
       "matched_keywords": [
         "ai safety"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
-      "rank": 18,
-      "title": "framework-py 0.1.0.dev42",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/framework-py/0.1.0.dev42/",
-      "summary": "Structured data science projects: a data catalog, integrity tracking, caching, outputs, and AI guardrails",
-      "published_date": "2026-11-29",
+      "rank": 16,
+      "title": "PM Burnham confirms a UK Prime Minister’s AI Taskforce",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/uk-cabinet-committee-ai-burnham/",
+      "summary": "Centralizing AI policy in the UK may accelerate AI integration but raises concerns about security, governance, and transitional gaps.\nThe post PM Burnham confirms a UK Prime Minister’s AI Taskforce appeared first on Crypto Briefing.",
+      "published_date": "2026-11-30",
       "relevance_score": 7,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -379,45 +333,82 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail"
+        "governance",
+        "ai policy"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 17,
+      "title": "agent-moss 0.17.48",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-moss/0.17.48/",
+      "summary": "Multi-layer security analysis engine for AI agents",
+      "published_date": "2026-12-01",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "AWS推3大開發新工具　強化AI代理協作與除錯",
+      "source": "Yahoo Entertainment",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b243f5-141c-492f-9a7f-01b388c95632",
+      "summary": "（中央社記者吳家豪拉斯維加斯30日電）亞馬遜網路服務（AWS）年度盛會re:Invent 2026今天在美國拉斯維加斯登場，晚間舉行的開發者主題演講鎖定人工智慧代理（AI Agents）協作與程式碼除錯痛點，宣布推出新版開發平台AWS Amplify、團隊協作功能Shared Kiro Crew，以及結合大型語言模型與自動推理技術的除錯工具Project C2。",
+      "published_date": "2026-12-01",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "highflame 0.12.1",
+      "title": "mindroom 2026.12.10",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/highflame/0.12.1/",
-      "summary": "Python SDK for Highflame AI guardrails",
-      "published_date": "2026-11-28",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
+      "url": "https://pypi.org/project/mindroom/2026.12.10/",
+      "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
+      "published_date": "2026-12-01",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail"
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "Raghuram Rajan Raises Corporate Governance Concerns At Nvidia",
-      "source": "Free Press Journal",
-      "url": "https://www.freepressjournal.in/business/raghuram-rajan-raises-corporate-governance-concerns-at-nvidia",
-      "summary": "Raghuram Rajan raised concerns over government intervention, inadequate oversight and debt-funded artificial intelligence investments, cautioning that excessive investor optimism, mounting systemic risks and potential cybersecurity threats could undermine the…",
-      "published_date": "2026-11-25",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
+      "title": "acquaint 0.0.38",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/acquaint/0.0.38/",
+      "summary": "People, and what they are involved in, for AI agents: who someone is, how to reach them, how to read them, how to write to them.",
+      "published_date": "2026-12-01",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "governance"
+        "ai agent"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     }
   ]
 }
