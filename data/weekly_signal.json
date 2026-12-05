@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:50:53.093Z",
+  "generated_at": "2026-12-05T17:53:03.139Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 13
+      "item_count": 10
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 8
+      "item_count": 11
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 2
+      "item_count": 3
     }
   ],
   "institutional_signal": {
@@ -41,12 +41,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "Corporate AI Governance: IVADO Outlines Recommendations for Decision-Making Bodies",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/08d2537641f3927c",
-      "summary": "MONTREAL, Dec. 3, 2026 /CNW/ -- Artificial intelligence (AI) is now embedded in core business operations. Yet, in many Canadian firms, employees are",
-      "published_date": "2026-12-03",
-      "relevance_score": 18,
+      "title": "Bitdefender AI Governance, Risk, and Compliance Advisory",
+      "source": "Bitdefender.com",
+      "url": "https://www.bitdefender.com/en-mt/business/services/cybersecurity-advisories/AI-Governance-Risk-and-Compliance-Advisory",
+      "summary": "Bitdefender AI Governance, Risk, and Compliance Advisory helps organizations adopt AI securely and responsibly with a structured, risk-based approach.",
+      "published_date": "2026-12-04",
+      "relevance_score": 24,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -54,57 +54,18 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai governance",
-        "governance"
+        "governance",
+        "compliance"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
       "rank": 2,
-      "title": "A data-driven approach to AI governance",
-      "source": "Databricks.com",
-      "url": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
-      "summary": "AI is now a resource every company has to manage, much like compute or energy. The difference is how quickly it has arrived. Coding agents have spread across engineering teams in a matter of months, and many enterprise AI cost graphs now look like hockey stic…",
-      "published_date": "2026-12-03",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 3,
-      "title": "django-reststroke 0.1.0a4",
+      "title": "agent-cost-guard 0.7.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/django-reststroke/0.1.0a4/",
-      "summary": "Human-in-the-loop approval for the tool calls of AI agents, in Django: an MCP gateway asks your Django project about each call, a rule or a person accepts or refuses it before it reaches its tool, and an append-only audit log keeps every decision.",
-      "published_date": "2026-12-03",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "human-in-the-loop"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 4,
-      "title": "agent-cost-guard 0.7.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agent-cost-guard/0.7.0/",
+      "url": "https://pypi.org/project/agent-cost-guard/0.7.2/",
       "summary": "Zero-dependency Python circuit breaker, preventive FinOps ledger, and MCP security guardrails for AI agents",
-      "published_date": "2026-12-03",
+      "published_date": "2026-12-04",
       "relevance_score": 14,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -120,7 +81,103 @@
       "sentiment": "neutral"
     },
     {
+      "rank": 3,
+      "title": "King Charles unveiling 'human-centered' AI principles with tech giants",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
+      "summary": "LONDON, Dec 4 : King Charles brought together some of the world's biggest technology companies on Friday to lay out principles for the development of artificial intelligence, placing human responsibility and accountability at the centre of its future.The fram…",
+      "published_date": "2026-12-04",
+      "relevance_score": 12,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-centered"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 4,
+      "title": "ww-agentic-workflows 1.0.0b31",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ww-agentic-workflows/1.0.0b31/",
+      "summary": "A local-first, resumable workflow CLI for people and AI agents.",
+      "published_date": "2026-12-04",
+      "relevance_score": 11,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
       "rank": 5,
+      "title": "AI safety: King Charles III brings tech leaders together to address risks",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/ai-safety-king-charles-iii-brings-tech-leaders-together-to-address-risks/articleshow/136449324.cms",
+      "summary": "King Charles III welcomed leaders from top tech firms like Google DeepMind and OpenAI to Buckingham Palace for an important discussion on responsible AI principles. British Prime Minister Andy Burnham stressed the immediate need for global regulations as AI t…",
+      "published_date": "2026-12-04",
+      "relevance_score": 11,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "responsible ai",
+        "ai safety"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 6,
+      "title": "praxo-core 0.14.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.14.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-12-04",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "Supabase rebuilds its backend for agent-native governance",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
+      "summary": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, which makes agent-native governance a security priority. Emplo…",
+      "published_date": "2026-12-03",
+      "relevance_score": 11,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
       "title": "pushary 2.7.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pushary/2.7.0/",
@@ -140,26 +197,120 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
-      "title": "Salesforce gives AI agents identities of their own and a collective memory",
-      "source": "SiliconANGLE News",
-      "url": "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/",
-      "summary": "Salesforce Inc. today announced two new core updates to its agentic artificial intelligence infrastructure: Agent Identity and Agent Memory, which add AI agent identity and memory capabilities to enhance enterprise control over what agents can do and how they…",
-      "published_date": "2026-12-03",
-      "relevance_score": 11,
+      "rank": 9,
+      "title": "Freelock Blog: Bring Your Own AI: Connecting Claude to Drupal Over MCP",
+      "source": "Freelock.com",
+      "url": "https://www.freelock.com/advent/2026/4-bring-your-own-ai-connecting-claude-drupal-over-mcp",
+      "summary": "Bring Your Own AI: Connecting Claude to Drupal Over MCP\n\n \n \n \n \n Image\r\n\n \n\n\n\r\n\n \r\n\n\n \r\n\n\n Anonymous (not verified)\nFri, 12/04/2026 - 09:00\n\n\n \n Door image\r\n\n \n\n\n\r\n\n \n\n Spare key\n \n An AI assembled a 100-component Drupal page for us in minutes. Here's how we…",
+      "published_date": "2026-12-04",
+      "relevance_score": 10,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "ai agent"
+        "MCP"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
+      "rank": 10,
+      "title": "sengol 2.0.1a51",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sengol/2.0.1a51/",
+      "summary": "Sengol AI governance SDK",
+      "published_date": "2026-12-04",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "aiwarden-sdk 0.2.4",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/aiwarden-sdk/0.2.4/",
+      "summary": "Official Python client for aiwarden — AI governance, threat detection, and agent oversight",
+      "published_date": "2026-12-04",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 12,
+      "title": "aiwarden-sdk 0.2.3",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/aiwarden-sdk/0.2.3/",
+      "summary": "Official Python client for aiwarden — AI governance, threat detection, and agent oversight",
+      "published_date": "2026-12-04",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 13,
+      "title": "coalex 1.54.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/coalex/1.54.0/",
+      "summary": "Coalex Python SDK for AI governance observability",
+      "published_date": "2026-12-03",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "sengol 2.0.1a50",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sengol/2.0.1a50/",
+      "summary": "Sengol AI governance SDK",
+      "published_date": "2026-12-03",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
       "title": "aiwarden-sdk 0.2.2",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/aiwarden-sdk/0.2.2/",
@@ -178,217 +329,88 @@
       "sentiment": "negative"
     },
     {
-      "rank": 8,
-      "title": "cognitivfusion added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/cognitivfusion/",
-      "summary": "Zero-dependency Python SDK for the CognitivFusion HR AI Governance API.",
-      "published_date": "2026-12-03",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "cognitivfusion 0.2.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/cognitivfusion/0.2.0/",
-      "summary": "Zero-dependency Python SDK for the CognitivFusion HR AI Governance API.",
-      "published_date": "2026-12-03",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 10,
-      "title": "kicad-splitplane-mcp 0.8.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/kicad-splitplane-mcp/0.8.0/",
-      "summary": "MCP server for kicad-splitplane: lets AI agents split KiCad power planes",
-      "published_date": "2026-12-03",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "recallic 0.3.5",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/recallic/0.3.5/",
-      "summary": "Python client and MCP server for Recallic, an LLM-free memory layer for AI agents",
-      "published_date": "2026-12-03",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "hol-guard 3.62.0a44",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.62.0a44/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
-      "published_date": "2026-12-03",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 13,
-      "title": "spice-tools 0.0.4",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/spice-tools/0.0.4/",
-      "summary": "Publish the apps you build with AI agents. The CLI and MCP server for spice.tools.",
-      "published_date": "2026-12-03",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "eniyan 0.13.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/eniyan/0.13.1/",
-      "summary": "Eniyan SDK — govern your AI agents wherever they run: identity, scoped authority, JIT windows, run telemetry, and governed MCP gates for local files, web access, and web transactions.",
-      "published_date": "2026-12-03",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "The AI Agent That Clicked “Approve” While You Slept",
-      "source": "Bitrebels.com",
-      "url": "https://bitrebels.com/technology/the-ai-agent-that-clicked-approve-while-you-slept/",
-      "summary": "An AI browser agent receives a simple assignment: finish an online purchase before morning. While its user sleeps, it navigates several pages, signs into an account, and completes the transaction. The activity may leave behind timestamps, browser records, and…",
-      "published_date": "2026-12-03",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 16,
-      "title": "Beyond the semantic model: composable metrics for AI agents",
-      "source": "Databricks.com",
-      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-      "summary": "* AI agents increasingly need to answer questions across independently governed business metrics, without data modelers having to anticipate every combination of metrics, dimensions, and filters in advance.\r\n* We're introducing two new capabilities in Unity C…",
-      "published_date": "2026-12-03",
-      "relevance_score": 8,
+      "title": "rosh-mcp 0.4.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/rosh-mcp/0.4.0/",
+      "summary": "MCP server for Rosh: AI agents build live 3D rooms in Rosh (no rendering needed), and compile and publish Rosh programs",
+      "published_date": "2026-12-04",
+      "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "MCP",
         "ai agent"
       ],
-      "sentiment": "positive"
+      "sentiment": "neutral"
     },
     {
       "rank": 17,
-      "title": "Cloudflare's CEO Says AI Agents Will Outnumber Humans 1,000 to 1. Here's What That Could Mean for the Stock",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/a3d1a7fa5d0ec023",
-      "summary": "Cloudflare (NYSE:NET) CEO and co-founder Matthew Prince thinks AI agents will soon swamp people online. On the Nov. 5 earnings call, he repeated an earlier forecast that agents would outnumber humans 1,000 to 1 within five years. He also said he would now tak…",
-      "published_date": "2026-12-03",
-      "relevance_score": 8,
+      "title": "scenesonar-mcp 0.2.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/scenesonar-mcp/0.2.1/",
+      "summary": "SceneSonar MCP - geometry telemetry for AI agents in Unity and Blender",
+      "published_date": "2026-12-04",
+      "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "MCP",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 18,
-      "title": "How Fortune 500 software giant Intuit rebuilt jobs around AI agents—and moved past a standoff",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/2c10ccbb21bb86fe",
-      "summary": "Some of the best software engineers at Intuit sent their boss the same message early this year.\n“I had some of the best software engineers I have send me messages and say, listen, my entire identity is associated with writing code. And so if I start working t…",
-      "published_date": "2026-12-03",
-      "relevance_score": 8,
+      "title": "interloper-mcp 0.150.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/interloper-mcp/0.150.0/",
+      "summary": "Interloper MCP server, platform access for AI agents",
+      "published_date": "2026-12-04",
+      "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "MCP",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "Rethinking governance for AI at scale",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational co…",
-      "published_date": "2026-12-03",
+      "title": "hol-guard 3.62.0a54",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/hol-guard/3.62.0a54/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-04",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 20,
+      "title": "Nvidia’s leadership turmoil reveals the urgent need for better big tech governance",
+      "source": "The Conversation Africa",
+      "url": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
+      "summary": "The AI economy is too important to be run as a collection of fiefdoms.",
+      "published_date": "2026-12-04",
       "relevance_score": 8,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -397,24 +419,6 @@
       "institutional_signal": false,
       "matched_keywords": [
         "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 20,
-      "title": "AI Safety Can’t Wait for Washington and Beijing to Get Along",
-      "source": "Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/",
-      "summary": "Labs may find a path to cooperation that governments cannot.",
-      "published_date": "2026-12-03",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai safety"
       ],
       "sentiment": "neutral"
     }
