@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:46:20.724Z",
+  "generated_at": "2026-12-06T21:01:58.928Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 14
+      "item_count": 12
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 9
+      "item_count": 10
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 3
+      "item_count": 4
     }
   ],
   "institutional_signal": {
@@ -61,6 +61,25 @@
     },
     {
       "rank": 2,
+      "title": "Exclusive — Wynton Hall Warns Democrats Plan to Expand Nvidia Hearings to Advance Global AI Governance ‘Power Grab’",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/politics/2026/12/05/exclusive-wynton-hall-warns-democrats-plan-to-expand-nvidia-hearings-to-advance-global-ai-governance-power-grab/",
+      "summary": "Breitbart News Social Media Director and New York Times bestselling author Wynton Hall joined Breitbart News Saturday to discuss the bipartisan congressional scrutiny of Nvidia CEO Jensen Huang, the national security risks associated with China gaining access…",
+      "published_date": "2026-12-05",
+      "relevance_score": 18,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 3,
       "title": "What Chairing the Space Force Association Taught Me About AI Governance That Most Boardrooms Miss",
       "source": "Biztoc.com",
       "url": "https://biztoc.com/x/fc2c893470b66e6c",
@@ -79,7 +98,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "omniguard added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/omniguard/",
@@ -100,7 +119,45 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "nextcloud-mcp-server 0.246.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nextcloud-mcp-server/0.246.1/",
+      "summary": "Model Context Protocol (MCP) server for Nextcloud integration - enables AI assistants to interact with Nextcloud data",
+      "published_date": "2026-12-05",
+      "relevance_score": 12,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "nextcloud-mcp-server 0.246.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nextcloud-mcp-server/0.246.0/",
+      "summary": "Model Context Protocol (MCP) server for Nextcloud integration - enables AI assistants to interact with Nextcloud data",
+      "published_date": "2026-12-05",
+      "relevance_score": 12,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
       "title": "regulated-ai-governance 0.48.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/regulated-ai-governance/0.48.0/",
@@ -120,26 +177,27 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
-      "title": "AI safety: King Charles III brings tech leaders together to address risks",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/us/ai-safety-king-charles-iii-brings-tech-leaders-together-to-address-risks/articleshow/136449324.cms",
-      "summary": "King Charles III welcomed leaders from top tech firms like Google DeepMind and OpenAI to Buckingham Palace for an important discussion on responsible AI principles. British Prime Minister Andy Burnham stressed the immediate need for global regulations as AI t…",
-      "published_date": "2026-12-04",
+      "rank": 8,
+      "title": "lelu-agent-auth-sdk 0.5.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.1/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "published_date": "2026-12-05",
       "relevance_score": 11,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "governance_as_code"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "responsible ai",
-        "ai safety"
+        "ai agent",
+        "human-in-the-loop"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "pushary 2.9.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pushary/2.9.0/",
@@ -159,7 +217,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "praxo-core 0.15.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/praxo-core/0.15.0/",
@@ -179,7 +237,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
+      "rank": 11,
       "title": "pushary 2.8.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pushary/2.8.0/",
@@ -199,7 +257,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 9,
+      "rank": 12,
       "title": "sengol 2.0.1a54",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/sengol/2.0.1a54/",
@@ -218,7 +276,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "title": "sengol 2.0.1a52",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/sengol/2.0.1a52/",
@@ -237,68 +295,11 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 11,
-      "title": "janction-render 0.4.356",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/janction-render/0.4.356/",
-      "summary": "Cloud GPU rendering for Blender scenes and 3D models (GLB, FBX, USD, OBJ, STL), built for AI agents: MCP server (remote + stdio), HTTP API and CLI. Product shots, 360-degree turntables, animations and stills; preview in seconds with a critic; no local Blender…",
-      "published_date": "2026-12-05",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "nodepal-mcp 0.8.4",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/nodepal-mcp/0.8.4/",
-      "summary": "MCP server that lets AI agents manage NodePal Minecraft servers through the portal API",
-      "published_date": "2026-12-05",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 13,
-      "title": "janction-render 0.4.355",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/janction-render/0.4.355/",
-      "summary": "Cloud GPU rendering for Blender scenes and 3D models (GLB, FBX, USD, OBJ, STL), built for AI agents: MCP server (remote + stdio), HTTP API and CLI. Product shots, 360-degree turntables, animations and stills; preview in seconds with a critic; no local Blender…",
-      "published_date": "2026-12-05",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 14,
-      "title": "ingatan added to PyPI",
+      "title": "filtrix-mcp 0.9.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/ingatan/",
-      "summary": "Local-first shared memory for AI agents, served over MCP.",
+      "url": "https://pypi.org/project/filtrix-mcp/0.9.1/",
+      "summary": "MCP server for FILTRIX: historical trading pattern statistics for AI agents",
       "published_date": "2026-12-05",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -314,98 +315,25 @@
     },
     {
       "rank": 15,
-      "title": "Freelock Blog: Our Biggest Security Risk Is Me (and My AI Agent)",
-      "source": "Freelock.com",
-      "url": "https://www.freelock.com/advent/2026/5-our-biggest-security-risk-me-and-my-ai-agent",
-      "summary": "Our Biggest Security Risk Is Me (and My AI Agent)\n\n \n \n \n \n Image\r\n\n \n\n\n\r\n\n \r\n\n\n \r\n\n\n Anonymous (not verified)\nSat, 12/05/2026 - 09:00\n\n\n \n Door image\r\n\n \n\n\n\r\n\n \n\n Keyring\n \n Password managers and two-factor are the easy part. When an AI assistant works on yo…",
+      "title": "framx 0.4.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/framx/0.4.0/",
+      "summary": "An editing bench for AI agents: a local word-timed index, contact sheets, music analysis, exact timeline rendering, sound and caption checks, and an app, as an MCP server and a CLI (macOS on Apple silicon)",
       "published_date": "2026-12-05",
-      "relevance_score": 8,
+      "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "MCP",
         "ai agent"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "F5’s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/8e5d18d65e5fa308",
-      "summary": "F5’s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards\nOn Thursday, December 3, 2026, F5 (NASDAQ:FFIV | FFIV Price Prediction) agreed to buy Zenity. Zenity is a private Tel Aviv company that secures and governs AI agents, which are software pro…",
-      "published_date": "2026-12-05",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
-      "title": "mendari 0.3.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/mendari/0.3.0/",
-      "summary": "Open-source governance and evaluation for healthcare AI agents: policy, human review, audit and published evaluations.",
-      "published_date": "2026-12-05",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 18,
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/912f4bf40027ee3f",
-      "summary": "AI has brought new life to different kinds of gadgets all around the world. We have seen new form factors and features with the Rabbit R1, the Humane Pin, the Plaud AI notetaker, Friend pendant, the OpenAI agent controller, and Sandbar’s Stream ring. A lot of…",
-      "published_date": "2026-12-05",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 19,
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips | TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "summary": "Pebble’s $75 ring puts AI agents at your fingertips | TechCrunchtechcrunch.com",
-      "published_date": "2026-12-05",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 20,
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
       "source": "Biztoc.com",
       "url": "https://biztoc.com/x/e8a09f358db88016",
@@ -421,6 +349,78 @@
         "ai regulation"
       ],
       "sentiment": "negative"
+    },
+    {
+      "rank": 17,
+      "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+      "source": "Nextgov",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+      "summary": "Rep. Don Beyer, D-Va., told Nextgov/FCW that the draft measure also aims “to make sure that there is liability for the [frontier] developers if there's something they could reasonably enforce.”",
+      "published_date": "2026-12-04",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai safety"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "Nvidia’s leadership turmoil reveals the urgent need for better big tech governance",
+      "source": "The Conversation Africa",
+      "url": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
+      "summary": "The AI economy is too important to be run as a collection of fiefdoms.",
+      "published_date": "2026-12-04",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 19,
+      "title": "Oracle AI World 2026: Oracle Gives AI Agents The Business Context To Act.",
+      "source": "Forrester.com",
+      "url": "https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/",
+      "summary": "AI agents can access databases, documents, applications, and APIs. Just because an agent has access, does not mean the agent has understanding. To reason and act reliably, an agent must understand what business terms mean, how entities relate, which metric de…",
+      "published_date": "2026-12-04",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 20,
+      "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
+      "summary": "As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it operates. AI deployment will be a key element in that strategy, ac…",
+      "published_date": "2026-12-04",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "positive"
     }
   ]
 }
