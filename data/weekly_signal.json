@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:01:58.928Z",
+  "generated_at": "2026-12-07T22:40:41.198Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -19,7 +19,7 @@
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 4
+      "item_count": 6
     }
   ],
   "institutional_signal": {
@@ -41,26 +41,6 @@
   "items": [
     {
       "rank": 1,
-      "title": "Bitdefender AI Governance, Risk, and Compliance Advisory",
-      "source": "Bitdefender.com",
-      "url": "https://www.bitdefender.com/en-ae/business/services/cybersecurity-advisories/AI-Governance-Risk-and-Compliance-Advisory",
-      "summary": "Bitdefender AI Governance, Risk, and Compliance Advisory helps organizations adopt AI securely and responsibly with a structured, risk-based approach.",
-      "published_date": "2026-12-04",
-      "relevance_score": 24,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance",
-        "compliance"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 2,
       "title": "Exclusive — Wynton Hall Warns Democrats Plan to Expand Nvidia Hearings to Advance Global AI Governance ‘Power Grab’",
       "source": "Breitbart News",
       "url": "https://www.breitbart.com/politics/2026/12/05/exclusive-wynton-hall-warns-democrats-plan-to-expand-nvidia-hearings-to-advance-global-ai-governance-power-grab/",
@@ -79,13 +59,13 @@
       "sentiment": "positive"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "What Chairing the Space Force Association Taught Me About AI Governance That Most Boardrooms Miss",
       "source": "Biztoc.com",
       "url": "https://biztoc.com/x/fc2c893470b66e6c",
       "summary": "Boards can speed up AI adoption without losing control by assigning clear owners, cutting committee bottlenecks and building oversight into their systems.",
       "published_date": "2026-12-04",
-      "relevance_score": 18,
+      "relevance_score": 17,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -94,6 +74,26 @@
       "matched_keywords": [
         "ai governance",
         "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 3,
+      "title": "strava-mcp-server-hnrx 2.1.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/strava-mcp-server-hnrx/2.1.0/",
+      "summary": "A Model Context Protocol (MCP) server that exposes the Strava API v3 as tools, resources, and prompts for AI agents.",
+      "published_date": "2026-12-06",
+      "relevance_score": 15,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
@@ -120,44 +120,6 @@
     },
     {
       "rank": 5,
-      "title": "nextcloud-mcp-server 0.246.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/nextcloud-mcp-server/0.246.1/",
-      "summary": "Model Context Protocol (MCP) server for Nextcloud integration - enables AI assistants to interact with Nextcloud data",
-      "published_date": "2026-12-05",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
-      "title": "nextcloud-mcp-server 0.246.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/nextcloud-mcp-server/0.246.0/",
-      "summary": "Model Context Protocol (MCP) server for Nextcloud integration - enables AI assistants to interact with Nextcloud data",
-      "published_date": "2026-12-05",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 7,
       "title": "regulated-ai-governance 0.48.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/regulated-ai-governance/0.48.0/",
@@ -177,7 +139,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "lelu-agent-auth-sdk 0.5.1",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.1/",
@@ -197,7 +159,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "pushary 2.9.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pushary/2.9.0/",
@@ -217,7 +179,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "praxo-core 0.15.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/praxo-core/0.15.0/",
@@ -237,7 +199,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "title": "pushary 2.8.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pushary/2.8.0/",
@@ -257,7 +219,65 @@
       "sentiment": "neutral"
     },
     {
+      "rank": 10,
+      "title": "tollgate-litellm 0.6.3",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/tollgate-litellm/0.6.3/",
+      "summary": "Taint tracking + tool-call policy for AI agents, as a LiteLLM guardrail. Blocks tool-poisoning and prompt-injection exfiltration.",
+      "published_date": "2026-12-06",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "aigp-mcp 1.1.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/aigp-mcp/1.1.1/",
+      "summary": "Renamed: this package is now maigp-mcp (Mediated AI Governance Protocol). Installing aigp-mcp installs maigp-mcp; import maigp_mcp (aigp_mcp still works with a deprecation warning until the next major version).",
+      "published_date": "2026-12-06",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "negative"
+    },
+    {
       "rank": 12,
+      "title": "sengol 2.0.1a55",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sengol/2.0.1a55/",
+      "summary": "Sengol AI governance SDK",
+      "published_date": "2026-12-05",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
       "title": "sengol 2.0.1a54",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/sengol/2.0.1a54/",
@@ -276,31 +296,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 13,
-      "title": "sengol 2.0.1a52",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a52/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-04",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 14,
-      "title": "filtrix-mcp 0.9.1",
+      "title": "hol-guard 3.62.0a71",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/filtrix-mcp/0.9.1/",
-      "summary": "MCP server for FILTRIX: historical trading pattern statistics for AI agents",
-      "published_date": "2026-12-05",
+      "url": "https://pypi.org/project/hol-guard/3.62.0a71/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-06",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -315,11 +316,11 @@
     },
     {
       "rank": 15,
-      "title": "framx 0.4.0",
+      "title": "aimart-parquet 0.4.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/framx/0.4.0/",
-      "summary": "An editing bench for AI agents: a local word-timed index, contact sheets, music analysis, exact timeline rendering, sound and caption checks, and an app, as an MCP server and a CLI (macOS on Apple silicon)",
-      "published_date": "2026-12-05",
+      "url": "https://pypi.org/project/aimart-parquet/0.4.0/",
+      "summary": "Pay-per-call MCP server and API that turns messy CSV, JSON, Excel, SPSS, Stata and SAS files into clean, schema-validated, token-efficient Parquet. AI agents pay in USDC via x402.",
+      "published_date": "2026-12-06",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -330,10 +331,30 @@
         "MCP",
         "ai agent"
       ],
-      "sentiment": "neutral"
+      "sentiment": "positive"
     },
     {
       "rank": 16,
+      "title": "oathline 0.3.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/oathline/0.3.1/",
+      "summary": "A small governance core for AI agents that take real actions: allowlisted capabilities, validated model output, human confirmation tokens and a hash-chained audit log.",
+      "published_date": "2026-12-06",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
       "source": "Biztoc.com",
       "url": "https://biztoc.com/x/e8a09f358db88016",
@@ -351,76 +372,58 @@
       "sentiment": "negative"
     },
     {
-      "rank": 17,
-      "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
-      "source": "Nextgov",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
-      "summary": "Rep. Don Beyer, D-Va., told Nextgov/FCW that the draft measure also aims “to make sure that there is liability for the [frontier] developers if there's something they could reasonably enforce.”",
-      "published_date": "2026-12-04",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai safety"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 18,
-      "title": "Nvidia’s leadership turmoil reveals the urgent need for better big tech governance",
-      "source": "The Conversation Africa",
-      "url": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
-      "summary": "The AI economy is too important to be run as a collection of fiefdoms.",
-      "published_date": "2026-12-04",
+      "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
+      "summary": "One of the Dominican Republic’s largest and fastest-growing private banks is preparing to expand its use of AI. Banco Santa Cruz is taking an incremental approach to adoption, ensuring the necessary controls for data security and privacy are in place. “We are…",
+      "published_date": "2026-12-06",
       "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "governance"
+        "agentic"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "Oracle AI World 2026: Oracle Gives AI Agents The Business Context To Act.",
-      "source": "Forrester.com",
-      "url": "https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/",
-      "summary": "AI agents can access databases, documents, applications, and APIs. Just because an agent has access, does not mean the agent has understanding. To reason and act reliably, an agent must understand what business terms mean, how entities relate, which metric de…",
-      "published_date": "2026-12-04",
+      "title": "treering 0.0.11",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/treering/0.0.11/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-06",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
-      "source": "SiliconANGLE News",
-      "url": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
-      "summary": "As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it operates. AI deployment will be a key element in that strategy, ac…",
-      "published_date": "2026-12-04",
+      "title": "treering 0.0.8",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/treering/0.0.8/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-05",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "human-in-the-loop"
       ],
-      "sentiment": "positive"
+      "sentiment": "neutral"
     }
   ]
 }
