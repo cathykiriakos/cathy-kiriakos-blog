@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:16:10.466Z",
+  "generated_at": "2026-12-09T23:59:54.053Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 11
+      "item_count": 14
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 8
+      "item_count": 9
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 2
+      "item_count": 6
     }
   ],
   "institutional_signal": {
@@ -41,86 +41,270 @@
   "items": [
     {
       "rank": 1,
-      "title": "Burning Down The House: AI Governance",
-      "source": "Hrexaminer.com",
-      "url": "https://www.hrexaminer.com/p/burning-down-the-house-ai-governance",
-      "summary": "How Air Traffic Control and Internal Combustion can explain it",
-      "published_date": "2026-12-07",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
+      "title": "Nebius CMO says Revolut’s AI agents now handle 2 million money-laundering tasks a month—with a single human in the loop",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/2f4f34c28071f2e3",
+      "summary": "Revolut’s anti-money-laundering investigations used to take six different human touch points. Now, Nebius chief marketing officer Lindsey Irvine told the crowd at Fortune Brainstorm AI on Dec. 7 the fintech has “a team of agents doing that work with one human…",
+      "published_date": "2026-12-08",
+      "relevance_score": 20,
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "governance_as_code"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "ai agent",
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 2,
-      "title": "AI governance and local innovation key to Ghana's Health Transformation - Prof Moore",
-      "source": "Ghanaaisummit.com",
-      "url": "https://ghanaaisummit.com/news/556",
-      "summary": "Professor Stephen Moore of the Department of Mathematics at the University of Cape Coast (UCC), has advocated for duty-bearers to strengthen governance, invest in local innovation and adopt evid...",
-      "published_date": "2026-12-07",
+      "title": "Runtime Guardrails for AI Agents: Monitoring and Interrupting Agent Trajectories in Python",
+      "source": "Machinelearningmastery.com",
+      "url": "https://machinelearningmastery.com/runtime-guardrails-for-ai-agents-monitoring-and-interrupting-agent-trajectories-in-python/",
+      "summary": "In this article, you will learn how to build a standard-library Python watchdog that reviews every step an AI agent proposes and decides whether to allow, rewrite, pause, or kill it.",
+      "published_date": "2026-12-08",
       "relevance_score": 18,
       "primary_pillar": "governance_as_code",
       "pillars": [
+        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 3,
-      "title": "Reuters Union Averts Strike With Tentative Contract Touting 12% Wage Lift, AI Guardrails",
-      "source": "TheWrap",
-      "url": "https://www.thewrap.com/industry-news/labor-unions/reuters-union-averts-strike-tentative-contract-deal/",
-      "summary": "The unionized journalists overwhelmingly authorized a strike last month after a year of negotiations \nThe post Reuters Union Averts Strike With Tentative Contract Touting 12% Wage Lift, AI Guardrails appeared first on TheWrap.",
-      "published_date": "2026-12-07",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
+        "ai agent",
         "guardrail"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 4,
-      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-      "source": "Amazon.com",
-      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-      "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your…",
-      "published_date": "2026-12-07",
-      "relevance_score": 12,
+      "rank": 3,
+      "title": "IDMWORKS Brings AI to the Mainframe with IdentityForge Access Intelligence, Now MCP-Enabled",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/41bdd6504cbef6aa",
+      "summary": "New Model Context Protocol server lets approved AI assistants and agents answer RACF access questions in plain English, read-only, with credentials never exposed to the AI\nMIAMI, Dec. 8, 2026 /PRNewswire/ -- IDMWORKS, a leading tech-enabled cybersecurity cons…",
+      "published_date": "2026-12-08",
+      "relevance_score": 16,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "model context protocol",
+        "MCP"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic CEO welcomes new AI oversight bills",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/8cf0f5454260516a",
+      "summary": "Anthropic PBC CEO Dario Amodei voiced support for bills introduced by US lawmakers this week aimed at tightening AI regulation and ensuring the technology remains under human oversight.In a statement ...",
+      "published_date": "2026-12-08",
+      "relevance_score": 14,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai oversight",
+        "ai regulation",
+        "human oversight"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 5,
-      "title": "sengol 2.0.1a57",
+      "title": "execlave-sdk 1.12.4",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a57/",
+      "url": "https://pypi.org/project/execlave-sdk/1.12.4/",
+      "summary": "Official Python SDK for the Execlave AI Governance Platform — pre-execution policy enforcement and tracing for LangChain, CrewAI, OpenAI Agents SDK, LlamaIndex, Microsoft Agent Framework, MCP and OpenAI Chat Completions",
+      "published_date": "2026-12-08",
+      "relevance_score": 14,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "execlave-sdk 1.12.3",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/execlave-sdk/1.12.3/",
+      "summary": "Official Python SDK for the Execlave AI Governance Platform — pre-execution policy enforcement and tracing for LangChain, CrewAI, OpenAI Agents SDK, LlamaIndex, Microsoft Agent Framework, MCP and OpenAI Chat Completions",
+      "published_date": "2026-12-08",
+      "relevance_score": 14,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "MeitY to release consultation paper on AI regulatory framework in coming days",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/meity-to-release-consultation-paper-on-ai-regulatory-framework-in-coming-days/article71791757.ece",
+      "summary": "The guidelines recommends establishment of new national institutions including the AI Governance Group, Technology & Policy Expert Committee, and AI Safety Institute",
+      "published_date": "2026-12-08",
+      "relevance_score": 13,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance",
+        "ai safety"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
+      "title": "Several US bishops protest legal ‘personhood’ for AI, as tech titans offer human-centered AI principles - OSV News",
+      "source": "Google News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaW8wajIyeC1zcFJIRko4eW11Z01DTFZtZVpiQlhpSzFLaFVSeTk5R051dl9QeDk1b1RCUVZUaFJQQTRZSU5BMGFBclJCQkxucnVDZE9LakwtRHN4NmxOQ0ZXcVRHRDRlbUhvT1huNmNwT3BISDAwZ09HTk84Y0hBSEZtY1QyeUV2MHA1MGllNzZsemZvMENLU09CSGZIZWl3N0R3cGFhdHBKcnM1OEk3Q2RYRUNkdUN3cVNZcEQxU1hxdzA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBYnZpt4XeZDlshNRwwnfsB6MxdwXR0LJuQznYRi0uI0qgnkhSbL5Zd-z16qz1X9KnfkPgk_rPpBfLU-XqBap89o-oQVMOo",
+      "summary": "Several US bishops protest legal ‘personhood’ for AI, as tech titans offer human-centered AI principles  OSV News",
+      "published_date": "2026-12-08",
+      "relevance_score": 12,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-centered"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4da18495e90284bb",
+      "summary": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.\n“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X “Place legal limits on the development and use of the most dangerous AI capabilities…",
+      "published_date": "2026-12-08",
+      "relevance_score": 11,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "ai safety"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 10,
+      "title": "pushary 2.14.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/pushary/2.14.0/",
+      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification.",
+      "published_date": "2026-12-08",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "Microsoft president calls for AI regulation: ‘We should not wait’",
+      "source": "Nextgov",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/",
+      "summary": "Microsoft released a white paper Tuesday outlining five priorities for AI safety and plans to head to Capitol Hill to discuss specific legislation for lawmakers to consider.",
+      "published_date": "2026-12-08",
+      "relevance_score": 11,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai safety",
+        "ai regulation"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "praxo-core 0.16.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.16.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-12-08",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
+      "title": "pushary 2.10.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/pushary/2.10.1/",
+      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification.",
+      "published_date": "2026-12-08",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "sengol 2.0.1a60",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sengol/2.0.1a60/",
       "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-07",
+      "published_date": "2026-12-08",
       "relevance_score": 10,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -134,12 +318,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
-      "title": "shed-tools added to PyPI",
+      "rank": 15,
+      "title": "estus 0.5.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/shed-tools/",
-      "summary": "SHED: give AI agents a document's table of contents and let them read only the sections they need (Python library, CLI, and MCP server).",
-      "published_date": "2026-12-07",
+      "url": "https://pypi.org/project/estus/0.5.0/",
+      "summary": "Stdio MCP server that gives AI agents structured, policy-gated Linux operations over your own SSH",
+      "published_date": "2026-12-08",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -153,32 +337,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
-      "title": "egisai 0.93.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/egisai/0.93.0/",
-      "summary": "Native runtime governance SDK for AI agents — import egisai; egisai.init() and you're protected.",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 8,
-      "title": "Show HN: Kavanah – project management your AI agents can operate",
-      "source": "Kavanah.ai",
-      "url": "https://kavanah.ai/",
-      "summary": "Article URL: https://kavanah.ai\nComments URL: https://news.ycombinator.com/item?id=50800597\nPoints: 1\n# Comments: 0",
-      "published_date": "2026-12-07",
+      "rank": 16,
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers | TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "published_date": "2026-12-08",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -187,179 +351,34 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "Nvidia, OpenAI, and Microsoft are forming a consortium to connect AI agents - Quartz",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMidEFVX3lxTE8yMXZzTXBlOE5kZjFYV1d4YTdEMkhfaF9peXFaVV9uRGEzN0VuaGlINUdhdzhUN3plTGctNkRLbU14c0RPMC1uRzBYV05JMkhyX1BHZk9QN2dES3hyUi1acnZSdExHZk1vRDlDOVRhM3lrWmda?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCs4fa6f9zhrPepW4Vvu4t0MIhdp8-isQbEyF_fYW1pOIzRJwrr04zYjmwMi3E1UmVhtB0rs8fjm-p9sUHVSHY3jC4AcajC",
-      "summary": "Nvidia, OpenAI, and Microsoft are forming a consortium to connect AI agents  Quartz",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 10,
-      "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful - Bloomberg",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186995673",
-      "summary": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More UsefulBloomberg Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reportsReuters OpenAI, Microsoft and Nvidia’s letter lets AI memories stay privateThe Next Web …",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "openbrowser-ai 0.1.73",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.73/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "source": "Sans.edu",
-      "url": "https://isc.sans.edu/diary/33582",
-      "summary": "If you&&#x23;x26;&#x23;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers th…",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic"
       ],
       "sentiment": "negative"
     },
     {
-      "rank": 13,
-      "title": "Apple is considering an App Store for AI agents",
-      "source": "GSMArena.com",
-      "url": "https://www.gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php",
-      "summary": "[ comments ]\nA few weeks ago, Bloomberg's Mark Gurman reported that Apple is building its own AI agent, meant to compete with Meta's Muse and OpenAI's Dots. Now, he is adding a new detail: the company has held internal discussions about building an App Store …",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "AI oversight is growing faster than board expertise in Canada",
-      "source": "Digital Journal",
-      "url": "https://www.digitaljournal.com/article/ai-oversight-is-growing-faster-than-board-expertise-in-canada/",
-      "summary": "Only 6% of TSX 60 directors met researchers' criteria for AI literacy in 2026, according to a new IVADO paper.\nThe post AI oversight is growing faster than board expertise in Canada appeared first on Digital Journal.",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai oversight"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "Tensions flare in panel debate about AI regulation and ethics in the creative industries",
-      "source": "C21media.net",
-      "url": "https://www.c21media.net/news/tensions-flare-in-panel-debate-about-ai-regulation-and-ethics-in-the-creative-industries/",
-      "summary": "Execs clashed during an industry panel at Content London last week over the urgency of AI regulation and who bears responsibility for ethical technology use in film and television. Strong differences o...",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "How Commonwealth Bank of Australia built agentic data lineage",
-      "source": "Amazon.com",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-      "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and s…",
-      "published_date": "2026-12-07",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic"
-      ],
-      "sentiment": "positive"
-    },
-    {
       "rank": 17,
-      "title": "treering 0.0.20",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/treering/0.0.20/",
-      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
-      "published_date": "2026-12-07",
+      "title": "'Slipping Beyond Our Control': Microsoft President Brad Smith Calls on Congress to Pass AI Safety Law",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/tech/2026/12/08/slipping-beyond-our-control-microsoft-president-brad-smith-calls-on-congress-to-pass-ai-safety-law/",
+      "summary": "Microsoft President and Vice Chair Brad Smith published a blog post this week urging Congress to pass AI safety legislation by the first half of 2027.\nThe post ‘Slipping Beyond Our Control’: Microsoft President Brad Smith Calls on Congress to Pass AI Safety L…",
+      "published_date": "2026-12-08",
       "relevance_score": 8,
-      "primary_pillar": "human_centric_design",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "human-in-the-loop"
+        "ai safety"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 18,
-      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
-      "source": "Theregister.com",
-      "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
-      "summary": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
-      "published_date": "2026-12-07",
+      "title": "LeapXpert Communications Platform 4.0 brings AI agents into live client conversations",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/08/leapxpert-communications-platform-4-0-brings-ai-agents-into-live-client-conversations/",
+      "summary": "Governed communications startup LeapXpert Inc. today unveiled version 4.0 of its LeapXpert Communications Platform, an update that brings artificial intelligence agents into live client conversations on consumer messaging apps such as WhatsApp. Known as Commu…",
+      "published_date": "2026-12-08",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -373,37 +392,37 @@
     },
     {
       "rank": 19,
-      "title": "treering 0.0.16",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/treering/0.0.16/",
-      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
-      "published_date": "2026-12-07",
+      "title": "iProov adds verified human approval for high-risk AI agent actions",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/",
+      "summary": "iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person…",
+      "published_date": "2026-12-08",
       "relevance_score": 8,
-      "primary_pillar": "human_centric_design",
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "human-in-the-loop"
+        "ai agent"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
       "rank": 20,
-      "title": "reliability-kit added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/reliability-kit/",
-      "summary": "Reliability program for any company: SLOs, alerting, incident process, Fireline swarming, AI-agent guardrails. Templates + stdlib CLI tools.",
-      "published_date": "2026-12-07",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
+      "title": "Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/08/apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-to-run-it/",
+      "summary": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect App…",
+      "published_date": "2026-12-08",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail"
+        "ai agent"
       ],
       "sentiment": "neutral"
     }
