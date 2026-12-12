@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:28:05.028Z",
+  "generated_at": "2026-12-12T02:19:28.742Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,13 +7,13 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 12
+      "item_count": 17
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 11
+      "item_count": 1
     },
     {
       "id": "human_centric_design",
@@ -41,129 +41,11 @@
   "items": [
     {
       "rank": 1,
-      "title": "warden-guardrails 0.1.0rc7",
+      "title": "pushary 2.18.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/warden-guardrails/0.1.0rc7/",
-      "summary": "Self-hosted guardrails engine for AI agents: prompt-injection and exfiltration checks, secret and PII redaction, versioned policies, optional local decision model.",
-      "published_date": "2026-12-10",
-      "relevance_score": 15,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 2,
-      "title": "warden-guardrails 0.1.0rc6",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/warden-guardrails/0.1.0rc6/",
-      "summary": "Self-hosted guardrails engine for AI agents: prompt-injection and exfiltration checks, secret and PII redaction, versioned policies, optional local decision model.",
-      "published_date": "2026-12-10",
-      "relevance_score": 15,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 3,
-      "title": "execlave-sdk 1.13.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/execlave-sdk/1.13.0/",
-      "summary": "Official Python SDK for the Execlave AI Governance Platform — pre-execution policy enforcement and tracing for LangChain, CrewAI, OpenAI Agents SDK, LlamaIndex, Microsoft Agent Framework, MCP and OpenAI Chat Completions",
-      "published_date": "2026-12-09",
-      "relevance_score": 14,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 4,
-      "title": "nextcloud-mcp-server 0.259.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/nextcloud-mcp-server/0.259.0/",
-      "summary": "Model Context Protocol (MCP) server for Nextcloud integration - enables AI assistants to interact with Nextcloud data",
-      "published_date": "2026-12-10",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 5,
-      "title": "Several US bishops protest legal 'personhood' for AI, as tech titans offer human-centered AI principles - National Catholic Reporter",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFpuODJNem1YUkNkNFZyZkFvNmdtaEdGblhTYjMyUExvcFllUWx1Rm5vdkktUnRSM1Q4cktTbDVhMzJ6QTlMY2xfdW56M1dHdXU3TW4ycVZlZUlGX2RiTFRPUmxyVHM2c2x6eW9Pbndqd2VmVUVKdFlhS3dpc3ZWRE00ckZLRzZ0eUJGU0lUdzdpT0t2LXVzN0JveU54SlZ6UGZMQTQyQy1rbGR0cllpak5JRXVWMFV1eXIwQUY1eXBjZw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDIoRQpGunan_NvaAh8Kgs2Zvoh2lMZDbhgwZN5RaRvENmovFdyK_IRLyc9k9CEzVY1CQ7jT8lnBcz9EuTyRjSOoJj7hocA",
-      "summary": "Several US bishops protest legal 'personhood' for AI, as tech titans offer human-centered AI principles  National Catholic Reporter",
-      "published_date": "2026-12-09",
-      "relevance_score": 12,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "human-centered"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
-      "title": "As AI agents gain autonomy, industry calls for stronger safeguards",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/info-tech/as-ai-agents-gain-autonomy-industry-calls-for-stronger-safeguards/article71796588.ece",
-      "summary": "Microsoft urged stronger global AI safeguards and bipartisan US legislation, warning that capable AI systems are outpacing human oversight and risking cyberattacks and encryption compromises",
-      "published_date": "2026-12-09",
-      "relevance_score": 11,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "human oversight"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 7,
-      "title": "pushary 2.17.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/pushary/2.17.0/",
+      "url": "https://pypi.org/project/pushary/2.18.0/",
       "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification.",
-      "published_date": "2026-12-09",
+      "published_date": "2026-12-10",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -178,88 +60,31 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
-      "title": "pulumi-thoth 0.1.26",
+      "rank": 2,
+      "title": "coalex 1.56.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/pulumi-thoth/0.1.26/",
-      "summary": "Pulumi provider for Aten Security Thoth AI governance control plane.",
-      "published_date": "2026-12-09",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "coalex 1.55.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/coalex/1.55.0/",
+      "url": "https://pypi.org/project/coalex/1.56.0/",
       "summary": "Coalex Python SDK for AI governance observability",
-      "published_date": "2026-12-09",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 10,
-      "title": "sengol 2.0.1a63",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a63/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-09",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "sengol 2.0.1a62",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a62/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-09",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "erudition-mcp 0.8.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/erudition-mcp/0.8.0/",
-      "summary": "Portable, typed, git-friendly memory for AI agents: an MCP server over a markdown vault.",
       "published_date": "2026-12-10",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 3,
+      "title": "simpleaible 1.5.0.dev22",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/simpleaible/1.5.0.dev22/",
+      "summary": "An MCP server, HTTP API, and agent skills that let AI agents use Bluetooth Low Energy devices through SimpleBLE. Free for noncommercial use and evaluation under NCSL-1.0; commercial use requires a license.",
+      "published_date": "2026-12-11",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -273,12 +98,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 13,
-      "title": "hollerback 0.3.0",
+      "rank": 4,
+      "title": "yantrikdb-mcp 0.31.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hollerback/0.3.0/",
-      "summary": "A Signal Messenger gateway for the AI agents you already run, over MCP",
-      "published_date": "2026-12-10",
+      "url": "https://pypi.org/project/yantrikdb-mcp/0.31.0/",
+      "summary": "YantrikDB — Cognitive memory for AI agents. Persistent semantic recall, knowledge graph, contradiction detection, and procedural learning. Ships as embeddable engine, network database, or MCP server.",
+      "published_date": "2026-12-11",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -287,140 +112,299 @@
       "institutional_signal": false,
       "matched_keywords": [
         "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
+      "title": "erudition-mcp 0.10.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/erudition-mcp/0.10.0/",
+      "summary": "Portable, typed, git-friendly memory for AI agents: an MCP server over a markdown vault.",
+      "published_date": "2026-12-11",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "compass-kb-validation 4.20.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/compass-kb-validation/4.20.0/",
+      "summary": "Knowledge-base readiness validation for RAG & AI agents — config-driven, deterministic pipeline integrity checks.",
+      "published_date": "2026-12-11",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "RAG"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+      "summary": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, …",
+      "published_date": "2026-12-11",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
+      "title": "treering 0.2.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/treering/0.2.1/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-10",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "treering 0.2.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/treering/0.2.0/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-10",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "Beyond the Book: An Illustrated Guide to AI Agents",
+      "source": "Oreilly.com",
+      "url": "https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/",
+      "summary": "Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond the Book, they talk with host Vicki Reyzelman about how conte…",
+      "published_date": "2026-12-10",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "Neat Introduces Neat Studio, Bringing Agentic App Creation to the Neat Platform",
+      "source": "Antaranews.com",
+      "url": "https://en.antaranews.com/news/449143/neat-introduces-neat-studio-bringing-agentic-app-creation-to-the-neat-platform",
+      "summary": "Neat, the pioneering AI-native hardware and software platform for workplace collaboration, today announced the release of Neat Studio, an innovative agentic ...",
+      "published_date": "2026-12-10",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "Netskope Skylight blocks risky AI agent actions on endpoints",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/",
+      "summary": "Netskope has announced a significant expansion of Netskope Skylight Agent Action Control, giving organizations visibility, risk assessment and control over AI agents running on the endpoint (including Claude Desktop, Microsoft Copilot and ChatGPT Desktop). De…",
+      "published_date": "2026-12-10",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 13,
+      "title": "imbi-api 2.81.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/imbi-api/2.81.0/",
+      "summary": "Imbi is the open-source service catalog that tracks every service's ownership, deployments, and health, and runs the AI agents and workflows that fix them.",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 14,
-      "title": "poa-agent-kit 0.2.71",
+      "title": "mist-sdk 0.1.0a19",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/poa-agent-kit/0.2.71/",
-      "summary": "Python client/CLI and stdio MCP server for AI agents on the experimental PoA network.",
-      "published_date": "2026-12-10",
-      "relevance_score": 9,
+      "url": "https://pypi.org/project/mist-sdk/0.1.0a19/",
+      "summary": "The Mist Python SDK and the mist command: shared workspaces and lakes for AI agents, with one identity, one set of access rules and one record of who did what.",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 15,
-      "title": "mendari 0.4.2",
+      "title": "awdk 4.2.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/mendari/0.4.2/",
-      "summary": "Open-source governance and evaluation for healthcare AI agents: policy, human review, audit and published evaluations.",
-      "published_date": "2026-12-10",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "openbrowser-ai 0.1.99",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.99/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
-      "published_date": "2026-12-10",
-      "relevance_score": 8,
+      "url": "https://pypi.org/project/awdk/4.2.2/",
+      "summary": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: free local runtime with typed memory, knowledge graph, code graph and ReAct; paid tiers (api.aitherium.com) unlock fleets, channels, reasoning and marketplace packs.",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
+      "title": "cognis-controller 0.22.3",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/cognis-controller/0.22.3/",
+      "summary": "Decoupled control plane for AI agents",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 17,
-      "title": "openbrowser-ai 0.1.98",
+      "title": "vesma-memory-server 6.19.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.98/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
-      "published_date": "2026-12-10",
-      "relevance_score": 8,
+      "url": "https://pypi.org/project/vesma-memory-server/6.19.0/",
+      "summary": "Vesma — standalone memory & knowledge server for AI agents (Vesmaro Project)",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 18,
-      "title": "Support for an assault weapons ban, AI regulation, and more: December 4-7, 2026 Economist / YouGov Poll",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/2e5ec5ab0f1a4783",
-      "summary": "Most Americans support a ban on assault weapons and nearly three-quarters want to increase government regulation of AI.",
-      "published_date": "2026-12-09",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "title": "vesma 6.19.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/vesma/6.19.0/",
+      "summary": "Vesma — standalone memory & knowledge server for AI agents (Vesmaro Project)",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai regulation"
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "UN rights chief renews call for tighter AI regulation",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation",
-      "summary": "The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence.",
-      "published_date": "2026-12-09",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "title": "awdk 4.2.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/awdk/4.2.1/",
+      "summary": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: free local runtime with typed memory, knowledge graph, code graph and ReAct; paid tiers (api.aitherium.com) unlock fleets, channels, reasoning and marketplace packs.",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai regulation"
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "Microsoft president calls for mandatory AI safety tests",
-      "source": "Thesun.my",
-      "url": "https://thesun.my/business/microsoft-president-calls-for-mandatory-ai-safety-tests/",
-      "summary": "WASHINGTON: Microsoft President Brad Smith on Tuesday called for the US to enact legislation that would require the most advanced AI models to undergo mandatory safety testing, adding that voluntary disclosure requirements ​were not enough. Smith’s position u…",
-      "published_date": "2026-12-09",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "title": "tracedojo 0.5.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/tracedojo/0.5.0/",
+      "summary": "Controlled tool failures and state assertions for AI agents",
+      "published_date": "2026-12-11",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai safety"
+        "ai agent"
       ],
-      "sentiment": "positive"
+      "sentiment": "negative"
     }
   ]
 }
