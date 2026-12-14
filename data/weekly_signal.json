@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:02:00.090Z",
+  "generated_at": "2026-12-14T00:41:51.507Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 13
+      "item_count": 15
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 9
+      "item_count": 8
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 3
+      "item_count": 2
     }
   ],
   "institutional_signal": {
@@ -46,7 +46,7 @@
       "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
       "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
       "published_date": "2026-12-11",
-      "relevance_score": 24,
+      "relevance_score": 23,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "applied_ai",
@@ -67,7 +67,7 @@
       "url": "https://www.business-standard.com/opinion/columns/india-can-shape-trade-regional-diplomacy-and-global-ai-governance-in-2027-126121101325_1.html",
       "summary": "From US political shifts and China's economic strains to regional tensions and AI governance, 2027 could bring a pause in global disruption and new diplomatic opportunities for India.",
       "published_date": "2026-12-11",
-      "relevance_score": 18,
+      "relevance_score": 17,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -81,71 +81,30 @@
     },
     {
       "rank": 3,
-      "title": "kinocut 2.3.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/kinocut/2.3.0/",
-      "summary": "Trusted, guardrailed video editing for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, CLI, and MCP server.",
-      "published_date": "2026-12-12",
-      "relevance_score": 14,
-      "primary_pillar": "applied_ai",
+      "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
+      "summary": "Enterprise artificial intelligence spending has quietly outgrown the traditional cloud billing model, leaving financial operations (FinOps) teams with blind spots across model providers, gateways and autonomous agents. As organizations move from isolated AI p…",
+      "published_date": "2026-12-11",
+      "relevance_score": 11,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent",
         "guardrail"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 4,
-      "title": "Why Trai's proposed telecom AI rules face resistance from Airtel, Jio, Vi",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/technology/tech-news/why-trai-s-proposed-telecom-ai-rules-face-resistance-from-airtel-jio-vi-126121100763_1.html",
-      "summary": "TRAI AI Rules: Telecom operators have questioned Trai's proposed AI governance framework, citing overlapping compliance requirements, third-party accountability and the regulator's legal mandate",
-      "published_date": "2026-12-11",
-      "relevance_score": 13,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance",
-        "compliance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 5,
-      "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
-      "source": "SiliconANGLE News",
-      "url": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
-      "summary": "Enterprise artificial intelligence spending has quietly outgrown the traditional cloud billing model, leaving financial operations (FinOps) teams with blind spots across model providers, gateways and autonomous agents. As organizations move from isolated AI p…",
-      "published_date": "2026-12-11",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
       "title": "HP is betting on the agentic PC, and it doesn’t seem to have minimum specifications",
       "source": "TechRadar",
       "url": "https://www.techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications",
       "summary": "HP’s next generation of AI PCs prioritizes user experience over raw specifications, but what actually defines an agentic PC remains unclear.",
       "published_date": "2026-12-11",
-      "relevance_score": 12,
+      "relevance_score": 11,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai",
@@ -159,47 +118,47 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
-      "title": "pushary 2.19.0",
+      "rank": 5,
+      "title": "agentguard-seatbelt 1.1.6",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/pushary/2.19.0/",
-      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification.",
-      "published_date": "2026-12-11",
-      "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/agentguard-seatbelt/1.1.6/",
+      "summary": "Zero-dependency runtime guardrails for AI agents: loop detection, dollar velocity caps, allowlists, and approval gates.",
+      "published_date": "2026-12-12",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
       "pillars": [
         "applied_ai",
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent",
-        "human-in-the-loop"
+        "guardrail"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
-      "title": "MakerChecker",
-      "source": "Kitploit.com",
-      "url": "https://kitploit.com/en/tools/github/smashini/makerchecker",
-      "summary": "Open-source security gateway & static scanner for AI agents. Enforce role-based access control (RBAC), human-in-the-loop approvals,   segregation of duties, and cryptographically signed, offline-verifiable audit logs.",
-      "published_date": "2026-12-11",
-      "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
+      "rank": 6,
+      "title": "agentguard-seatbelt 1.1.4",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agentguard-seatbelt/1.1.4/",
+      "summary": "Zero-dependency runtime guardrails for AI agents: loop detection, dollar velocity caps, allowlists, and approval gates.",
+      "published_date": "2026-12-12",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
       "pillars": [
         "applied_ai",
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent",
-        "human-in-the-loop"
+        "guardrail"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "helix-ttd-gemini 1.5.1",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/helix-ttd-gemini/1.5.1/",
@@ -218,67 +177,106 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
-      "title": "trust3-ai-collector-sdk 1.0.0",
+      "rank": 8,
+      "title": "pushary 2.19.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/trust3-ai-collector-sdk/1.0.0/",
-      "summary": "Python SDK for pushing AI-asset inventory snapshots to Trust3 AI governance.",
+      "url": "https://pypi.org/project/pushary/2.19.0/",
+      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification.",
       "published_date": "2026-12-11",
       "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "governance_as_code"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "agent-kakao 1.4.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-kakao/1.4.0/",
+      "summary": "KakaoTalk for Windows and macOS as a CLI and MCP server for AI agents, with allowlisted rooms and send limits",
+      "published_date": "2026-12-13",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "agent-kakao 1.3.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-kakao/1.3.0/",
+      "summary": "KakaoTalk for Windows and macOS as a CLI and MCP server for AI agents, with allowlisted rooms and send limits",
+      "published_date": "2026-12-13",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "published_date": "2026-12-11",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "title": "agent-kakao added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-kakao/",
+      "summary": "KakaoTalk for Windows and macOS as a CLI and MCP server for AI agents, with allowlisted rooms and send limits",
+      "published_date": "2026-12-13",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail",
-        "red-teaming"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 12,
-      "title": "sengol 2.0.1a66",
+      "title": "equival 0.4.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a66/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-11",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "url": "https://pypi.org/project/equival/0.4.2/",
+      "summary": "Damodaran's valuation method, executable and auditable: DCF, reverse DCF, comparables and LBO for listed and private companies, every assumption sourced, with a live Excel model and an MCP server for AI agents.",
+      "published_date": "2026-12-12",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 13,
-      "title": "hol-guard 3.63.0a14",
+      "title": "hol-guard 3.63.0a28",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.63.0a14/",
+      "url": "https://pypi.org/project/hol-guard/3.63.0a28/",
       "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
       "published_date": "2026-12-12",
       "relevance_score": 9,
@@ -295,11 +293,11 @@
     },
     {
       "rank": 14,
-      "title": "n24q02m-wet 3.28.2",
+      "title": "mcp-code 0.1.4",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/n24q02m-wet/3.28.2/",
-      "summary": "Open-source MCP server for AI agents: web search, content extraction, and library docs.",
-      "published_date": "2026-12-11",
+      "url": "https://pypi.org/project/mcp-code/0.1.4/",
+      "summary": "Let AI agents and Python code call any MCP server directly — cutting token usage up to 99.8% at scale with zero-secret host-side authentication.",
+      "published_date": "2026-12-12",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -314,29 +312,48 @@
     },
     {
       "rank": 15,
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "source": "Theregister.com",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+      "title": "trust3-ai-collector-sdk 1.0.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/trust3-ai-collector-sdk/1.0.0/",
+      "summary": "Python SDK for pushing AI-asset inventory snapshots to Trust3 AI governance.",
       "published_date": "2026-12-11",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "relevance_score": 9,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic"
+        "ai governance",
+        "governance"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
-      "summary": "EY surveyed 1,754 senior leaders and found agents' authority is outrunning oversight. The 6% with full controls are far likelier to report savings.",
-      "published_date": "2026-12-11",
+      "title": "Jaishankar highlights potential of responsible AI at India-Canada hackathon",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/external-affairs-defence-security/news/jaishankar-highlights-potential-of-responsible-ai-at-india-canada-hackathon-126121200300_1.html",
+      "summary": "External Affairs Minister S Jaishankar has highlighted the potential of responsible AI to democratise access to healthcare and address inequalities at the CanadaIndia AI Hackathon.\nJaishankar attendedthe closing ceremony of the hackathon in Toronto on Friday …",
+      "published_date": "2026-12-12",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "responsible ai"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
+      "title": "When AI Agents Save Time at Work, Who Gets It Back?",
+      "source": "Smartdatacollective.com",
+      "url": "https://www.smartdatacollective.com/ai-agents-save-time-work-who-gets-it-back/",
+      "summary": "In a 100-report example, ten hours saved still add $400 in labor.",
+      "published_date": "2026-12-12",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -349,12 +366,30 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 17,
-      "title": "hermes-strava-mcp added to PyPI",
+      "rank": 18,
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "source": "Theregister.com",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+      "published_date": "2026-12-11",
+      "relevance_score": 7,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 19,
+      "title": "vmloom added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hermes-strava-mcp/",
-      "summary": "Standalone MCP server exposing Strava athlete data as LLM-friendly, read-only tools",
-      "published_date": "2026-12-12",
+      "url": "https://pypi.org/project/vmloom/",
+      "summary": "MCP server for controlled AI access to VMs; VirtualBox and VMware supported.",
+      "published_date": "2026-12-13",
       "relevance_score": 6,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -367,48 +402,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 18,
-      "title": "agentverify 0.14.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agentverify/0.14.0/",
-      "summary": "Test AI agents deterministically in CI, measure them on the live model, and verify their runs against rules.",
-      "published_date": "2026-12-12",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 19,
-      "title": "phontrol added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/phontrol/",
-      "summary": "Unattended, context-efficient Android phone control CLI for AI agents, game testing, and automation.",
-      "published_date": "2026-12-12",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "positive"
-    },
-    {
       "rank": 20,
-      "title": "zanii-blackbox 0.28.0",
+      "title": "tracedojo 0.8.4",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/zanii-blackbox/0.28.0/",
-      "summary": "The flight recorder for AI agents: sessions, a zero-loss spool, framework hooks, approvals, and offline verification of the gateway's hash-chained record.",
-      "published_date": "2026-12-12",
+      "url": "https://pypi.org/project/tracedojo/0.8.4/",
+      "summary": "Controlled tool failures and state assertions for AI agents",
+      "published_date": "2026-12-13",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
