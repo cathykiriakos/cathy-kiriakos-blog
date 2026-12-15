@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:04:37.119Z",
+  "generated_at": "2026-12-15T06:22:01.912Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 13
+      "item_count": 12
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 10
+      "item_count": 9
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 1
+      "item_count": 4
     }
   ],
   "institutional_signal": {
@@ -41,53 +41,13 @@
   "items": [
     {
       "rank": 1,
-      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "source": "InfoQ.com",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
-      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
-      "published_date": "2026-12-11",
-      "relevance_score": 23,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 2,
-      "title": "India can shape trade, regional diplomacy and global AI governance in 2027",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/opinion/columns/india-can-shape-trade-regional-diplomacy-and-global-ai-governance-in-2027-126121101325_1.html",
-      "summary": "From US political shifts and China's economic strains to regional tensions and AI governance, 2027 could bring a pause in global disruption and new diplomatic opportunities for India.",
-      "published_date": "2026-12-11",
+      "title": "The political economy of multi-agent governance Anthropic",
+      "source": "Anthropic.com",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "published_date": "2026-12-14",
       "relevance_score": 17,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 3,
-      "title": "fin-guardrail 0.1.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/fin-guardrail/0.1.0/",
-      "summary": "Zero-trust security & deterministic math guardrails for financial AI agents",
-      "published_date": "2026-12-13",
-      "relevance_score": 15,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai",
         "governance_as_code"
@@ -95,12 +55,13 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent",
-        "guardrail"
+        "multi-agent",
+        "governance"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "fin-guardrail added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/fin-guardrail/",
@@ -120,7 +81,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
       "source": "SiliconANGLE News",
       "url": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
@@ -138,32 +99,72 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
-      "title": "HP is betting on the agentic PC, and it doesn’t seem to have minimum specifications",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications",
-      "summary": "HP’s next generation of AI PCs prioritizes user experience over raw specifications, but what actually defines an agentic PC remains unclear.",
-      "published_date": "2026-12-11",
+      "rank": 4,
+      "title": "praxo-core 0.18.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.18.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-12-14",
       "relevance_score": 11,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "human_centric_design",
       "pillars": [
         "applied_ai",
         "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "user experience"
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
+      "title": "fail-closed-gate added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/fail-closed-gate/",
+      "summary": "Human-in-the-loop approval gate for AI agents and pipelines: file-backed requests, an append-only decision ledger, and a timeout that never counts as consent.",
+      "published_date": "2026-12-13",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 6,
+      "title": "lelu-agent-auth-sdk 0.5.5",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.5/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "published_date": "2026-12-13",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 7,
-      "title": "helix-ttd-gemini 1.5.1",
+      "title": "pulumi-thoth 0.1.29",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/helix-ttd-gemini/1.5.1/",
-      "summary": "Constitutional AI governance utilities for the Helix-TTD Federation",
-      "published_date": "2026-12-12",
+      "url": "https://pypi.org/project/pulumi-thoth/0.1.29/",
+      "summary": "Pulumi provider for Aten Security Thoth AI governance control plane.",
+      "published_date": "2026-12-13",
       "relevance_score": 10,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -178,30 +179,11 @@
     },
     {
       "rank": 8,
-      "title": "hol-guard 3.63.0a30",
+      "title": "helix-ttd-gemini 1.5.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.63.0a30/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
-      "published_date": "2026-12-13",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "trust3-ai-collector-sdk 1.0.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/trust3-ai-collector-sdk/1.0.0/",
-      "summary": "Python SDK for pushing AI-asset inventory snapshots to Trust3 AI governance.",
-      "published_date": "2026-12-11",
+      "url": "https://pypi.org/project/helix-ttd-gemini/1.5.1/",
+      "summary": "Constitutional AI governance utilities for the Helix-TTD Federation",
+      "published_date": "2026-12-12",
       "relevance_score": 9,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -215,12 +197,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
-      "title": "openbrowser-ai 0.1.154",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.154/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
-      "published_date": "2026-12-13",
+      "rank": 9,
+      "title": "Show HN: Planckstar Agents – memory for AI agents that you can open in 3D",
+      "source": "Planckstar.com",
+      "url": "https://agent.planckstar.com/",
+      "summary": "Long-term memory for AI agents, kept as connected notes in 3D that you can open, read and correct. Works with Claude, Cursor and any agent. $0.001 per use.",
+      "published_date": "2026-12-14",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -228,17 +210,52 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
         "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "Reports say Senate Democrats want nuclear-style AI regulation; open-source AI identity checks debated - Digg",
+      "source": "Google News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiREFVX3lxTFBCM2lHQmZ6ckh2OGNpR2ZGT2p3T0gwOEtreWlHZ05oN2NhVnVQRWgzRjVtc3I3Y0c0Y3c2ZkdCSDZmMXZp?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAXkhS_7jN7wCPyULTGrP5-YvK3jZxBFGrqCOWpjIaH5oZPnHgtyqlhQgSa3s_ljCmesA7Fe9fjl-Hbc_PjNBJMqYg8q6oi",
+      "summary": "Reports say Senate Democrats want nuclear-style AI regulation; open-source AI identity checks debated  Digg",
+      "published_date": "2026-12-14",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "openbrowser-ai 0.1.153",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.153/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
+      "title": "Obama on AI regulation: People want RESULTS",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/cae2f382c17610da",
+      "summary": "In a speech at the Obama Foundation Democracy Forum, former President Barack Obama called on lawmakers to act quickly to ...",
+      "published_date": "2026-12-14",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai regulation"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "AI agents are damaging live systems: Why businesses need stronger safeguards",
+      "source": "Digital Journal",
+      "url": "https://www.digitaljournal.com/article/ai-agents-are-damaging-live-systems-why-businesses-need-stronger-safeguards/",
+      "summary": "As artificial intelligence takes on increasingly complex IT operations, reports of damaged databases, lost information and disrupted services are exposing a growing gap between automation and effective oversight.\nThe post AI agents are damaging live systems: …",
       "published_date": "2026-12-13",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
@@ -247,19 +264,72 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "title": "Demonstrators at Key Biscayne Bridge Park protest against tech billionaires, urge AI regulation - WSVN",
+      "source": "Google News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMifkFVX3lxTE12dVFkaWpqQkJxbEdjYXppdmpOMDJUV3FaM1l6QVpoaEZlZVFGU0dzaHdFdkg4YkNLYUVJdUh0SGJ2aEdHV1FwS1FyWDdXWVp4Qldlc19Ka1pfWElxSjAtM2MtdnJ6YlZ6VzNwalQ5RUY5anhRTWFUM2p6X2lQdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBC4dAZd4NvtIjx37-qCaZUUMN5JuzAwnkgFJZpNUxvGjcNdoTPdf9USMQpHsgiy6DoP3kRZQddd1pi4LR29eCubiGPDrnr",
+      "summary": "Demonstrators at Key Biscayne Bridge Park protest against tech billionaires, urge AI regulation  WSVN",
+      "published_date": "2026-12-13",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai regulation"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "AI Agents for Social Media Marketing: Benefits & Uses - Creative IT Institute",
+      "source": "Creativeitinstitute.com",
+      "url": "https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing-2",
+      "summary": "Learn how AI agents in social media marketing automate tasks, boost engagement, save time, and help businesses build a stronger online presence.",
+      "published_date": "2026-12-13",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 15,
+      "title": "scribae 0.3.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/scribae/0.3.0/",
+      "summary": "CLI that turns local Markdown notes into structured SEO content packages using LLMs while keeping the human in the loop.",
+      "published_date": "2026-12-13",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
       "title": "Jaishankar highlights potential of responsible AI at India-Canada hackathon",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/external-affairs-defence-security/news/jaishankar-highlights-potential-of-responsible-ai-at-india-canada-hackathon-126121200300_1.html",
       "summary": "External Affairs Minister S Jaishankar has highlighted the potential of responsible AI to democratise access to healthcare and address inequalities at the CanadaIndia AI Hackathon.\nJaishankar attendedthe closing ceremony of the hackathon in Toronto on Friday …",
       "published_date": "2026-12-12",
-      "relevance_score": 8,
+      "relevance_score": 7,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -271,85 +341,13 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 13,
+      "rank": 17,
       "title": "When AI Agents Save Time at Work, Who Gets It Back?",
       "source": "Smartdatacollective.com",
       "url": "https://www.smartdatacollective.com/ai-agents-save-time-work-who-gets-it-back/",
       "summary": "In a 100-report example, ten hours saved still add $400 in labor.",
       "published_date": "2026-12-12",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "5 urgent governance challenges AI must answer",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/04375f47dab5fcce",
-      "summary": "Investing.com -- Artificial intelligence development is increasingly outpacing existing governance frameworks, presenting five interconnected challenges that could shape the industry's growth and investment outlook, according to Deutsche Bank.\nThe first chall…",
-      "published_date": "2026-12-13",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "‘Too late to balance things’: Anthropic’s first investor warns of AI safety risks, calls it ‘Russian roulette’",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/too-late-to-balance-things-anthropic-s-first-investor-warns-of-ai-safety-risks-calls-it-russian-roulette-11797124818158.html",
-      "summary": "Anthropic’s first major investor, Jaan Tallinn, says AI companies are letting market pressure outrun safety research. He is calling for a pause in training more capable models until researchers better understand the risks",
-      "published_date": "2026-12-13",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai safety"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 16,
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "source": "Theregister.com",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
-      "published_date": "2026-12-11",
       "relevance_score": 7,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
-      "title": "mindroom 2026.12.408",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/mindroom/2026.12.408/",
-      "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
-      "published_date": "2026-12-13",
-      "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
@@ -362,11 +360,11 @@
     },
     {
       "rank": 18,
-      "title": "mindroom 2026.12.407",
+      "title": "acquaint 0.0.72",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/mindroom/2026.12.407/",
-      "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
-      "published_date": "2026-12-13",
+      "url": "https://pypi.org/project/acquaint/0.0.72/",
+      "summary": "People, and what they are involved in, for AI agents: who someone is, how to reach them, how to read them, how to write to them.",
+      "published_date": "2026-12-14",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -380,11 +378,11 @@
     },
     {
       "rank": 19,
-      "title": "mindroom 2026.12.406",
+      "title": "mindroom 2026.12.437",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/mindroom/2026.12.406/",
+      "url": "https://pypi.org/project/mindroom/2026.12.437/",
       "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
-      "published_date": "2026-12-13",
+      "published_date": "2026-12-14",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -398,11 +396,11 @@
     },
     {
       "rank": 20,
-      "title": "satsgate 0.14.0",
+      "title": "dioptra-xrpl added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/satsgate/0.14.0/",
-      "summary": "Charge AI agents in Lightning and USDC on the same 402. Payments go straight to your wallet. 500 free unlocks a month.",
-      "published_date": "2026-12-13",
+      "url": "https://pypi.org/project/dioptra-xrpl/",
+      "summary": "Client for the Dioptra XRPL token risk API: x402 pay-per-call in RLUSD, free daily sample, and a check_token_before_trade guard for AI agents.",
+      "published_date": "2026-12-14",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -412,7 +410,7 @@
       "matched_keywords": [
         "ai agent"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     }
   ]
 }
