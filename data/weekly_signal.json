@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:15:05.810Z",
+  "generated_at": "2026-12-16T19:24:17.780Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 12
+      "item_count": 11
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 9
+      "item_count": 7
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 0
+      "item_count": 4
     }
   ],
   "institutional_signal": {
@@ -41,109 +41,11 @@
   "items": [
     {
       "rank": 1,
-      "title": "Pacific AI Governance Policy Suite Expands to 1,040 Laws, Regulations, and Standards in 72 Countries",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1ff3ac766b23872e",
-      "summary": "The eighth quarterly release adds 24 countries, as MedHELM 0.9 adds agentic clinical benchmarks and PacificMed ties clinician reviewed tests to the laws they cover\nLEWES, Del., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Pacific AI, the AI governance platform purpose-b…",
-      "published_date": "2026-12-14",
-      "relevance_score": 21,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 2,
-      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/world/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine/article71816490.ece",
-      "summary": "While Xi Jinping defended unfettered trade and urged openness, others warned against protectionism and called for a lasting Ukraine settlement, underscoring the stakes for global growth and stability amid intensified US-China technology tensions",
-      "published_date": "2026-12-15",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 3,
-      "title": "Getting Started in AI Governance Part 2: The Registry",
-      "source": "Hrexaminer.com",
-      "url": "https://www.hrexaminer.com/p/getting-started-in-ai-governance",
-      "summary": "You can’t tell the players without a scorecard",
-      "published_date": "2026-12-14",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 4,
-      "title": "Mark Carney is pushing for AI governance, calls it a potential threat",
-      "source": "MobileSyrup",
-      "url": "https://mobilesyrup.com/2026/12/14/mark-carney-pushing-ai-governance-calls-potential-threat/",
-      "summary": "Prime Minister Mark Carney is warning other G20 leaders about AI and is calling for global oversight of the technology. Essentially, Carney will spend the next two days at the G20 summit in Miami, Florida, trying to convince other world leaders (like U.S. Pre…",
-      "published_date": "2026-12-14",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 5,
-      "title": "ms-fabric-mcp-server 0.9.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ms-fabric-mcp-server/0.9.0/",
-      "summary": "Model Context Protocol (MCP) server for Microsoft Fabric - exposes Fabric operations as MCP tools for AI agents",
-      "published_date": "2026-12-15",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
-      "title": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami - CTV News",
+      "title": "G20 summit: Trump says he will discuss AI ‘guardrails’ with China’s Xi - Financial Times",
       "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlZSbDJJNVpXMDg4cDdvQVRHckxjdGR3MEtELVhWS2J5RUVvZkgwcDNOQnU3WHRYaWRqZnZrbFlqaHY2by15R3hwTmlKT3l1SU9jekdFY1otbzJxaDNXaV9odmpndzYxelluRXE4VFhsdG4tLTNya3A5VGZJUHlLakM4YldBZW1PbUpwTFMtd3JaWmhGUHRwRE9yZ1loR3JmYzJ1Z3R4V0w2YnR0MmdyZzVB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9wW9IkKIu8wMZNx4YfcnJ_8rRTEHT_0dmb1baOu47NoKqsqmC-CX907k0FKioSXeviQlo7ZBsfrXODnKIgKy3VnbOWjADJE",
-      "summary": "<ol><li>Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami  CTV News\r\n</li><li>Carney tells Trump about all the trade deals he's signed with other partners  CBC\r\n</li><li>Carney calls for 'fiscal discipline,' AI guardrails at G20 summi…",
-      "published_date": "2026-12-14",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0ttektKOFJwT1MtZFhmbTJyOVJoUENMeW1odE4zcmY4c2VNdUlnVnZnNXRGNjZRUE5NaFZpSG9lVEdaMU00ekpmY3Jodm9zbXFXejZoUXhQa2I3S2NGWUdEOHpTcUF5R2VIYy1KUU5uTzJVaWRWcHZPUThUMHViY2NEalQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDJeqcYwo-lyruv2xHWl67nk1UU9kMjNYUPyEaKUb8IacN1avJZ6TxqOxO62jJxkwvZbTHGNcyFF1sb2Z1SZQOdWgHLkwUj",
+      "summary": "<ol><li>G20 summit: Trump says he will discuss AI ‘guardrails’ with China’s Xi  Financial Times\r\n</li><li>Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live  The Guardian\r\n</li><li>G20 summit Day 2 l…",
+      "published_date": "2026-12-15",
       "relevance_score": 12,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -156,49 +58,88 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
-      "title": "Agentic SEO Is Here — and It’s Growing. Is Your Business Ready?",
-      "source": "Entrepreneur",
-      "url": "https://www.entrepreneur.com/business-news/tech/agentic-seo-is-here-and-its-growing-is-your-business-ready",
-      "summary": "What happens when AI agents search for your customers in 2027?",
-      "published_date": "2026-12-14",
-      "relevance_score": 11,
-      "primary_pillar": "applied_ai",
+      "rank": 2,
+      "title": "Your AI Policy Isn’t Governance (Yet)",
+      "source": "Oreilly.com",
+      "url": "https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/",
+      "summary": "Most organizations now have an AI policy. Very few have changed how decisions actually get made. The pattern is familiar. A working group meets for a few months. Legal reviews the draft. Leadership approves it, someone announces it in an all-hands, and the do…",
+      "published_date": "2026-12-15",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "ai agent"
+        "governance",
+        "ai policy"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
-      "title": "Agentic Marketing: What It Is, Use Cases & What Agents Need",
-      "source": "Prescientai.com",
-      "url": "https://prescientai.com/blog/agentic-marketing-guide",
-      "summary": "Agentic marketing uses AI agents that plan and act on their own. Here's how it works, where it helps, and why your measurement decides whether it pays off.",
-      "published_date": "2026-12-14",
-      "relevance_score": 11,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "hol-guard 3.63.0a71",
+      "rank": 3,
+      "title": "pushary 2.20.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.63.0a71/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "url": "https://pypi.org/project/pushary/2.20.0/",
+      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification.",
+      "published_date": "2026-12-15",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 4,
+      "title": "Should Your Country Be Part of the AI Race?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/3b105974c2f30d04",
+      "summary": "One of the main arguments often broad forward against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a competitive disadvantage in the AI race. “If we slow down, we will lose t…",
+      "published_date": "2026-12-15",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail",
+        "ai regulation"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 5,
+      "title": "Clate 0.7 Beta Released",
+      "source": "Www.qt.io",
+      "url": "https://www.qt.io/blog/clate-0.7-beta-released",
+      "summary": "Clate 0.7 Is Here! \nIt has been just over a month since we introduced Clate, the first AI-native UX design tool for crafting the full user experience of embedded and HMI applications, and we have been busy. Clate 0.7 is the first feature update to the Beta. I…",
+      "published_date": "2026-12-15",
+      "relevance_score": 10,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "UX",
+        "user experience"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "mcp-telegram-agent 0.3.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/mcp-telegram-agent/0.3.1/",
+      "summary": "FastMCP-style MCP server empowering AI agents with full-featured Telegram Bot control: rich keyboards, local files, media albums, and interactive widgets.",
       "published_date": "2026-12-15",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -213,11 +154,31 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
-      "title": "UK regulator tells Meta to allow rival AI agents on WhatsApp",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/uk-regulator-tells-meta-to-allow-rival-ai-agents-on-whatsapp/articleshow/136746080.cms",
-      "summary": "Britain’s regulator ordered Meta to keep rival AI agents available on WhatsApp during its investigation. The Competition and Markets Authority opened its probe on December 9, examining Meta’s treatment of competing AI tools. An interim order issued on Decembe…",
+      "rank": 7,
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/14dbc3015ed6686c",
+      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That’s according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improve…",
+      "published_date": "2026-12-15",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "ai safety"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 8,
+      "title": "BULX AI – Simulate how a crowd of AI agents reacts to any scenario",
+      "source": "Betalist.com",
+      "url": "https://betalist.com/startups/bulx-ai",
+      "summary": "Simulate how a crowd of AI agents reacts to any scenario",
       "published_date": "2026-12-15",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
@@ -227,33 +188,69 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "禁止拿導入AI當解雇理由！勞動部今發布AI勞動指引",
+      "source": "Yahoo Entertainment",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8b46e33a-0c83-4ce4-a85d-0e9d8b1e7131",
+      "summary": "[Newtalk新聞] 為因應人工智慧（AI）技術快速發展及廣泛應用於職場，勞動部於今（15）日發布「雇主運用人工智慧之勞動權益保障指引」，以協助企業掌握運用AI時應注意的相關勞動法令及風險因應作法；指引中強調，需以人為決策與監督（Human-in-the-Loop）為原則運用AI。勞動部也強調，雇主不得單純以導入AI作為解雇員工的事由，解雇事由均須符合《勞動基準法》第11條5款的要件；若真的業務性質、內容明顯發生變化，也須符合法規第4款的要件。 數發部說明，今年1月14日我國公布施行《人工智慧基本法》，由國家科…",
+      "published_date": "2026-12-15",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "treering 0.3.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/treering/0.3.0/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-15",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "South Korea to Launch Free Nationwide AI Agents via Phone, Text, and TV",
-      "source": "Trak.in",
-      "url": "https://trak.in/stories/south-korea-free-nationwide-ai-for-all-agents/",
-      "summary": "Backed by domestic models from SK Telecom, Kakao, and KT, the government program brings task-completing AI assistants to citizens without requiring complex prompts.\nThe post South Korea to Launch Free Nationwide AI Agents via Phone, Text, and TV appeared firs…",
+      "title": "Why Responsible AI Skills Matter in Every Career",
+      "source": "Cisco.com",
+      "url": "https://blogs.cisco.com/learning/why-responsible-ai-skills-matter-in-every-career",
+      "summary": "Using AI responsibly becomes easier when you understand the foundations of AI. Start building responsible AI skills by learning how to verify AI outputs, protect sensitive information, and keep people in control.",
       "published_date": "2026-12-15",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "responsible ai"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 12,
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187070576",
-      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+      "title": "Building the factory floor for AI agents",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/building-the-factory-floor-for-ai-agents",
+      "summary": "An AI agent’s mistake can spread across systems. How should businesses limit its reach?",
       "published_date": "2026-12-15",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
@@ -268,47 +265,11 @@
     },
     {
       "rank": 13,
-      "title": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027",
-      "summary": "Andy Burnham warns G20 leaders that AI's incredible gains could be squandered if public trust in the technology was lost amid a 'catastrophic event'.",
-      "published_date": "2026-12-14",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai safety"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 14,
-      "title": "Mark Carney is pushing for governance AI, calls it a potential threat",
-      "source": "MobileSyrup",
-      "url": "https://mobilesyrup.com/2026/12/14/mark-carney-is-pushing-for-governance-ai-calls-it-a-potential-threat/",
-      "summary": "Prime Minister Mark Carney is warning other G20 leaders about the threats of AI, and is pushing for more governance over the technology.",
-      "published_date": "2026-12-14",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "governance"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 15,
-      "title": "Carney tells G20: ‘We are all under attack.’ Live updates here. - CTV News",
+      "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live - The Guardian",
       "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRmZHS21FRS1JM3I5YkxCVFp5TkFoVmJmVVNRV2xDVXhYRmlGTk1ZakpWclpzYnc3ZngxREtVNjY0VDlxLVo3ZldvYUFRcm5lS3laejUyNEtMVGRPdWlUVTljTEw5NnRDWUNURm55U0JvNnR1V0FPRnNtTmY4REEycUtaakhCZHFRVU96Y0QzV2FKazVPWFR5S3BSak5KTjFkcTN5VUtQeXNWT1RwRlV4bTgtc3FnZWxCWkRmVGdZbDFYbWYtcEEteG8wc2c0bEYyMkxR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDO61EL-grQglihkVSUsNwEhKR3ZZljCg0_YsoVQ5Hj24CF6VH0IrIW4bNog_vBASJ_avJrVJhYUIr2OWWVgITLuU41y350",
-      "summary": "<ol><li>Carney tells G20: ‘We are all under attack.’ Live updates here.  CTV News\r\n</li><li>Carney urges 'fiscal discipline,' AI guardrails at Trump's G20 summit in Miami  Castanet\r\n</li><li>Carney staying at Trump-owned hotel near Miami for G20 meeting  Nati…",
-      "published_date": "2026-12-14",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUdtM0Y0VFc4N2V5ZC1OYTBxckJKUDJfd3UwVlpSeGtjR2xRQVZqLXNUZGRfUlkxalpGNy1wM2pMRnZMWjNXeXNWOFRYMzF2RWhaVVozTTAxVUo4TU1FdXFlS3p0bXpwNmx5eVVaUlU5OVY1QmpSalFGZ1diTVJfUzZwMF85eXFuWVRfMHYtbFl3aU5BNWt0ZUJwWUx5dmh5b3ZrTDRaaFQwYVBUS29BMFo5VWc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xjDQeY84cUFRdPtG0DUfGiUD6vC7PxhngBnAULjLqruIQ6Ak7nGUNy2oYp_0p9Rx5UxRfyCsOcbr6Y6Swf27l4U3eyfail",
+      "summary": "<ol><li>Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live  The Guardian\r\n</li><li>G20 summit: Trump says he will discuss AI ‘guardrails’ with China’s Xi  Financial Times\r\n</li><li>“Silicon Empires”:…",
+      "published_date": "2026-12-15",
       "relevance_score": 7,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -317,33 +278,69 @@
       "institutional_signal": false,
       "matched_keywords": [
         "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "tapwright 2.2.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/tapwright/2.2.0/",
+      "summary": "Let AI agents operate real iPhones for QA, research and mobile workflows from Windows, Linux or macOS.",
+      "published_date": "2026-12-15",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "rosebyte-rba2 2.6.2",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/rosebyte-rba2/2.6.2/",
+      "summary": "RoseByte RBA2: verifiable archives and compression for code, text and AI agents. Edited versions stored once (content-defined chunking), optional LZMA2, SHA-256 on every file, open one file without unpacking. ChloHen split-key sealing (any K of N), quantum-sa…",
+      "published_date": "2026-12-15",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "Burnham hopeful he can get US and China to accept global AI agenda",
-      "source": "POLITICO.eu",
-      "url": "https://www.politico.eu/article/burnham-hopeful-he-can-get-us-and-china-to-accept-global-ai-agenda/",
-      "summary": "UK prime minister warns the world needs AI guardrails “pretty much now.”",
-      "published_date": "2026-12-14",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
+      "title": "daydream-review 0.55.2",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/daydream-review/0.55.2/",
+      "summary": "Agentic AI code review CLI for Git changes (Claude, Codex, Pi) that challenges each finding before reporting it",
+      "published_date": "2026-12-15",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail"
+        "agentic"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
       "rank": 17,
-      "title": "citation-doctor added to PyPI",
+      "title": "phlegyas 0.9.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/citation-doctor/",
-      "summary": "Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable. A Widget Shop micro-tool for AI agents.",
+      "url": "https://pypi.org/project/phlegyas/0.9.1/",
+      "summary": "Three-tier intelligent permission gate for AI agents — the ferryman at the gate",
       "published_date": "2026-12-15",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
@@ -358,10 +355,10 @@
     },
     {
       "rank": 18,
-      "title": "The Promise of AI Has Turned Into a Very Dark One",
-      "source": "Psychology Today",
-      "url": "https://www.psychologytoday.com/us/blog/the-philosopher-is-in/202612/the-promise-of-ai-has-turned-into-a-very-dark-one",
-      "summary": "Personal Perspective: Philosophers used to worry about AI agents having rights and autonomy in our shared future. Now we’re worried about AI wiping us off the face of the Earth.",
+      "title": "hpcagent-bench 1.1.7",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/hpcagent-bench/1.1.7/",
+      "summary": "A benchmark for AI agents that optimize numerical code: NumPy kernels, a judge, and speedup scoring.",
       "published_date": "2026-12-15",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
@@ -372,14 +369,14 @@
       "matched_keywords": [
         "ai agent"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "holddown 0.45.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/holddown/0.45.0/",
-      "summary": "A deterministic change firewall between AI agents and network devices",
+      "title": "Microsoft GitHub COO Kyle Daigle has a message for engineers on Coding: Future will not belong to whoever generates the most code, it will to those who can make",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-github-coo-kyle-daigle-has-a-message-for-engineers-on-coding-future-will-not-belong-to-whoever-generates-the-most-code-it-will-to-those-who-can-make/articleshow/136769766.cms",
+      "summary": "Microsoft GitHub COO Daigle says AI agents will shift software development from code generation towards reliable and secure production systems. He says verification, testing and security checks must accompany rising agent-generated code contributions througho…",
       "published_date": "2026-12-15",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
@@ -394,21 +391,21 @@
     },
     {
       "rank": 20,
-      "title": "hilus 0.2.3",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/hilus/0.2.3/",
-      "summary": "Python SDK and command-line tool for Hilus: query an organization's data, configure and test its AI agents, stream live calls and conversations, and work on its code.",
+      "title": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at the UN General Assembly",
+      "source": "Www.gov.uk",
+      "url": "https://www.gov.uk/government/speeches/as-ai-systems-become-more-capable-and-more-autonomous-governments-have-a-responsibility-to-ensure-that-the-risks-are-managed-and-understood-uk-stateme",
+      "summary": "Statement by Archie Young, UK Ambassador to the General Assembly, at the UN General Assembly meeting on Responsible AI.",
       "published_date": "2026-12-15",
       "relevance_score": 5,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "responsible ai"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     }
   ]
 }
