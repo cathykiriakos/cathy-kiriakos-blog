@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:42:44.108Z",
+  "generated_at": "2026-12-19T14:57:40.002Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 13
+      "item_count": 11
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 8
+      "item_count": 6
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 3
+      "item_count": 4
     }
   ],
   "institutional_signal": {
@@ -41,12 +41,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/02cd9833f1bb6444",
-      "summary": "AI safety just jumped from policy debate to boardroom priority after Microsoft and Amazon signed Donald Trump's super intelligence accord, and that ripple is reaching smaller AI governance and compliance players. Rising scrutiny, tougher audit expectations an…",
-      "published_date": "2026-12-17",
-      "relevance_score": 19,
+      "title": "Taking Up Second Committee Reports, General Assembly Adopts 36 Resolutions, 3 Decisions, including on Palestinian Natural Resources, AI Governance",
+      "source": "UN News",
+      "url": "https://press.un.org/en/2026/ga12820.doc.htm",
+      "summary": "Acting on the recommendations of its Second Committee (Economic and Financial), the General Assembly today adopted 36 resolutions, 31 by recorded vote, and 3 decisions. The texts addressed Palestinian sovereignty over natural resources, women in development, …",
+      "published_date": "2026-12-18",
+      "relevance_score": 18,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -54,116 +54,74 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai governance",
-        "governance",
-        "compliance",
-        "ai safety"
+        "governance"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 2,
-      "title": "In UX Design You Put People First",
-      "source": "Ixdf.org",
-      "url": "https://ixdf.org/literature/article/in-ux-design-you-put-people-first",
-      "summary": "You can use AI to quickly generate a working product. But how do you know whether people will understand it, trust it, or find it useful?UX design is fundamentally human-centered. Whether you design apps, websites, or other products and services, you put (and…",
-      "published_date": "2026-12-17",
-      "relevance_score": 15,
-      "primary_pillar": "human_centric_design",
+      "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+      "source": "Github.com",
+      "url": "https://github.com/mmajoris/firma",
+      "summary": "Article URL: https://github.com/mmajoris/firma\nComments URL: https://news.ycombinator.com/item?id=50951857\nPoints: 2\n# Comments: 0",
+      "published_date": "2026-12-18",
+      "relevance_score": 16,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "human-centered",
-        "UX"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 3,
-      "title": "mcp-seatbelt 0.3.6",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/mcp-seatbelt/0.3.6/",
-      "summary": "Deterministic guardrails for AI agents and MCP tool execution",
-      "published_date": "2026-12-17",
-      "relevance_score": 14,
-      "primary_pillar": "applied_ai",
+      "title": "Trump downplays prospects of US, China adopting joint AI guardrails",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/trump-downplays-prospects-of-us-china-adopting-joint-ai-guardrails-126121800092_1.html",
+      "summary": "Trump said he discussed AI safety during a lengthy dinner with Xi after the Group of 20 summit, including the possibility of 'mutual guardrails', still, the president expressed doubt it could be done",
+      "published_date": "2026-12-18",
+      "relevance_score": 15,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "guardrail"
+        "guardrail",
+        "ai safety"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 4,
-      "title": "Google is tightening the rules on third-party AI agents connecting to Gmail and Drive — here's what you need to know",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/google-is-tightening-the-rules-on-third-party-ai-agents-connecting-to-gmail-and-drive-heres-what-you-need-to-know",
-      "summary": "Google says AI agents should no longer connect via APIs – it wants agents to connect via MCP or CLI.",
-      "published_date": "2026-12-17",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
+      "title": "praxo-core 0.19.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.19.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-12-18",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "ai agent",
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 5,
-      "title": "EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
-      "source": "Antaranews.com",
-      "url": "https://en.antaranews.com/news/450434/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
-      "summary": "The EY organization today released findings from the first Trust in Agentic AI survey. Organizations with an agentic chain of control are more likely to cite ...",
-      "published_date": "2026-12-17",
-      "relevance_score": 11,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 6,
-      "title": "fusion-safety 0.1.15",
+      "title": "coalex 1.65.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/fusion-safety/0.1.15/",
-      "summary": "Measure and guard AI agents: safety and quality evaluation with a runtime guardrail",
-      "published_date": "2026-12-17",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 7,
-      "title": "Conquest Powers More Than 2.5 Million Financial Plans in Landmark 2026 as Demand Surges for Auditable, Verifiable AI Financial Advice",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/a7f83a1d3e61886d",
-      "summary": "Conquest opens direct access to independent US financial advisors, earns ISO AI governance certification and brings verifiable intelligence inside",
+      "url": "https://pypi.org/project/coalex/1.65.0/",
+      "summary": "Coalex Python SDK for AI governance observability",
       "published_date": "2026-12-17",
       "relevance_score": 10,
       "primary_pillar": "governance_as_code",
@@ -175,15 +133,53 @@
         "ai governance",
         "governance"
       ],
-      "sentiment": "positive"
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "coalex 1.64.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/coalex/1.64.1/",
+      "summary": "Coalex Python SDK for AI governance observability",
+      "published_date": "2026-12-17",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "aua 0.57.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/aua/0.57.0/",
+      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
+      "published_date": "2026-12-18",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
     },
     {
       "rank": 8,
-      "title": "superlocalmemory 4.2.41",
+      "title": "android-ui-analyser 0.57.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/superlocalmemory/4.2.41/",
-      "summary": "The governed memory brain for AI agents: one local memory for Claude Code, Codex, Cursor, Copilot, ChatGPT and any MCP client",
-      "published_date": "2026-12-17",
+      "url": "https://pypi.org/project/android-ui-analyser/0.57.0/",
+      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
+      "published_date": "2026-12-18",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -198,11 +194,11 @@
     },
     {
       "rank": 9,
-      "title": "adhistory-mcp 0.14.0",
+      "title": "exomind 0.6.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/adhistory-mcp/0.14.0/",
-      "summary": "MCP server for AI agents: competitor Google ads, App Store/Google Play reviews, jobs from Workday/Greenhouse/Lever/Ashby/BambooHR and remote job boards, FDA recalls, SEC EDGAR filings, journalist requests, PDF tables, bank statements, invoices, email list cle…",
-      "published_date": "2026-12-17",
+      "url": "https://pypi.org/project/exomind/0.6.1/",
+      "summary": "ExoMind — Local-first Markdown + SQLite second brain for desktop AI agents and mobile Claude, ChatGPT, and Gemini (12-tool stdio/HTTP MCP + OAuth 2.1 + OpenAPI 3.1).",
+      "published_date": "2026-12-18",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -217,11 +213,11 @@
     },
     {
       "rank": 10,
-      "title": "fabrouter 0.3.21",
+      "title": "datahub-agent-context 1.9.0.7rc1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/fabrouter/0.3.21/",
-      "summary": "Your agent designs it. FabRouter makes it shop-ready. Open part templates, manufacturability checks and an MCP connector for AI agents.",
-      "published_date": "2026-12-17",
+      "url": "https://pypi.org/project/datahub-agent-context/1.9.0.7rc1/",
+      "summary": "MCP tools for AI agents to search and query your DataHub metadata catalog — works with Claude, Cursor, Copilot, and any MCP-compatible AI assistant",
+      "published_date": "2026-12-18",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -236,6 +232,98 @@
     },
     {
       "rank": 11,
+      "title": "swarmcns 2.5.2",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/swarmcns/2.5.2/",
+      "summary": "SwarmCNS (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native coordination, verification, and MCP server.",
+      "published_date": "2026-12-18",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "hol-guard 3.63.0a131",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/hol-guard/3.63.0a131/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-18",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
+      "title": "Explained: Meta's ban on external AI agents on WhatsApp over which Facebook-parent to face government questioning",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/explained-metas-ban-on-external-ai-agents-on-whatsapp-over-which-facebook-parent-to-face-government-questioning/articleshow/136855964.cms",
+      "summary": "India’s IT ministry is preparing to question Meta about WhatsApp restrictions that block third-party, general-purpose AI assistants. Meta argues its Business API is not intended to distribute such services, despite recently launching Muse in India. The rules …",
+      "published_date": "2026-12-18",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "Press Release | 21st Internet Governance Forum wraps up in Nairobi, charting shared responsibility in the age of AI",
+      "source": "UN News",
+      "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/internet-governance-forum-closes-nairobi/",
+      "summary": "The 21st annual meeting of the Internet Governance Forum (IGF) concluded today in Nairobi, Kenya, celebrating a new chapter for global digital cooperation. Hosted by the Government of Kenya in collaboration with the United Nations Department of Economic and S…",
+      "published_date": "2026-12-18",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "Securing and Governing AI Agents: Predictions CIOs, CISOs, and CAIOs Can’t Ignore",
+      "source": "Starcio.com",
+      "url": "https://drive.starcio.com/2026/12/securing-and-governing-ai-agents-predictions-cios-cisos-and-caios-cant-ignore/",
+      "summary": "Compiled expert predictions for securing and governing AI agents in 2027. It emphasizes evolving agent identity, least-privilege data access, dedicated management roles, accountability, observability, reversibility, and defenses against manipulation. As auton…",
+      "published_date": "2026-12-18",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
       "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
       "source": "Kdnuggets.com",
       "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
@@ -253,123 +341,11 @@
       "sentiment": "positive"
     },
     {
-      "rank": 12,
-      "title": "Arm Stock Extends Explosive Rally After Anthropic Deal to Let AI Agents Control Robots and Factory Machines",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/arm-shares-anthropic-ai-hardware-standard-1880822",
-      "summary": "Arm shares gained about 20% over two sessions after the company announced a partnership with Anthropic to develop a standard for AI agents operating robots, sensors and industrial equipment.",
-      "published_date": "2026-12-17",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 13,
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c3fd66e22f958534",
-      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-      "published_date": "2026-12-17",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "ferroguard 0.4.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ferroguard/0.4.0/",
-      "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
-      "published_date": "2026-12-17",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "llm application",
-        "responsible ai"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "asga added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/asga/",
-      "summary": "Agentic Sovereign Governance Architecture (ASGA) — deterministic runtime governance and SKILL.md anti-drift toolkit for AI coding agents.",
-      "published_date": "2026-12-17",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "AI regulation is becoming a battle of incentives",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/2f2f5039ec67c1bd",
-      "summary": "As frontier AI development becomes one of the most heated political talking points, both politicians and tech industry figureheads want a say in how to regulate it.\nOn Wednesday, Hakeem Jeffries, min...",
-      "published_date": "2026-12-17",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 17,
-      "title": "Double-Charge Bench Catches AI Agents Double-Wiring $25,000 on Raw HTTP 500 Errors",
-      "source": "Lockergnome.com",
-      "url": "https://lockergnome.com/double-charge-bench-ai-agents-http-500-wire/",
-      "summary": "An open-source Node.js test suite from Digbijoy Labs shows six models failing raw server errors until the tool contract spells out what to check next.",
-      "published_date": "2026-12-16",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 18,
-      "title": "highflame 1.1.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/highflame/1.1.0/",
-      "summary": "Python SDK for Highflame AI guardrails",
+      "title": "World leaders deliver dire AI warnings in push for global regulation",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384",
+      "summary": "The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.",
       "published_date": "2026-12-17",
       "relevance_score": 7,
       "primary_pillar": "governance_as_code",
@@ -380,10 +356,10 @@
       "matched_keywords": [
         "guardrail"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "title": "LostCarPark Drupal Blog: Advent Calendar day 17 - Learning AI the user-centred way, with Drupal",
       "source": "Lostcarpark.com",
       "url": "https://lostcarpark.com/advent/2026/17/drupal-ai",
@@ -401,11 +377,29 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "title": "AI doesn’t make accessibility expertise less important. It changes how expertise scales",
       "source": "TechRadar",
       "url": "https://www.techradar.com/pro/ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-scales",
       "summary": "AI doesn’t replace accessibility expertise. It changes how that expertise scales across digital experiences.",
+      "published_date": "2026-12-17",
+      "relevance_score": 6,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "accessibility"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 20,
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "source": "Smashingmagazine.com",
+      "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
       "published_date": "2026-12-17",
       "relevance_score": 6,
       "primary_pillar": "human_centric_design",
