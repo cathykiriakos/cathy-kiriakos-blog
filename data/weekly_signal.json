@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:57:40.002Z",
+  "generated_at": "2026-12-20T15:10:46.682Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 11
+      "item_count": 16
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 6
+      "item_count": 4
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 4
+      "item_count": 1
     }
   ],
   "institutional_signal": {
@@ -41,31 +41,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "Taking Up Second Committee Reports, General Assembly Adopts 36 Resolutions, 3 Decisions, including on Palestinian Natural Resources, AI Governance",
-      "source": "UN News",
-      "url": "https://press.un.org/en/2026/ga12820.doc.htm",
-      "summary": "Acting on the recommendations of its Second Committee (Economic and Financial), the General Assembly today adopted 36 resolutions, 31 by recorded vote, and 3 decisions. The texts addressed Palestinian sovereignty over natural resources, women in development, …",
+      "title": "AI Agents in Microsoft Teams (2027): How MSPs Turn Teams Into an Agentic Sales & Marketing Workspace",
+      "source": "Scaleintelligence.dev",
+      "url": "https://www.scaleintelligence.dev/blog/ai-agents-in-microsoft-teams-2027",
+      "summary": "How MSPs and B2B revenue teams replace isolated Teams chatbots with an MCP connected agentic workspace for hot lead feeds, call prep, and outreach.",
       "published_date": "2026-12-18",
       "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 2,
-      "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
-      "source": "Github.com",
-      "url": "https://github.com/mmajoris/firma",
-      "summary": "Article URL: https://github.com/mmajoris/firma\nComments URL: https://news.ycombinator.com/item?id=50951857\nPoints: 2\n# Comments: 0",
-      "published_date": "2026-12-18",
-      "relevance_score": 16,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
@@ -73,26 +54,48 @@
       "institutional_signal": false,
       "matched_keywords": [
         "MCP",
+        "agentic",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 3,
-      "title": "Trump downplays prospects of US, China adopting joint AI guardrails",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/trump-downplays-prospects-of-us-china-adopting-joint-ai-guardrails-126121800092_1.html",
-      "summary": "Trump said he discussed AI safety during a lengthy dinner with Xi after the Group of 20 summit, including the possibility of 'mutual guardrails', still, the president expressed doubt it could be done",
+      "rank": 2,
+      "title": "10 SOC 2 Compliance Platforms to Have on Your Radar in 2027",
+      "source": "hackernoon.com",
+      "url": "https://hackernoon.com/10-soc-2-compliance-platforms-to-have-on-your-radar-in-2027",
+      "summary": "Compare the 10 of the best SOC 2 compliance software platforms for 2027 across evidence automation, AI governance, pricing and audit readiness.",
       "published_date": "2026-12-18",
-      "relevance_score": 15,
+      "relevance_score": 16,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail",
-        "ai safety"
+        "ai governance",
+        "governance",
+        "compliance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 3,
+      "title": "nbos 4.1.46",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nbos/4.1.46/",
+      "summary": "BOS (BrainOS) for Python — AI agents with tools, skills, memory, MCP and a multi-agent event bus, on a Rust core.",
+      "published_date": "2026-12-19",
+      "relevance_score": 12,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent",
+        "multi-agent"
       ],
       "sentiment": "neutral"
     },
@@ -118,49 +121,48 @@
     },
     {
       "rank": 5,
-      "title": "coalex 1.65.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/coalex/1.65.0/",
-      "summary": "Coalex Python SDK for AI governance observability",
-      "published_date": "2026-12-17",
+      "title": "How to Let Your AI Coding Agent Debug in Chrome With DevTools MCP",
+      "source": "Hongkiat.com",
+      "url": "https://www.hongkiat.com/blog/?p=74558",
+      "summary": "Connect Chrome DevTools to Claude Code, Codex, Cursor or Copilot so your agent can read console errors, network calls and performance traces itself.\nThe post How to Let Your AI Coding Agent Debug in Chrome With DevTools MCP appeared first on Hongkiat.",
+      "published_date": "2026-12-18",
       "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 6,
-      "title": "coalex 1.64.1",
+      "title": "cruxible 0.8.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/coalex/1.64.1/",
-      "summary": "Coalex Python SDK for AI governance observability",
-      "published_date": "2026-12-17",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "url": "https://pypi.org/project/cruxible/0.8.2/",
+      "summary": "Local-first, Git-backed state engine for AI agents: cited, reviewable claims, deterministic Python pipelines, and graduated autonomy over CLI, MCP, and Python SDK.",
+      "published_date": "2026-12-19",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 7,
-      "title": "aua 0.57.0",
+      "title": "g8-mcp-server 0.250.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/aua/0.57.0/",
-      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
-      "published_date": "2026-12-18",
+      "url": "https://pypi.org/project/g8-mcp-server/0.250.0/",
+      "summary": "graph8 MCP server - GTM operations for AI agents",
+      "published_date": "2026-12-19",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -175,11 +177,11 @@
     },
     {
       "rank": 8,
-      "title": "android-ui-analyser 0.57.0",
+      "title": "memtomem-stm 0.8.3",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/android-ui-analyser/0.57.0/",
-      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
-      "published_date": "2026-12-18",
+      "url": "https://pypi.org/project/memtomem-stm/0.8.3/",
+      "summary": "MCP proxy for AI agents: compresses and caches tool responses, and surfaces relevant memories from memtomem LTM",
+      "published_date": "2026-12-19",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -194,11 +196,11 @@
     },
     {
       "rank": 9,
-      "title": "exomind 0.6.1",
+      "title": "procage 0.9.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/exomind/0.6.1/",
-      "summary": "ExoMind — Local-first Markdown + SQLite second brain for desktop AI agents and mobile Claude, ChatGPT, and Gemini (12-tool stdio/HTTP MCP + OAuth 2.1 + OpenAPI 3.1).",
-      "published_date": "2026-12-18",
+      "url": "https://pypi.org/project/procage/0.9.0/",
+      "summary": "Sandbox subprocesses from Python: run commands in macOS Seatbelt or Linux Landlock, seccomp and namespaces, for AI agents, MCP servers and build tools",
+      "published_date": "2026-12-19",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -213,10 +215,10 @@
     },
     {
       "rank": 10,
-      "title": "datahub-agent-context 1.9.0.7rc1",
+      "title": "screenbox-mcp added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/datahub-agent-context/1.9.0.7rc1/",
-      "summary": "MCP tools for AI agents to search and query your DataHub metadata catalog — works with Claude, Cursor, Copilot, and any MCP-compatible AI assistant",
+      "url": "https://pypi.org/project/screenbox-mcp/",
+      "summary": "Virtual desktops for AI agents via MCP",
       "published_date": "2026-12-18",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -232,49 +234,11 @@
     },
     {
       "rank": 11,
-      "title": "swarmcns 2.5.2",
+      "title": "openbrowser-ai 0.1.228",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/swarmcns/2.5.2/",
-      "summary": "SwarmCNS (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native coordination, verification, and MCP server.",
-      "published_date": "2026-12-18",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "hol-guard 3.63.0a131",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.63.0a131/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
-      "published_date": "2026-12-18",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 13,
-      "title": "Explained: Meta's ban on external AI agents on WhatsApp over which Facebook-parent to face government questioning",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/explained-metas-ban-on-external-ai-agents-on-whatsapp-over-which-facebook-parent-to-face-government-questioning/articleshow/136855964.cms",
-      "summary": "India’s IT ministry is preparing to question Meta about WhatsApp restrictions that block third-party, general-purpose AI assistants. Meta argues its Business API is not intended to distribute such services, despite recently launching Muse in India. The rules …",
-      "published_date": "2026-12-18",
+      "url": "https://pypi.org/project/openbrowser-ai/0.1.228/",
+      "summary": "Agentic browser automation for AI agents using raw CDP",
+      "published_date": "2026-12-19",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -282,7 +246,45 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "agentic",
         "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "openbrowser-ai 0.1.227",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/openbrowser-ai/0.1.227/",
+      "summary": "Agentic browser automation for AI agents using raw CDP",
+      "published_date": "2026-12-19",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
+      "title": "‘This Congress stops working for Trump’: Schumer unveils Democratic plan, puts AI oversight in focus",
+      "source": "The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/this-congress-stops-working-for-trump-schumer-unveils-democratic-plan-puts-ai-oversight-in-focus/videoshow/136872815.cms",
+      "summary": "<p>Senate Democratic Leader Chuck Schumer and fellow Democrats have unveiled their legislative agenda for the incoming 120th Congress, outlining a two-phase plan to lower costs, strengthen oversight and curb corruption in Washington. Joined by Senators Brian …",
+      "published_date": "2026-12-19",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai oversight"
       ],
       "sentiment": "neutral"
     },
@@ -324,11 +326,11 @@
     },
     {
       "rank": 16,
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "source": "Kdnuggets.com",
-      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-      "published_date": "2026-12-17",
+      "title": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
+      "source": "Oreilly.com",
+      "url": "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
+      "summary": "Openness has come back and driven a new wave of innovation every time dominant platforms lock things down. With AI agents acting as gatekeepers between people and every market, the next wave may not arrive on its own. It needs to be designed and built, starti…",
+      "published_date": "2026-12-18",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -342,11 +344,29 @@
     },
     {
       "rank": 17,
-      "title": "World leaders deliver dire AI warnings in push for global regulation",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384",
-      "summary": "The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.",
-      "published_date": "2026-12-17",
+      "title": "Show HN: NovaCPP – Single-binary C++17 full-stack web and agentic AI framework",
+      "source": "Github.com",
+      "url": "https://github.com/CfRadar/NovaCPP",
+      "summary": "A reactive C++ web framework implementing a declarative component structure and automatic session isolation for high-performance full-stack web applications. - CfRadar/NovaCPP",
+      "published_date": "2026-12-18",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "highflame 1.2.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/highflame/1.2.0/",
+      "summary": "Python SDK for Highflame AI guardrails",
+      "published_date": "2026-12-19",
       "relevance_score": 7,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -356,59 +376,41 @@
       "matched_keywords": [
         "guardrail"
       ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 18,
-      "title": "LostCarPark Drupal Blog: Advent Calendar day 17 - Learning AI the user-centred way, with Drupal",
-      "source": "Lostcarpark.com",
-      "url": "https://lostcarpark.com/advent/2026/17/drupal-ai",
-      "summary": "Advent Calendar day 17 - Learning AI the user-centred way, with Drupal\njames\nThu, 12/17/2026 - 12:00\n\n\n \n\n\n\n \n Most AI stories are about what the technology can do. Emma Horrell’s  are about what people actually need from it. Emma leads UX at the University o…",
-      "published_date": "2026-12-17",
-      "relevance_score": 6,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "UX"
-      ],
       "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "AI doesn’t make accessibility expertise less important. It changes how expertise scales",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-scales",
-      "summary": "AI doesn’t replace accessibility expertise. It changes how that expertise scales across digital experiences.",
+      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+      "source": "Kdnuggets.com",
+      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
       "published_date": "2026-12-17",
-      "relevance_score": 6,
-      "primary_pillar": "human_centric_design",
+      "relevance_score": 7,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "accessibility"
+        "ai agent"
       ],
-      "sentiment": "neutral"
+      "sentiment": "positive"
     },
     {
       "rank": 20,
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "source": "Smashingmagazine.com",
-      "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-      "published_date": "2026-12-17",
-      "relevance_score": 6,
-      "primary_pillar": "human_centric_design",
+      "title": "steuermaschine 0.51.3",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/steuermaschine/0.51.3/",
+      "summary": "The artificial helmsman: a coordinator CLI that steers work from a change to a live release, for AI agents and a human owner.",
+      "published_date": "2026-12-19",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "accessibility"
+        "ai agent"
       ],
       "sentiment": "neutral"
     }
