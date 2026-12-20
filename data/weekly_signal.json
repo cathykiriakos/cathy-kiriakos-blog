@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:10:46.682Z",
+  "generated_at": "2026-12-20T17:35:19.578Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 16
+      "item_count": 14
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 4
+      "item_count": 5
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 1
+      "item_count": 3
     }
   ],
   "institutional_signal": {
@@ -81,21 +81,21 @@
     },
     {
       "rank": 3,
-      "title": "nbos 4.1.46",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/nbos/4.1.46/",
-      "summary": "BOS (BrainOS) for Python — AI agents with tools, skills, memory, MCP and a multi-agent event bus, on a Rust core.",
-      "published_date": "2026-12-19",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169032",
+      "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging…",
+      "published_date": "2026-12-18",
+      "relevance_score": 13,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "multi-agent"
+        "governance",
+        "human-centered"
       ],
       "sentiment": "neutral"
     },
@@ -121,6 +121,24 @@
     },
     {
       "rank": 5,
+      "title": "Show HN: ResearchBook – Local, open-source NotebookLM alternative with MCP",
+      "source": "Github.com",
+      "url": "https://github.com/researchbook-team/ResearchBook",
+      "summary": "Open-source NotebookLM alternative. Chat with PDFs, Word files, slides and web pages. Check citations and search locally with the MCP server for Claude Code, Codex and Antigravity. Sổ tay AI hỏi đá...",
+      "published_date": "2026-12-19",
+      "relevance_score": 10,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
       "title": "How to Let Your AI Coding Agent Debug in Chrome With DevTools MCP",
       "source": "Hongkiat.com",
       "url": "https://www.hongkiat.com/blog/?p=74558",
@@ -138,30 +156,11 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
-      "title": "cruxible 0.8.2",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/cruxible/0.8.2/",
-      "summary": "Local-first, Git-backed state engine for AI agents: cited, reviewable claims, deterministic Python pipelines, and graduated autonomy over CLI, MCP, and Python SDK.",
-      "published_date": "2026-12-19",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 7,
-      "title": "g8-mcp-server 0.250.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/g8-mcp-server/0.250.0/",
-      "summary": "graph8 MCP server - GTM operations for AI agents",
+      "title": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+      "source": "Github.com",
+      "url": "https://github.com/lucas-gonzales-dev/pkgpls",
+      "summary": "Your AI agent stops guessing Linux packages: when a command fails for a missing library, it gets the real package, checked against the distro&#39;s signed repositories. Claude Code plugin, MCP serv...",
       "published_date": "2026-12-19",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -173,14 +172,14 @@
         "MCP",
         "ai agent"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
       "rank": 8,
-      "title": "memtomem-stm 0.8.3",
+      "title": "aua 0.64.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/memtomem-stm/0.8.3/",
-      "summary": "MCP proxy for AI agents: compresses and caches tool responses, and surfaces relevant memories from memtomem LTM",
+      "url": "https://pypi.org/project/aua/0.64.0/",
+      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
       "published_date": "2026-12-19",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -196,10 +195,10 @@
     },
     {
       "rank": 9,
-      "title": "procage 0.9.0",
+      "title": "android-ui-analyser 0.64.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/procage/0.9.0/",
-      "summary": "Sandbox subprocesses from Python: run commands in macOS Seatbelt or Linux Landlock, seccomp and namespaces, for AI agents, MCP servers and build tools",
+      "url": "https://pypi.org/project/android-ui-analyser/0.64.0/",
+      "summary": "Give AI agents eyes on Android, iOS-simulator and web UIs: structured elements with stable IDs, not pixels. CLI + MCP server.",
       "published_date": "2026-12-19",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -215,6 +214,25 @@
     },
     {
       "rank": 10,
+      "title": "hol-guard 3.63.0a149",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/hol-guard/3.63.0a149/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-19",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
       "title": "screenbox-mcp added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/screenbox-mcp/",
@@ -233,30 +251,11 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 11,
-      "title": "openbrowser-ai 0.1.228",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.228/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
-      "published_date": "2026-12-19",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 12,
-      "title": "openbrowser-ai 0.1.227",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/openbrowser-ai/0.1.227/",
-      "summary": "Agentic browser automation for AI agents using raw CDP",
+      "title": "Blog — Boostila Germany | AI Agents, Digital Marketing & Growth",
+      "source": "Boostila.com",
+      "url": "https://www.boostila.com/blog/",
+      "summary": "Practical articles on AI agents, digital marketing and growth for businesses in Europe, the GCC and worldwide.",
       "published_date": "2026-12-19",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
@@ -265,13 +264,86 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
         "ai agent"
       ],
-      "sentiment": "neutral"
+      "sentiment": "positive"
     },
     {
       "rank": 13,
+      "title": "openbrowser-ai 0.1.231",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/openbrowser-ai/0.1.231/",
+      "summary": "Agentic browser automation for AI agents using raw CDP",
+      "published_date": "2026-12-19",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/773962ed578f7280",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "published_date": "2026-12-19",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "An office in Berkeley incubated several AI safety groups now trying to hold labs to account. Under intense scrutiny, they are having to grow up fast",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
+      "summary": "Groups like METR and Redwood Research went from the fringe to the center of the AI industry's self-regulation. But their access to the labs depends on the companies they're meant to scrutinize, and the tension is starting to show.",
+      "published_date": "2026-12-19",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai safety"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
+      "title": "openbrowser-ai 0.1.230",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/openbrowser-ai/0.1.230/",
+      "summary": "Agentic browser automation for AI agents using raw CDP",
+      "published_date": "2026-12-19",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
       "title": "‘This Congress stops working for Trump’: Schumer unveils Democratic plan, puts AI oversight in focus",
       "source": "The Times of India",
       "url": "https://economictimes.indiatimes.com/news/international/world-news/this-congress-stops-working-for-trump-schumer-unveils-democratic-plan-puts-ai-oversight-in-focus/videoshow/136872815.cms",
@@ -289,7 +361,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 14,
+      "rank": 18,
       "title": "Press Release | 21st Internet Governance Forum wraps up in Nairobi, charting shared responsibility in the age of AI",
       "source": "UN News",
       "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/internet-governance-forum-closes-nairobi/",
@@ -307,7 +379,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 15,
+      "rank": 19,
       "title": "Securing and Governing AI Agents: Predictions CIOs, CISOs, and CAIOs Can’t Ignore",
       "source": "Starcio.com",
       "url": "https://drive.starcio.com/2026/12/securing-and-governing-ai-agents-predictions-cios-cisos-and-caios-cant-ignore/",
@@ -325,92 +397,20 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 16,
-      "title": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
-      "source": "Oreilly.com",
-      "url": "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
-      "summary": "Openness has come back and driven a new wave of innovation every time dominant platforms lock things down. With AI agents acting as gatekeepers between people and every market, the next wave may not arrive on its own. It needs to be designed and built, starti…",
-      "published_date": "2026-12-18",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 17,
-      "title": "Show HN: NovaCPP – Single-binary C++17 full-stack web and agentic AI framework",
-      "source": "Github.com",
-      "url": "https://github.com/CfRadar/NovaCPP",
-      "summary": "A reactive C++ web framework implementing a declarative component structure and automatic session isolation for high-performance full-stack web applications. - CfRadar/NovaCPP",
-      "published_date": "2026-12-18",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 18,
-      "title": "highflame 1.2.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/highflame/1.2.0/",
-      "summary": "Python SDK for Highflame AI guardrails",
-      "published_date": "2026-12-19",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 19,
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "source": "Kdnuggets.com",
-      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-      "published_date": "2026-12-17",
-      "relevance_score": 7,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "positive"
-    },
-    {
       "rank": 20,
-      "title": "steuermaschine 0.51.3",
+      "title": "treering 0.3.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/steuermaschine/0.51.3/",
-      "summary": "The artificial helmsman: a coordinator CLI that steers work from a change to a live release, for AI agents and a human owner.",
+      "url": "https://pypi.org/project/treering/0.3.1/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
       "published_date": "2026-12-19",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     }
