@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files (keys belong in the host's settings, not git)
+.env
+.env.*
+!.env.example
+
+# Notes and vaults (never in this public repo)
+.obsidian/
+Vaults/
+.context-capture/
