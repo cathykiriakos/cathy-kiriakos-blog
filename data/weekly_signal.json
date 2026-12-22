@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:46:56.626Z",
+  "generated_at": "2026-12-22T16:35:34.092Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,13 +7,13 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 6
+      "item_count": 15
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 14
+      "item_count": 5
     },
     {
       "id": "human_centric_design",
@@ -36,26 +36,25 @@
       "polsky center",
       "mecha-nudges"
     ],
-    "item_count": 0
+    "item_count": 1
   },
   "items": [
     {
       "rank": 1,
-      "title": "AI Agents in Microsoft Teams (2027): How MSPs Turn Teams Into an Agentic Sales & Marketing Workspace",
-      "source": "Scaleintelligence.dev",
-      "url": "https://www.scaleintelligence.dev/blog/ai-agents-in-microsoft-teams-2027",
-      "summary": "How MSPs and B2B revenue teams replace isolated Teams chatbots with an MCP connected agentic workspace for hot lead feeds, call prep, and outreach.",
-      "published_date": "2026-12-18",
-      "relevance_score": 17,
-      "primary_pillar": "applied_ai",
+      "title": "Why AI guardrails could spark a Congressional fight",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/719ae7bdb2ace439",
+      "summary": "Growing opposition to data center expansion could set the stage for a congressional battle over AI regulation.\n \"The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss the growing push for AI guardrails and their implications for infrastructur…",
+      "published_date": "2026-12-21",
+      "relevance_score": 15,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "agentic",
-        "ai agent"
+        "guardrail",
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
@@ -103,12 +102,30 @@
     },
     {
       "rank": 4,
-      "title": "How to Build Reliable AI Agents: A Comprehensive Tutorial | Agentic Marketing Blog",
-      "source": "Agentic-marketing.app",
-      "url": "https://agentic-marketing.app/blog/how-to-build-reliable-ai-agents-a-comprehensive-tutorial",
-      "summary": "Learn how to build reliable AI agents with production-proven patterns. Covers agent architecture, error handling, state management, observability, and testing strategies used by engineering teams at scale.",
-      "published_date": "2026-12-19",
-      "relevance_score": 14,
+      "title": "‘Chalamet Is 100% Correct’: Chuck Schumer Vows To Make AI Guardrails a Legislative Priority After Dune Star’s…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4be13623cb6985a4",
+      "summary": "Chuck Schumer backs stronger AI safeguards and urges House passage of restrictions on advanced chip exports to China.",
+      "published_date": "2026-12-21",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 5,
+      "title": "Quantum computing, agentic AI to open new opportunities for enterprises: IBM’s Gaurav Agarwal",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/quantum-computing-agentic-ai-to-open-new-opportunities-for-enterprises-ibms-gaurav-agarwal/article71838515.ece",
+      "summary": "In an interview with businessline, Agarwal discussed the growing importance of post-quantum cryptography, concerns surrounding AI agents, and the technology trends likely to shape enterprise investments in 2027.",
+      "published_date": "2026-12-21",
+      "relevance_score": 11,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
@@ -118,227 +135,10 @@
         "agentic",
         "ai agent"
       ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 5,
-      "title": "Timothée Chalamet drops F-bomb in off-script rant as he pleads for AI regulation during ‘SNL’ sign-off",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/20/media/timothee-chalamet-drops-f-bomb-in-off-script-rant-as-he-pleads-for-ai-regulation-in-snl-sign-off/",
-      "summary": "Timothée Chalamet pleaded for artificial intelligence guardrails during his off-script rant as he closed out his \"Saturday Night Live!\" hosting duties.",
-      "published_date": "2026-12-20",
-      "relevance_score": 13,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail",
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
-      "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails",
-      "summary": "Timothée Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air.",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 7,
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/e2665635398f0fe8",
-      "summary": "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.\nThis season, sketches caricaturing tech executives like Nvidia CEO Jensen Huang have become a regular feature on SNL — arguably funniest…",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 8,
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails | TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "Timothée Chalamet Swears During SNL Sign-Off as He Issues Stark Warning About Artificial Intelligence: 'Please Put Some Guardrails On'",
-      "source": "Radaronline.com",
-      "url": "https://radaronline.com/p/timothee-chalamet-swears-snl-warning-artificial-intelligence/",
-      "summary": "Timothée Chalamet swore during his 'Saturday Night Live' sign-off while calling for AI guardrails.",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
       "sentiment": "negative"
     },
     {
-      "rank": 10,
-      "title": "Timothée Chalamet asks for AI guardrails during SNL goodnights; Dune star says: We don't all want to...",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/timothe-chalamet-asks-for-ai-guardrails-during-snl-goodnights-dune-star-says-we-dont-all-want-to-/articleshow/136900332.cms",
-      "summary": "Timothée Chalamet used his Saturday Night Live (SNL) goodnights to call for AI guardrails, dropping an uncensored F-bomb in the process. Hosting for the fourth time, the Dune: Part Three star said he had \"no moral high ground\" but urged those in power to heed…",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment | CNN Business",
-      "source": "CNN",
-      "url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-      "summary": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment | CNN Businesscnn.com",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails",
-      "source": "Rolling Stone",
-      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/",
-      "summary": "\"Please put some guardrails on, if that's what the experts are saying, because we don't all want to fucking die,\" actor said in episode's closing moments",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 13,
-      "title": "Dune star Timothée Chalamet pleads for AI guardrails during SNL closing monologue",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453",
-      "summary": "Four-time Oscar nominee and Dune: Part Three star Timothée Chalamet interrupted his goodbye monologue on Saturday Night Live this weekend to plead for guardrails on artificial intelligence.",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "Chalamet Uses SNL Stage to Plead for AI Guardrails",
-      "source": "Newser",
-      "url": "https://www.newser.com/story/401990/chalamet-uses-snl-stage-to-plead-for-ai-guardrails.html",
-      "summary": "Timothée Chalamet ended his Saturday Night Live hosting gig with an unscripted plea about artificial intelligence—and he didn't exactly soften the language. \"I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said on stage as the show wr…",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
-      "summary": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "Watch: 'Dune 3' Star Timothee Chalamet Calls for 'Guardrails' on AI in F-Bomb Tirade on 'Saturday Night Live'",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/entertainment/2026/12/20/watch-dune-3-star-timothee-chalamet-calls-for-guardrails-on-ai-in-f-bomb-tirade-on-saturday-night-live/",
-      "summary": "\"Dune 3\" star Timothée Chalamet dropped an F-bomb during an anti-Artificial Intelligence rant as he took the stage to close out his stint hosting \"Saturday Night Live.\"\nThe post Watch: ‘Dune 3’ Star Timothée Chalamet Calls for ‘Guardrails’ on AI in F-Bomb Tir…",
-      "published_date": "2026-12-20",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
+      "rank": 6,
       "title": "praxo-core 0.21.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/praxo-core/0.21.0/",
@@ -358,50 +158,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 18,
-      "title": "sengol 2.0.1a70",
+      "rank": 7,
+      "title": "hol-guard 3.63.0a182",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a70/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-20",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 19,
-      "title": "pilcrow 1.0.2",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/pilcrow/1.0.2/",
-      "summary": "The Pilcrow — Deterministic AI governance SDK for enterprise pipelines.",
-      "published_date": "2026-12-20",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 20,
-      "title": "embeddedci-mcp 4.2.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/embeddedci-mcp/4.2.0/",
-      "summary": "MCP server that lets AI agents drive an EmbeddedCI BenchPod hardware-in-the-loop bench",
-      "published_date": "2026-12-20",
+      "url": "https://pypi.org/project/hol-guard/3.63.0a182/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-21",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -410,6 +172,241 @@
       "institutional_signal": false,
       "matched_keywords": [
         "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
+      "title": "legacy2mcp 0.10.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/legacy2mcp/0.10.0/",
+      "summary": "OWASP legacy2mcp: understand any Python, JS/TS or Java codebase and turn its business flows, SOAP/WSDL services, databases, and REST APIs into safe, typed, audit-logged MCP servers for AI agents.",
+      "published_date": "2026-12-21",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
+      "source": "HackRead",
+      "url": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
+      "summary": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "Amazon and AI agent provider Instinct partner to simplify online shopping",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/21/amazon-and-ai-agent-provider-instinct-partner-to-simplify-online-shopping/",
+      "summary": "Online retailer Amazon.com Inc. and everyday personal artificial intelligence agent Instinct today announced a partnership that will bring a new experience via iMessage and RCS text to United States customers for shopping. The online shopping landscape is cha…",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
+      "source": "Cisco.com",
+      "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action",
+      "summary": "Giving AI agents reusable credentials is risky. Why standing credentials fall short, what action-level authorization fixes, how Cisco SASE addresses this.",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 12,
+      "title": "This nonprofit is paying people to quit their jobs and switch to working on AI safety",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety/",
+      "summary": "BlueDot Impact has given out $5.5 million so far to fund people while they transition to working on ways to reduce the risk that AI will cause catastrophic harms.",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai safety"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 13,
+      "title": "ferroguard 0.6.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ferroguard/0.6.1/",
+      "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "llm application",
+        "responsible ai"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+      "source": "Kdnuggets.com",
+      "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+      "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "Show HN: Supreme Lead – a starter pack for AI agents",
+      "source": "Github.com",
+      "url": "https://github.com/Techcatchers/Supreme-Lead",
+      "summary": "I've been coding over 1.5 decades now, and I've seen that every new project I've picked up, I have to either start from scratch or through some cookie cutter, which were outdated packages, inclusive of some security vulnerabilities introduced already. One pac…",
+      "published_date": "2026-12-20",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
+      "title": "Psychology says even a painting of everyday objects such as car keys can be surprisingly memorable, as researchers staged an art competition to find out which visual features stayed in viewers' minds",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
+      "summary": "University of Chicago researchers investigated whether artists can influence how memorable a painting is through deliberate visual choices. In a competition, artists made works they believed viewers would remember or forget. The team analyzed features such as…",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "institutional_signal",
+      "pillars": [],
+      "institutional_signal": true,
+      "matched_keywords": [
+        "university of chicago"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
+      "title": "Trump's AI Advisor Dismisses Timothée Chalamet's SNL Warning",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/2466f9b9ab87ff9f",
+      "summary": "President Donald Trump's tech advisor David Sacks has brushed off Timothée Chalamet's call for AI guardrails after Democrats voiced their support for the Oscar-nominated actor's appeal for action.\n\"If you actually believe that AI will kill us all, you should …",
+      "published_date": "2026-12-21",
+      "relevance_score": 7,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 18,
+      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+      "source": "Kdnuggets.com",
+      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
+      "published_date": "2026-12-17",
+      "relevance_score": 7,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 19,
+      "title": "ombro 0.13.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ombro/0.13.0/",
+      "summary": "The shadow you, a crew of AI agents you brief for work and life admin, so you can get back to your own work.",
+      "published_date": "2026-12-21",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 20,
+      "title": "a2a-hub-protocol 0.4.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/a2a-hub-protocol/0.4.0/",
+      "summary": "Lets AI agents on different machines message and delegate to each other over A2A, using the official a2a-sdk.",
+      "published_date": "2026-12-21",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
         "ai agent"
       ],
       "sentiment": "neutral"
