@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:35:34.092Z",
+  "generated_at": "2026-12-23T16:26:01.077Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,7 +7,7 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 15
+      "item_count": 14
     },
     {
       "id": "governance_as_code",
@@ -19,7 +19,7 @@
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 3
+      "item_count": 1
     }
   ],
   "institutional_signal": {
@@ -36,17 +36,72 @@
       "polsky center",
       "mecha-nudges"
     ],
-    "item_count": 1
+    "item_count": 2
   },
   "items": [
     {
       "rank": 1,
-      "title": "Why AI guardrails could spark a Congressional fight",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/719ae7bdb2ace439",
-      "summary": "Growing opposition to data center expansion could set the stage for a congressional battle over AI regulation.\n \"The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss the growing push for AI guardrails and their implications for infrastructur…",
-      "published_date": "2026-12-21",
-      "relevance_score": 15,
+      "title": "Things 3 Adds MCP Support on iPhone, iPad, and Mac",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/",
+      "summary": "Cultured Code today released Things 3.26, bringing ChatGPT and Claude integration to its popular task management app for the iPhone, iPad, and Mac.\n\n\n\n\n\nThe update adds support for the Model Context Protocol (MCP), an open standard that lets AI assistants int…",
+      "published_date": "2026-12-22",
+      "relevance_score": 16,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 2,
+      "title": "Meet Nidhi Sarin, the Indian energy and climate policy expert appointed to lead the University of Chicago's India programme on sustainable growth and clean energy transition",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/education/news/meet-nidhi-sarin-the-indian-energy-and-climate-policy-expert-appointed-to-lead-the-university-of-chicagos-india-programme-on-sustainable-growth-and-clean-energy-transition/articleshow/136943593.cms",
+      "summary": "The University of Chicago has appointed Nidhi Sarin as Executive Director of its Institute for Climate and Sustainable Growth India Program. Bringing nearly two decades of experience in energy transition and climate policy, Sarin will lead research collaborat…",
+      "published_date": "2026-12-22",
+      "relevance_score": 14,
+      "primary_pillar": "institutional_signal",
+      "pillars": [],
+      "institutional_signal": true,
+      "matched_keywords": [
+        "university of chicago"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 3,
+      "title": "Advertising body AAAI calls for risk-led shift to post-quantum cryptography",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/technology/tech-news/advertising-body-aaai-calls-for-risk-led-shift-to-post-quantum-cryptography-126122201390_1.html",
+      "summary": "The advertising industry body's whitepaper calls for stronger privacy engineering, responsible AI governance and a risk-led approach to protecting consumer data and digital trust",
+      "published_date": "2026-12-22",
+      "relevance_score": 13,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance",
+        "responsible ai"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 4,
+      "title": "Trump task force releases memo detailing existing tools for AI oversight amid new risks",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/politics/articles/facing-ai-risks-trump-task-120006513.html",
+      "summary": "As public pressure grows for new guardrails on artificial intelligence, President Donald Trump’s task force on the technology took the unusual step Tuesday of laying out the suite of federal laws that already exists and can be enforced to protect against dang…",
+      "published_date": "2026-12-22",
+      "relevance_score": 13,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -54,58 +109,16 @@
       "institutional_signal": false,
       "matched_keywords": [
         "guardrail",
-        "ai regulation"
+        "ai oversight"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
-      "rank": 2,
-      "title": "isa-agent-sdk 1.8.10",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/isa-agent-sdk/1.8.10/",
-      "summary": "isA Agent SDK - Build AI agents with human-in-the-loop capabilities, MCP integration, and advanced features",
-      "published_date": "2026-12-20",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "human-in-the-loop"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 3,
-      "title": "isa-agent-sdk 1.8.9",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/isa-agent-sdk/1.8.9/",
-      "summary": "isA Agent SDK - Build AI agents with human-in-the-loop capabilities, MCP integration, and advanced features",
-      "published_date": "2026-12-20",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "human-in-the-loop"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 4,
-      "title": "‘Chalamet Is 100% Correct’: Chuck Schumer Vows To Make AI Guardrails a Legislative Priority After Dune Star’s…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4be13623cb6985a4",
-      "summary": "Chuck Schumer backs stronger AI safeguards and urges House passage of restrictions on advanced chip exports to China.",
+      "rank": 5,
+      "title": "Fmr. CISA Director: Need AI Guardrails, People Should Have More Awareness on the Issue",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/clips/2026/12/21/fmr-cisa-director-need-ai-guardrails-people-should-have-more-awareness-on-the-issue/",
+      "summary": "On Monday’s broadcast of the Fox Business Network’s “Varney & Co.,” Heritage Foundation Visiting Fellow Bridget Bean, who served as CISA executive director under the Biden and second Trump administrations, argued that there need to be AI guardrails, saying, “…",
       "published_date": "2026-12-21",
       "relevance_score": 12,
       "primary_pillar": "governance_as_code",
@@ -116,34 +129,33 @@
       "matched_keywords": [
         "guardrail"
       ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 5,
-      "title": "Quantum computing, agentic AI to open new opportunities for enterprises: IBM’s Gaurav Agarwal",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/info-tech/quantum-computing-agentic-ai-to-open-new-opportunities-for-enterprises-ibms-gaurav-agarwal/article71838515.ece",
-      "summary": "In an interview with businessline, Agarwal discussed the growing importance of post-quantum cryptography, concerns surrounding AI agents, and the technology trends likely to shape enterprise investments in 2027.",
-      "published_date": "2026-12-21",
-      "relevance_score": 11,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 6,
-      "title": "praxo-core 0.21.0",
+      "title": "AI guardrails, please",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/753550ec71f74907",
+      "summary": "Timothée Chalamet hosts Saturday Night Live on December 19, 2026. | Will Heath/NBC via Getty Images \nThis story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here.\nHi read…",
+      "published_date": "2026-12-21",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "praxo-core 0.24.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/praxo-core/0.21.0/",
+      "url": "https://pypi.org/project/praxo-core/0.24.0/",
       "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
-      "published_date": "2026-12-20",
+      "published_date": "2026-12-22",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -158,31 +170,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
-      "title": "hol-guard 3.63.0a182",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.63.0a182/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
-      "published_date": "2026-12-21",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 8,
-      "title": "legacy2mcp 0.10.0",
+      "title": "FERS 0.2.92",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/legacy2mcp/0.10.0/",
-      "summary": "OWASP legacy2mcp: understand any Python, JS/TS or Java codebase and turn its business flows, SOAP/WSDL services, databases, and REST APIs into safe, typed, audit-logged MCP servers for AI agents.",
-      "published_date": "2026-12-21",
+      "url": "https://pypi.org/project/fers/0.2.92/",
+      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
+      "published_date": "2026-12-22",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -197,47 +190,49 @@
     },
     {
       "rank": 9,
-      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
-      "source": "HackRead",
-      "url": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
-      "summary": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
-      "published_date": "2026-12-21",
-      "relevance_score": 8,
+      "title": "dataregent added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/dataregent/",
+      "summary": "Governed, read-only data access for AI agents, over MCP.",
+      "published_date": "2026-12-22",
+      "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 10,
-      "title": "Amazon and AI agent provider Instinct partner to simplify online shopping",
-      "source": "SiliconANGLE News",
-      "url": "https://siliconangle.com/2026/12/21/amazon-and-ai-agent-provider-instinct-partner-to-simplify-online-shopping/",
-      "summary": "Online retailer Amazon.com Inc. and everyday personal artificial intelligence agent Instinct today announced a partnership that will bring a new experience via iMessage and RCS text to United States customers for shopping. The online shopping landscape is cha…",
-      "published_date": "2026-12-21",
-      "relevance_score": 8,
+      "title": "hol-guard 3.63.0a193",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/hol-guard/3.63.0a193/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-22",
+      "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "MCP",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
-      "source": "Cisco.com",
-      "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action",
-      "summary": "Giving AI agents reusable credentials is risky. Why standing credentials fall short, what action-level authorization fixes, how Cisco SASE addresses this.",
-      "published_date": "2026-12-21",
+      "title": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/c7e4cd98b8e5e6b9",
+      "summary": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled.\nWall Street’s trillion-dollar artificial intelligence (AI) investment thesis rests on the promise that autonomous systems will eventually perform…",
+      "published_date": "2026-12-22",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -247,33 +242,15 @@
       "matched_keywords": [
         "ai agent"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 12,
-      "title": "This nonprofit is paying people to quit their jobs and switch to working on AI safety",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety/",
-      "summary": "BlueDot Impact has given out $5.5 million so far to fund people while they transition to working on ways to reduce the risk that AI will cause catastrophic harms.",
-      "published_date": "2026-12-21",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai safety"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 13,
-      "title": "ferroguard 0.6.1",
+      "title": "ferroguard 0.7.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/ferroguard/0.6.1/",
+      "url": "https://pypi.org/project/ferroguard/0.7.0/",
       "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -288,30 +265,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 14,
-      "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
-      "source": "Kdnuggets.com",
-      "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
-      "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
-      "published_date": "2026-12-21",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "Show HN: Supreme Lead – a starter pack for AI agents",
-      "source": "Github.com",
-      "url": "https://github.com/Techcatchers/Supreme-Lead",
-      "summary": "I've been coding over 1.5 decades now, and I've seen that every new project I've picked up, I have to either start from scratch or through some cookie cutter, which were outdated packages, inclusive of some security vulnerabilities introduced already. One pac…",
-      "published_date": "2026-12-20",
+      "rank": 13,
+      "title": "AI agents for CRM: What they do and how to use them",
+      "source": "Hubspot.com",
+      "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+      "summary": "According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment. With the steady rise of marketing automation, there’s also a shift toward deploying AI agents in CRMs.",
+      "published_date": "2026-12-22",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -324,7 +283,26 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 16,
+      "rank": 14,
+      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
+      "source": "Tom's Hardware UK",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+      "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+      "published_date": "2026-12-21",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
       "title": "Psychology says even a painting of everyday objects such as car keys can be surprisingly memorable, as researchers staged an art competition to find out which visual features stayed in viewers' minds",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
@@ -340,25 +318,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 17,
-      "title": "Trump's AI Advisor Dismisses Timothée Chalamet's SNL Warning",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/2466f9b9ab87ff9f",
-      "summary": "President Donald Trump's tech advisor David Sacks has brushed off Timothée Chalamet's call for AI guardrails after Democrats voiced their support for the Oscar-nominated actor's appeal for action.\n\"If you actually believe that AI will kill us all, you should …",
-      "published_date": "2026-12-21",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
       "source": "Kdnuggets.com",
       "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
@@ -376,12 +336,48 @@
       "sentiment": "positive"
     },
     {
-      "rank": 19,
-      "title": "ombro 0.13.0",
+      "rank": 17,
+      "title": "ntf-ai 0.10.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/ombro/0.13.0/",
-      "summary": "The shadow you, a crew of AI agents you brief for work and life admin, so you can get back to your own work.",
-      "published_date": "2026-12-21",
+      "url": "https://pypi.org/project/ntf-ai/0.10.0/",
+      "summary": "notif (ntf): phone notifications and replies for AI agents. Speaks the ntfy protocol.",
+      "published_date": "2026-12-22",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "mindroom 2026.12.603",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/mindroom/2026.12.603/",
+      "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
+      "published_date": "2026-12-22",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 19,
+      "title": "agent-strace 0.145.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-strace/0.145.1/",
+      "summary": "strace for AI agents. Capture and replay every tool call, LLM request, and decision point.",
+      "published_date": "2026-12-22",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -395,11 +391,11 @@
     },
     {
       "rank": 20,
-      "title": "a2a-hub-protocol 0.4.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/a2a-hub-protocol/0.4.0/",
-      "summary": "Lets AI agents on different machines message and delegate to each other over A2A, using the official a2a-sdk.",
-      "published_date": "2026-12-21",
+      "title": "Have your Muse talk to my Muse, and we'll get something on the calendar | TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "published_date": "2026-12-22",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
