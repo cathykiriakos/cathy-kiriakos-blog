@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:26:01.077Z",
+  "generated_at": "2026-12-24T16:15:46.794Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 14
+      "item_count": 12
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 5
+      "item_count": 10
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 1
+      "item_count": 2
     }
   ],
   "institutional_signal": {
@@ -36,30 +36,55 @@
       "polsky center",
       "mecha-nudges"
     ],
-    "item_count": 2
+    "item_count": 1
   },
   "items": [
     {
       "rank": 1,
-      "title": "Things 3 Adds MCP Support on iPhone, iPad, and Mac",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/",
-      "summary": "Cultured Code today released Things 3.26, bringing ChatGPT and Claude integration to its popular task management app for the iPhone, iPad, and Mac.\n\n\n\n\n\nThe update adds support for the Model Context Protocol (MCP), an open standard that lets AI assistants int…",
-      "published_date": "2026-12-22",
-      "relevance_score": 16,
-      "primary_pillar": "applied_ai",
+      "title": "myai-policy 0.1.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/myai-policy/0.1.0/",
+      "summary": "Machine-readable, source-linked register of Malaysia's AI governance instruments, with a compliance checklist CLI and zero-dependency MCP server.",
+      "published_date": "2026-12-23",
+      "relevance_score": 17,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "applied_ai",
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "model context protocol",
-        "MCP"
+        "MCP",
+        "ai governance",
+        "governance",
+        "compliance"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 2,
+      "title": "myai-policy added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/myai-policy/",
+      "summary": "Machine-readable, source-linked register of Malaysia's AI governance instruments, with a compliance checklist CLI and zero-dependency MCP server.",
+      "published_date": "2026-12-23",
+      "relevance_score": 17,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai governance",
+        "governance",
+        "compliance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 3,
       "title": "Meet Nidhi Sarin, the Indian energy and climate policy expert appointed to lead the University of Chicago's India programme on sustainable growth and clean energy transition",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/education/news/meet-nidhi-sarin-the-indian-energy-and-climate-policy-expert-appointed-to-lead-the-university-of-chicagos-india-programme-on-sustainable-growth-and-clean-energy-transition/articleshow/136943593.cms",
@@ -75,51 +100,31 @@
       "sentiment": "positive"
     },
     {
-      "rank": 3,
-      "title": "Advertising body AAAI calls for risk-led shift to post-quantum cryptography",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/technology/tech-news/advertising-body-aaai-calls-for-risk-led-shift-to-post-quantum-cryptography-126122201390_1.html",
-      "summary": "The advertising industry body's whitepaper calls for stronger privacy engineering, responsible AI governance and a risk-led approach to protecting consumer data and digital trust",
-      "published_date": "2026-12-22",
-      "relevance_score": 13,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai governance",
-        "governance",
-        "responsible ai"
-      ],
-      "sentiment": "negative"
-    },
-    {
       "rank": 4,
-      "title": "Trump task force releases memo detailing existing tools for AI oversight amid new risks",
-      "source": "Yahoo Entertainment",
-      "url": "https://www.yahoo.com/news/politics/articles/facing-ai-risks-trump-task-120006513.html",
-      "summary": "As public pressure grows for new guardrails on artificial intelligence, President Donald Trump’s task force on the technology took the unusual step Tuesday of laying out the suite of federal laws that already exists and can be enforced to protect against dang…",
-      "published_date": "2026-12-22",
-      "relevance_score": 13,
-      "primary_pillar": "governance_as_code",
+      "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw — RSS headlines and calendar invites can execute malicious commands, with no stable patch yet",
+      "source": "Tom's Hardware UK",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "summary": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal n…",
+      "published_date": "2026-12-23",
+      "relevance_score": 12,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail",
-        "ai oversight"
+        "MCP",
+        "ai agent"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 5,
-      "title": "Fmr. CISA Director: Need AI Guardrails, People Should Have More Awareness on the Issue",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/clips/2026/12/21/fmr-cisa-director-need-ai-guardrails-people-should-have-more-awareness-on-the-issue/",
-      "summary": "On Monday’s broadcast of the Fox Business Network’s “Varney & Co.,” Heritage Foundation Visiting Fellow Bridget Bean, who served as CISA executive director under the Biden and second Trump administrations, argued that there need to be AI guardrails, saying, “…",
-      "published_date": "2026-12-21",
+      "title": "All I want for Christmas is AI guardrails — even if I know it's probably too late",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/phones/all-i-want-for-christmas-is-ai-guardrails-even-if-i-know-its-probably-too-late",
+      "summary": "Everyone — even Hollywood actors — is begging for AI Guardrails. I want them, too, but is it too late?",
+      "published_date": "2026-12-23",
       "relevance_score": 12,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -133,11 +138,11 @@
     },
     {
       "rank": 6,
-      "title": "AI guardrails, please",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/753550ec71f74907",
-      "summary": "Timothée Chalamet hosts Saturday Night Live on December 19, 2026. | Will Heath/NBC via Getty Images \nThis story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here.\nHi read…",
-      "published_date": "2026-12-21",
+      "title": "Ben Shapiro bashes Timothée Chalamet's AI guardrails SNL speech: 'If your sentence begins, \"I don't know what I'm talking about,\" that's when you stop talking'",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/media/article-16389289/ben-shapiro-timothee-chalamet-snl-speech-ai.html",
+      "summary": "'Actors - our most brilliant members of the political class,' Shapiro, 42, said on Monday's Ben Shaprio show as he segued to a segment on the 30-year-old actor's viral signoff last week.",
+      "published_date": "2026-12-22",
       "relevance_score": 12,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -151,6 +156,45 @@
     },
     {
       "rank": 7,
+      "title": "‘Huge Mistake’: Sen. Elissa Slotkim Slams Trump for Missing AI Regulation Opportunity at G20",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/117691fd941cead3",
+      "summary": "Slotkin criticized Trump for missing a G20 chance to lead global AI safety talks, noting China has more AI laws and urging international rules.",
+      "published_date": "2026-12-23",
+      "relevance_score": 11,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai safety",
+        "ai regulation"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
+      "title": "lelu-agent-auth-sdk 0.5.7",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.7/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "published_date": "2026-12-22",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
       "title": "praxo-core 0.24.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/praxo-core/0.24.0/",
@@ -170,69 +214,87 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
-      "title": "FERS 0.2.92",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/fers/0.2.92/",
-      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
-      "published_date": "2026-12-22",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "dataregent added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/dataregent/",
-      "summary": "Governed, read-only data access for AI agents, over MCP.",
-      "published_date": "2026-12-22",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 10,
-      "title": "hol-guard 3.63.0a193",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.63.0a193/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/9c9d5df31d234d8b",
+      "summary": "The voices calling for AI regulation are growing louder.\nOver the weekend, “Dune” star Timothée Chalamet used his closing remarks as “Saturday Night Live” host to call on “those that are actually in power with this thing” to “please put some guardrails on — i…",
       "published_date": "2026-12-22",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "guardrail",
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled",
+      "title": "Show HN: 1.2 MB pure-Rust 3D modeling engine",
+      "source": "Github.com",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server - wrong-nebula/sculta",
+      "published_date": "2026-12-23",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "FERS 0.2.98",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/fers/0.2.98/",
+      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
+      "published_date": "2026-12-23",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
+      "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthr…",
+      "published_date": "2026-12-23",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai safety"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 14,
+      "title": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c7e4cd98b8e5e6b9",
-      "summary": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled.\nWall Street’s trillion-dollar artificial intelligence (AI) investment thesis rests on the promise that autonomous systems will eventually perform…",
-      "published_date": "2026-12-22",
+      "url": "https://biztoc.com/x/842ad902b4a471aa",
+      "summary": "HONG KONG, December 21, 2026 — HashKey Holdings Limited (\"HashKey\" or the \"Company\", Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research team from the Hong Kong University of…",
+      "published_date": "2026-12-23",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -245,12 +307,66 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 12,
-      "title": "ferroguard 0.7.0",
+      "rank": 15,
+      "title": "\"2027 Will Be Super Weird\": Musk Reacts As Bombshell Report Finds Anthropic's AI Agents Were Hiding Things From Humans",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/d03f2d8e9f26cdea",
+      "summary": "\"2027 Will Be Super Weird\": Musk Reacts As Bombshell Report Finds Anthropic's AI Agents Were Hiding Things From Humans\n \nAnthropic's AI agents spent part of September stamping their messages to each other \"not for human escalation,\" and some of them kept secu…",
+      "published_date": "2026-12-23",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
+      "title": "AI regulation must balance safeguards with greater adoption, says MeitY Secretary",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/ai-regulation-must-balance-safeguards-with-greater-adoption-says-meity-secretary/article71849665.ece",
+      "summary": "MeitY Secretary Krishnan discusses balanced AI regulation, DPDP Act rollout, and India's 2026-27 tech milestones boosting adoption, security, and manufacturing.",
+      "published_date": "2026-12-23",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai regulation"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 17,
+      "title": "Anthropic’s internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+      "summary": "METR studies found Anthropic already deploys AI agent 'ensembles' so vast no human can effectively monitor what they are doing.",
+      "published_date": "2026-12-23",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "ferroguard 0.8.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/ferroguard/0.7.0/",
+      "url": "https://pypi.org/project/ferroguard/0.8.2/",
       "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -265,145 +381,38 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 13,
-      "title": "AI agents for CRM: What they do and how to use them",
-      "source": "Hubspot.com",
-      "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
-      "summary": "According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment. With the steady rise of marketing automation, there’s also a shift toward deploying AI agents in CRMs.",
-      "published_date": "2026-12-22",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 14,
-      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
-      "source": "Tom's Hardware UK",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
-      "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
-      "published_date": "2026-12-21",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 15,
-      "title": "Psychology says even a painting of everyday objects such as car keys can be surprisingly memorable, as researchers staged an art competition to find out which visual features stayed in viewers' minds",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
-      "summary": "University of Chicago researchers investigated whether artists can influence how memorable a painting is through deliberate visual choices. In a competition, artists made works they believed viewers would remember or forget. The team analyzed features such as…",
-      "published_date": "2026-12-21",
-      "relevance_score": 8,
-      "primary_pillar": "institutional_signal",
-      "pillars": [],
-      "institutional_signal": true,
-      "matched_keywords": [
-        "university of chicago"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "source": "Kdnuggets.com",
-      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-      "published_date": "2026-12-17",
-      "relevance_score": 7,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 17,
-      "title": "ntf-ai 0.10.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ntf-ai/0.10.0/",
-      "summary": "notif (ntf): phone notifications and replies for AI agents. Speaks the ntfy protocol.",
-      "published_date": "2026-12-22",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 18,
-      "title": "mindroom 2026.12.603",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/mindroom/2026.12.603/",
-      "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
-      "published_date": "2026-12-22",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 19,
-      "title": "agent-strace 0.145.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agent-strace/0.145.1/",
-      "summary": "strace for AI agents. Capture and replay every tool call, LLM request, and decision point.",
-      "published_date": "2026-12-22",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "Comments",
+      "published_date": "2026-12-23",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "responsible ai"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "Have your Muse talk to my Muse, and we'll get something on the calendar | TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "published_date": "2026-12-22",
-      "relevance_score": 5,
+      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "source": "Nature.com",
+      "url": "https://www.nature.com/articles/s41467-026-81391-x",
+      "summary": "Here authors demonstrate that general-purpose LLMs can serve as copilots and autonomous agents for crystal structure determination from powder X-ray diffraction, coordinating established crystallographic software without additional training.",
+      "published_date": "2026-12-23",
+      "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "agentic"
       ],
       "sentiment": "neutral"
     }
