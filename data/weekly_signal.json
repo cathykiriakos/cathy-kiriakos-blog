@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:00:02.742Z",
+  "generated_at": "2026-12-27T18:19:09.832Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,13 +7,13 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 13
+      "item_count": 12
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 7
+      "item_count": 8
     },
     {
       "id": "human_centric_design",
@@ -36,7 +36,7 @@
       "polsky center",
       "mecha-nudges"
     ],
-    "item_count": 1
+    "item_count": 2
   },
   "items": [
     {
@@ -98,6 +98,45 @@
     },
     {
       "rank": 4,
+      "title": "naas-abi 8.34.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/naas-abi/8.34.1/",
+      "summary": "Multi-agent orchestrator and knowledge graph management system for AI orchestration, providing comprehensive coordination of specialized AI agents and semantic data management capabilities",
+      "published_date": "2026-12-26",
+      "relevance_score": 12,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "orchestration",
+        "ai agent",
+        "multi-agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
+      "title": "agentic-memory-os 2.3.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agentic-memory-os/2.3.0/",
+      "summary": "A comprehensive memory layer for AI agents providing persistent, semantic + episodic memory",
+      "published_date": "2026-12-26",
+      "relevance_score": 11,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "agentic",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
       "title": "sentinel-llm-gateway 2.3.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/sentinel-llm-gateway/2.3.0/",
@@ -116,7 +155,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "sentinel-llm-gateway 2.2.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/sentinel-llm-gateway/2.2.0/",
@@ -135,7 +174,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "sentinel-llm-gateway added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/sentinel-llm-gateway/",
@@ -154,26 +193,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 7,
-      "title": "Centre releases consultation paper on AI regulation",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/info-tech/centre-releases-consultation-paper-on-ai-regulation/article71854127.ece",
-      "summary": "Centre releases a technology-neutral, innovation-friendly AI regulation consultation paper outlining harms, existing laws, and need for coordinated, transparent governance.",
-      "published_date": "2026-12-24",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "governance",
-        "ai regulation"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "title": "pad-lattice 0.2.2",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pad-lattice/0.2.2/",
@@ -193,7 +213,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "praxo-core 0.26.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/praxo-core/0.26.0/",
@@ -213,30 +233,11 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 10,
-      "title": "dicom-docs-mcp 0.1.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/dicom-docs-mcp/0.1.0/",
-      "summary": "MCP server that gives AI agents offline access to the DICOM Standard",
-      "published_date": "2026-12-26",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 11,
-      "title": "dicom-docs-mcp 0.1.0rc1",
+      "title": "audio-mcp 0.5.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/dicom-docs-mcp/0.1.0rc1/",
-      "summary": "MCP server that gives AI agents offline access to the DICOM Standard",
+      "url": "https://pypi.org/project/audio-mcp/0.5.0/",
+      "summary": "Audio perception for AI agents: measure, see, compare, edit and synthesize sound over MCP.",
       "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -252,10 +253,10 @@
     },
     {
       "rank": 12,
-      "title": "dicom-docs-mcp added to PyPI",
+      "title": "psamvault-mcp 0.5.6",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/dicom-docs-mcp/",
-      "summary": "MCP server that gives AI agents offline access to the DICOM Standard",
+      "url": "https://pypi.org/project/psamvault-mcp/0.5.6/",
+      "summary": "MCP server for psamvault — lets AI agents use stored credentials without seeing them.",
       "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -271,10 +272,10 @@
     },
     {
       "rank": 13,
-      "title": "overshoulder 0.2.2",
+      "title": "mcp-trustlayer 0.2.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/overshoulder/0.2.2/",
-      "summary": "Your agent works in its window. Your desk stays yours. An MCP server that lets AI agents see, operate and record Windows apps.",
+      "url": "https://pypi.org/project/mcp-trustlayer/0.2.1/",
+      "summary": "A security gateway for AI agents that use MCP tools: a tricked agent can't send your data out.",
       "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
@@ -290,100 +291,26 @@
     },
     {
       "rank": 14,
-      "title": "hol-guard 3.64.0a31",
+      "title": "green-sarc 0.4.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.64.0a31/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "url": "https://pypi.org/project/green-sarc/0.4.2/",
+      "summary": "Green SARC — predictive cost + carbon governance layer for agentic AI systems, framework-agnostic",
       "published_date": "2026-12-26",
-      "relevance_score": 9,
+      "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai"
+        "applied_ai",
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "agentic",
+        "governance"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 15,
-      "title": "toolcue 0.8.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/toolcue/0.8.0/",
-      "summary": "Tool search for AI agents: finds the right MCP tools among hundreds in microseconds, without a model, and learns from use",
-      "published_date": "2026-12-26",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "ragops 2.10.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ragops/2.10.0/",
-      "summary": "Regression tests and explainable release gates for RAG and AI agents",
-      "published_date": "2026-12-26",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "RAG"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
-      "title": "anypdf2md 0.1.1",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/anypdf2md/0.1.1/",
-      "summary": "Local-first PDF to Markdown and HTML converter for LLMs, AI agents, RAG, and Obsidian. Built and tested mainly for scientific papers.",
-      "published_date": "2026-12-26",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "RAG"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 18,
-      "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
-      "source": "Saastr.com",
-      "url": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
-      "summary": "Ask ChatGPT or Claude for the best app in Calendly’s category and Calendly comes up #1 in both. 10K, our AI VP of Revenue, gave it a 55 out of 100. An app needs a 70 to make 10K’s shortlist. We compared ChatGPT and Claude rankings with 10K’s grades for 812 B2…",
-      "published_date": "2026-12-26",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 19,
       "title": "AI regulation paper: Industry, analysts have mixed reactions",
       "source": "BusinessLine",
       "url": "https://www.thehindubusinessline.com/info-tech/ai-regulation-paper-industry-analysts-have-mixed-reactions/article71856581.ece",
@@ -401,7 +328,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "title": "ftask 0.6.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/ftask/0.6.0/",
@@ -415,6 +342,77 @@
       "institutional_signal": false,
       "matched_keywords": [
         "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
+      "title": "mhlabs-agents added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/mhlabs-agents/",
+      "summary": "A domain-agnostic multi-agent framework with LangGraph, MCP, MongoDB, and pluggable LLM, secrets, storage and observability backends (Groq gpt-oss by default).",
+      "published_date": "2026-12-24",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "multi-agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "summary": "Congress can get guardrails without a cartel.",
+      "published_date": "2026-12-26",
+      "relevance_score": 7,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 19,
+      "title": "Psychology says even a painting of everyday objects such as car keys can be surprisingly memorable, as researchers staged an art competition to find out which visual features stayed in viewers' minds",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
+      "summary": "University of Chicago researchers investigated whether artists can influence how memorable a painting is through deliberate visual choices. In a competition, artists made works they believed viewers would remember or forget. The team analyzed features such as…",
+      "published_date": "2026-12-21",
+      "relevance_score": 7,
+      "primary_pillar": "institutional_signal",
+      "pillars": [],
+      "institutional_signal": true,
+      "matched_keywords": [
+        "university of chicago"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 20,
+      "title": "Show HN: ReiShI – Open-Source Autonomous RSI and Training Research Harness",
+      "source": "Github.com",
+      "url": "https://github.com/osailabs/ReiShI",
+      "summary": "Autonomous Recursive Self-Improvement (RSI) & LLM pretraining research harness with 60 MCP agent controls, Parquet/DuckDB telemetry, and Archive-as-Baseline scaling. - osailabs/ReiShI",
+      "published_date": "2026-12-26",
+      "relevance_score": 6,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP"
       ],
       "sentiment": "neutral"
     }
