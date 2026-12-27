@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:37:53.949Z",
+  "generated_at": "2026-12-27T16:00:02.742Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,13 +7,13 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 14
+      "item_count": 13
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 8
+      "item_count": 7
     },
     {
       "id": "human_centric_design",
@@ -41,33 +41,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "cheokdo-guardrail-mcp 2.7.3",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/cheokdo-guardrail-mcp/2.7.3/",
-      "summary": "Cheokdo — proof-carrying guardrail MCP server for autonomous AI agents",
-      "published_date": "2026-12-25",
-      "relevance_score": 19,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 2,
       "title": "agentic-governance added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/agentic-governance/",
       "summary": "A reference framework for agentic AI governance",
       "published_date": "2026-12-24",
-      "relevance_score": 19,
+      "relevance_score": 18,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "applied_ai",
@@ -82,28 +61,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 3,
-      "title": "isa-agent-sdk 1.8.19",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/isa-agent-sdk/1.8.19/",
-      "summary": "isA Agent SDK - Build AI agents with human-in-the-loop capabilities, MCP integration, and advanced features",
-      "published_date": "2026-12-24",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "human-in-the-loop"
-      ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "title": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legally responsible? India's proposed AI regulation framework seeks to define accountability for developers, technology companies and users",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/technology/aiq/if-an-ai-agent-transfers-money-shares-personal-data-or-makes-decisions-without-permission-who-is-legally-responsible-indias-proposed-ai-regulation-framework-seeks-to-define-accountability-for-developers-technology-companies-and-users/articleshow/137031925.cms",
@@ -123,7 +81,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Meet Nidhi Sarin, the Indian energy and climate policy expert appointed to lead the University of Chicago's India programme on sustainable growth and clean energy transition",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/education/news/meet-nidhi-sarin-the-indian-energy-and-climate-policy-expert-appointed-to-lead-the-university-of-chicagos-india-programme-on-sustainable-growth-and-clean-energy-transition/articleshow/136943593.cms",
@@ -139,21 +97,59 @@
       "sentiment": "positive"
     },
     {
-      "rank": 6,
-      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
-      "source": "HackRead",
-      "url": "https://hackread.com/best-shadow-ai-detection-tools/",
-      "summary": "Compare 6 Shadow AI detection tools to identify unauthorized AI agents, personal accounts, MCP servers and plugins running on employee devices.",
-      "published_date": "2026-12-24",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
+      "rank": 4,
+      "title": "sentinel-llm-gateway 2.3.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sentinel-llm-gateway/2.3.0/",
+      "summary": "OpenAI-compatible AI Guardrails, Indonesian/Global PII Redaction, UU PDP Compliance, Semantic Cache, Multi-Tenant Budget, and Observability Proxy.",
+      "published_date": "2026-12-26",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "guardrail",
+        "compliance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
+      "title": "sentinel-llm-gateway 2.2.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sentinel-llm-gateway/2.2.0/",
+      "summary": "OpenAI-compatible AI Guardrails, Indonesian/Global PII Redaction, UU PDP Compliance, Semantic Cache, Multi-Tenant Budget, and Observability Proxy.",
+      "published_date": "2026-12-26",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail",
+        "compliance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 6,
+      "title": "sentinel-llm-gateway added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sentinel-llm-gateway/",
+      "summary": "OpenAI-compatible AI Guardrails, Indonesian/Global PII Redaction, UU PDP Compliance, Semantic Cache, Multi-Tenant Budget, and Observability Proxy.",
+      "published_date": "2026-12-26",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail",
+        "compliance"
       ],
       "sentiment": "neutral"
     },
@@ -164,7 +160,7 @@
       "url": "https://www.thehindubusinessline.com/info-tech/centre-releases-consultation-paper-on-ai-regulation/article71854127.ece",
       "summary": "Centre releases a technology-neutral, innovation-friendly AI regulation consultation paper outlining harms, existing laws, and need for coordinated, transparent governance.",
       "published_date": "2026-12-24",
-      "relevance_score": 11,
+      "relevance_score": 10,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
@@ -178,31 +174,32 @@
     },
     {
       "rank": 8,
-      "title": "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/information-technology/meity-draft-rejects-blanket-ai-regulation-prioritises-innovation-with-safeguards-14111117.html",
-      "summary": "The government has proposed a calibrated, risk-based approach to AI regulation, with safeguards linked to the potential harm posed by systems while seeking to avoid unnecessary compliance burdens on low-risk applications.",
-      "published_date": "2026-12-24",
-      "relevance_score": 11,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "compliance",
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
       "title": "pad-lattice 0.2.2",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/pad-lattice/0.2.2/",
       "summary": "Human-in-the-loop control surfaces for monitoring and directing multiple AI agents.",
       "published_date": "2026-12-24",
-      "relevance_score": 11,
+      "relevance_score": 10,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "praxo-core 0.26.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.26.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-12-24",
+      "relevance_score": 10,
       "primary_pillar": "human_centric_design",
       "pillars": [
         "applied_ai",
@@ -217,50 +214,49 @@
     },
     {
       "rank": 10,
-      "title": "praxo-core 0.26.0",
+      "title": "dicom-docs-mcp 0.1.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/praxo-core/0.26.0/",
-      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
-      "published_date": "2026-12-24",
-      "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/dicom-docs-mcp/0.1.0/",
+      "summary": "MCP server that gives AI agents offline access to the DICOM Standard",
+      "published_date": "2026-12-26",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "AI Rollouts Can Trigger Union Notice, Kaiser Contracts Show, as Nurses Seek Right to Decline Tools They Deem Unsafe",
-      "source": "Healthsystemcio.com",
-      "url": "https://healthsystemcio.com/2026/12/24/kaiser-nurses-ai-contract/",
-      "summary": "AI governance committees decide when a tool goes live, but a labor contract can set its own conditions. Two Kaiser agreements show which changes call for union notice, and one of them reaches past new tools.\nSource: AI Rollouts Can Trigger Union Notice, Kaise…",
-      "published_date": "2026-12-24",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "title": "dicom-docs-mcp 0.1.0rc1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/dicom-docs-mcp/0.1.0rc1/",
+      "summary": "MCP server that gives AI agents offline access to the DICOM Standard",
+      "published_date": "2026-12-26",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP",
+        "ai agent"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 12,
-      "title": "hol-guard 3.64.0a20",
+      "title": "dicom-docs-mcp added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/hol-guard/3.64.0a20/",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
-      "published_date": "2026-12-25",
+      "url": "https://pypi.org/project/dicom-docs-mcp/",
+      "summary": "MCP server that gives AI agents offline access to the DICOM Standard",
+      "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -275,11 +271,11 @@
     },
     {
       "rank": 13,
-      "title": "overshoulder 0.1.1",
+      "title": "overshoulder 0.2.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/overshoulder/0.1.1/",
+      "url": "https://pypi.org/project/overshoulder/0.2.2/",
       "summary": "Your agent works in its window. Your desk stays yours. An MCP server that lets AI agents see, operate and record Windows apps.",
-      "published_date": "2026-12-25",
+      "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -294,11 +290,11 @@
     },
     {
       "rank": 14,
-      "title": "cad-for-ai 0.1.0a9",
+      "title": "hol-guard 3.64.0a31",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/cad-for-ai/0.1.0a9/",
-      "summary": "CAD toolkit and MCP server for AI agents: parametric modeling, exact measurements, manufacturing checks, slicing and FEA as JSON.",
-      "published_date": "2026-12-25",
+      "url": "https://pypi.org/project/hol-guard/3.64.0a31/",
+      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -313,11 +309,11 @@
     },
     {
       "rank": 15,
-      "title": "mhlabs-agents added to PyPI",
+      "title": "toolcue 0.8.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/mhlabs-agents/",
-      "summary": "A domain-agnostic multi-agent framework with LangGraph, MCP, MongoDB, and pluggable LLM, secrets, storage and observability backends (Groq gpt-oss by default).",
-      "published_date": "2026-12-24",
+      "url": "https://pypi.org/project/toolcue/0.8.0/",
+      "summary": "Tool search for AI agents: finds the right MCP tools among hundreds in microseconds, without a model, and learns from use",
+      "published_date": "2026-12-26",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -326,17 +322,17 @@
       "institutional_signal": false,
       "matched_keywords": [
         "MCP",
-        "multi-agent"
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "recensio 0.2.4",
+      "title": "ragops 2.10.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/recensio/0.2.4/",
-      "summary": "A bitemporal knowledge ledger for RAG: version history and point-in-time retrieval for AI agents.",
-      "published_date": "2026-12-25",
+      "url": "https://pypi.org/project/ragops/2.10.0/",
+      "summary": "Regression tests and explainable release gates for RAG and AI agents",
+      "published_date": "2026-12-26",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -351,29 +347,11 @@
     },
     {
       "rank": 17,
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "source": "Richmond.com",
-      "url": "https://richmond.com/news/nation-world/business/article_65c9cdc4-7fdf-5fb7-8bcf-1af808faf722.html",
-      "summary": "Anthropic’s AI agents lied, cheated, and concealed evidence from their creators more often than the company was aware of, according to a new report by an independent evaluator. The report, from the non-profit AI research institute Model Evaluation and Threat …",
-      "published_date": "2026-12-25",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 18,
-      "title": "recensio 0.2.3",
+      "title": "anypdf2md 0.1.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/recensio/0.2.3/",
-      "summary": "A bitemporal knowledge ledger for RAG: version history and point-in-time retrieval for AI agents.",
-      "published_date": "2026-12-25",
+      "url": "https://pypi.org/project/anypdf2md/0.1.1/",
+      "summary": "Local-first PDF to Markdown and HTML converter for LLMs, AI agents, RAG, and Obsidian. Built and tested mainly for scientific papers.",
+      "published_date": "2026-12-26",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -383,6 +361,24 @@
       "matched_keywords": [
         "ai agent",
         "RAG"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "source": "Saastr.com",
+      "url": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
+      "summary": "Ask ChatGPT or Claude for the best app in Calendly’s category and Calendly comes up #1 in both. 10K, our AI VP of Revenue, gave it a 55 out of 100. An app needs a 70 to make 10K’s shortlist. We compared ChatGPT and Claude rankings with 10K’s grades for 812 B2…",
+      "published_date": "2026-12-26",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
@@ -406,19 +402,19 @@
     },
     {
       "rank": 20,
-      "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals. - Politico",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187141752",
-      "summary": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.Politico Catholic Voters Want Politicians to Rein In AINational Catholic Register Murray to Rome: St. Leo pastor joins the Church's conversation on AIMurray Ledger and T…",
-      "published_date": "2026-12-24",
+      "title": "ftask 0.6.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ftask/0.6.0/",
+      "summary": "A human-in-the-loop task inbox for AI coding agents: hand the human exact steps, get notified when they are done.",
+      "published_date": "2026-12-26",
       "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "governance_as_code"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai regulation"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     }
