@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:19:09.832Z",
+  "generated_at": "2026-12-28T19:56:02.646Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 12
+      "item_count": 10
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 8
+      "item_count": 6
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 3
+      "item_count": 7
     }
   ],
   "institutional_signal": {
@@ -36,52 +36,11 @@
       "polsky center",
       "mecha-nudges"
     ],
-    "item_count": 2
+    "item_count": 1
   },
   "items": [
     {
       "rank": 1,
-      "title": "agentic-governance added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agentic-governance/",
-      "summary": "A reference framework for agentic AI governance",
-      "published_date": "2026-12-24",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 2,
-      "title": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legally responsible? India's proposed AI regulation framework seeks to define accountability for developers, technology companies and users",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/aiq/if-an-ai-agent-transfers-money-shares-personal-data-or-makes-decisions-without-permission-who-is-legally-responsible-indias-proposed-ai-regulation-framework-seeks-to-define-accountability-for-developers-technology-companies-and-users/articleshow/137031925.cms",
-      "summary": "India's MeitY consultation examines who should bear responsibility when autonomous AI agents act for users and organizations. It considers duties for developers, providers, deployers and users based on control, knowledge and contribution to harm. Suggested sa…",
-      "published_date": "2026-12-25",
-      "relevance_score": 14,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 3,
       "title": "Meet Nidhi Sarin, the Indian energy and climate policy expert appointed to lead the University of Chicago's India programme on sustainable growth and clean energy transition",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/education/news/meet-nidhi-sarin-the-indian-energy-and-climate-policy-expert-appointed-to-lead-the-university-of-chicagos-india-programme-on-sustainable-growth-and-clean-energy-transition/articleshow/136943593.cms",
@@ -97,12 +56,12 @@
       "sentiment": "positive"
     },
     {
-      "rank": 4,
-      "title": "naas-abi 8.34.1",
+      "rank": 2,
+      "title": "naas-abi 8.38.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/naas-abi/8.34.1/",
+      "url": "https://pypi.org/project/naas-abi/8.38.0/",
       "summary": "Multi-agent orchestrator and knowledge graph management system for AI orchestration, providing comprehensive coordination of specialized AI agents and semantic data management capabilities",
-      "published_date": "2026-12-26",
+      "published_date": "2026-12-27",
       "relevance_score": 12,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -117,21 +76,61 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
-      "title": "agentic-memory-os 2.3.0",
+      "rank": 3,
+      "title": "pushary 2.22.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/agentic-memory-os/2.3.0/",
-      "summary": "A comprehensive memory layer for AI agents providing persistent, semantic + episodic memory",
-      "published_date": "2026-12-26",
+      "url": "https://pypi.org/project/pushary/2.22.0/",
+      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification, with a phone call when they miss the push.",
+      "published_date": "2026-12-27",
       "relevance_score": 11,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "applied_ai",
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "ai agent"
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 4,
+      "title": "praxo-core 0.27.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/praxo-core/0.27.0/",
+      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
+      "published_date": "2026-12-27",
+      "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
+      "title": "pulumi-thoth 0.1.31",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/pulumi-thoth/0.1.31/",
+      "summary": "Pulumi provider for Aten Security Thoth AI governance control plane.",
+      "published_date": "2026-12-27",
+      "relevance_score": 10,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai governance",
+        "governance"
       ],
       "sentiment": "neutral"
     },
@@ -194,51 +193,49 @@
     },
     {
       "rank": 9,
-      "title": "pad-lattice 0.2.2",
+      "title": "memry 0.2.52",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/pad-lattice/0.2.2/",
-      "summary": "Human-in-the-loop control surfaces for monitoring and directing multiple AI agents.",
-      "published_date": "2026-12-24",
-      "relevance_score": 10,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/memry/0.2.52/",
+      "summary": "The open, self-hostable memory layer for AI agents. MCP-native, local-first, research-grade.",
+      "published_date": "2026-12-27",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 10,
-      "title": "praxo-core 0.26.0",
+      "title": "project-away 0.1.39",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/praxo-core/0.26.0/",
-      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
-      "published_date": "2026-12-24",
-      "relevance_score": 10,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/project-away/0.1.39/",
+      "summary": "The bridge between you and your AI agents, controlled by your hands, face and voice: hands-free PC control, dictation, Agent Link (MCP) and more. Local-first.",
+      "published_date": "2026-12-27",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 11,
-      "title": "audio-mcp 0.5.0",
+      "title": "siftdog 0.12.3",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/audio-mcp/0.5.0/",
-      "summary": "Audio perception for AI agents: measure, see, compare, edit and synthesize sound over MCP.",
-      "published_date": "2026-12-26",
+      "url": "https://pypi.org/project/siftdog/0.12.3/",
+      "summary": "Governed web access for AI agents, self-hosted: search, page reading and crawling under per-agent rules, leak checks and a signed audit log. Can be a sandboxed agent's only door to the web. Tavily-compatible API and MCP over SearXNG, Brave, Exa, Parallel or T…",
+      "published_date": "2026-12-27",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -253,11 +250,11 @@
     },
     {
       "rank": 12,
-      "title": "psamvault-mcp 0.5.6",
+      "title": "brainlayer 1.6.39",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/psamvault-mcp/0.5.6/",
-      "summary": "MCP server for psamvault — lets AI agents use stored credentials without seeing them.",
-      "published_date": "2026-12-26",
+      "url": "https://pypi.org/project/brainlayer/1.6.39/",
+      "summary": "Persistent local memory for AI agents — 16 BrainBar MCP tools, semantic search, knowledge graph, SQLite",
+      "published_date": "2026-12-27",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -272,11 +269,11 @@
     },
     {
       "rank": 13,
-      "title": "mcp-trustlayer 0.2.1",
+      "title": "siftdog 0.12.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/mcp-trustlayer/0.2.1/",
-      "summary": "A security gateway for AI agents that use MCP tools: a tricked agent can't send your data out.",
-      "published_date": "2026-12-26",
+      "url": "https://pypi.org/project/siftdog/0.12.2/",
+      "summary": "Governed web access for AI agents, self-hosted: search, page reading and crawling under per-agent rules, leak checks and a signed audit log. Can be a sandboxed agent's only door to the web. Tavily-compatible API and MCP over SearXNG, Brave, Exa, Parallel or T…",
+      "published_date": "2026-12-27",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -291,10 +288,10 @@
     },
     {
       "rank": 14,
-      "title": "green-sarc 0.4.2",
+      "title": "ferroguard 0.10.3",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/green-sarc/0.4.2/",
-      "summary": "Green SARC — predictive cost + carbon governance layer for agentic AI systems, framework-agnostic",
+      "url": "https://pypi.org/project/ferroguard/0.10.3/",
+      "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
       "published_date": "2026-12-26",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
@@ -304,36 +301,38 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "governance"
+        "llm application",
+        "responsible ai"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 15,
-      "title": "AI regulation paper: Industry, analysts have mixed reactions",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/info-tech/ai-regulation-paper-industry-analysts-have-mixed-reactions/article71856581.ece",
-      "summary": "The consultation also comes at a time when AI giants such as OpenAI are calling for more comprehensive federal oversight, as the technology is now capable of outperforming humans in some key areas",
-      "published_date": "2026-12-25",
+      "title": "ferroguard 0.10.2",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ferroguard/0.10.2/",
+      "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
+      "published_date": "2026-12-26",
       "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "applied_ai",
       "pillars": [
+        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai regulation"
+        "llm application",
+        "responsible ai"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "ftask 0.6.0",
+      "title": "ftask 0.8.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/ftask/0.6.0/",
+      "url": "https://pypi.org/project/ftask/0.8.0/",
       "summary": "A human-in-the-loop task inbox for AI coding agents: hand the human exact steps, get notified when they are done.",
-      "published_date": "2026-12-26",
+      "published_date": "2026-12-27",
       "relevance_score": 8,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -347,72 +346,73 @@
     },
     {
       "rank": 17,
-      "title": "mhlabs-agents added to PyPI",
+      "title": "treering 0.5.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/mhlabs-agents/",
-      "summary": "A domain-agnostic multi-agent framework with LangGraph, MCP, MongoDB, and pluggable LLM, secrets, storage and observability backends (Groq gpt-oss by default).",
-      "published_date": "2026-12-24",
+      "url": "https://pypi.org/project/treering/0.5.1/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-27",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "multi-agent"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 18,
-      "title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "summary": "Congress can get guardrails without a cartel.",
-      "published_date": "2026-12-26",
-      "relevance_score": 7,
-      "primary_pillar": "governance_as_code",
+      "title": "ftask 0.7.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ftask/0.7.0/",
+      "summary": "A human-in-the-loop task inbox for AI coding agents: hand the human exact steps, get notified when they are done.",
+      "published_date": "2026-12-27",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "governance_as_code"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 19,
-      "title": "Psychology says even a painting of everyday objects such as car keys can be surprisingly memorable, as researchers staged an art competition to find out which visual features stayed in viewers' minds",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
-      "summary": "University of Chicago researchers investigated whether artists can influence how memorable a painting is through deliberate visual choices. In a competition, artists made works they believed viewers would remember or forget. The team analyzed features such as…",
-      "published_date": "2026-12-21",
-      "relevance_score": 7,
-      "primary_pillar": "institutional_signal",
-      "pillars": [],
-      "institutional_signal": true,
+      "title": "ftask 0.6.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ftask/0.6.1/",
+      "summary": "A human-in-the-loop task inbox for AI coding agents: hand the human exact steps, get notified when they are done.",
+      "published_date": "2026-12-27",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
       "matched_keywords": [
-        "university of chicago"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "Show HN: ReiShI – Open-Source Autonomous RSI and Training Research Harness",
-      "source": "Github.com",
-      "url": "https://github.com/osailabs/ReiShI",
-      "summary": "Autonomous Recursive Self-Improvement (RSI) & LLM pretraining research harness with 60 MCP agent controls, Parquet/DuckDB telemetry, and Archive-as-Baseline scaling. - osailabs/ReiShI",
+      "title": "ftask 0.6.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ftask/0.6.0/",
+      "summary": "A human-in-the-loop task inbox for AI coding agents: hand the human exact steps, get notified when they are done.",
       "published_date": "2026-12-26",
-      "relevance_score": 6,
-      "primary_pillar": "applied_ai",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     }
