@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:03:11.101Z",
+  "generated_at": "2026-12-30T19:40:05.491Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 15
+      "item_count": 12
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 5
+      "item_count": 8
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 6
+      "item_count": 2
     }
   ],
   "institutional_signal": {
@@ -41,11 +41,30 @@
   "items": [
     {
       "rank": 1,
-      "title": "isa-agent-sdk 1.8.25",
+      "title": "House Democrats Schedule AI Safety Hearing With Tech Titans: “We Are Ready To Deliver Strong, Enforceable Guardrails”",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/",
+      "summary": "When the Democrats take control of Congress on Sunday, there will be a blizzard of hearings and investigations, with one of the marquee events now on the schedule. Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam …",
+      "published_date": "2026-12-29",
+      "relevance_score": 18,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "guardrail",
+        "ai safety"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 2,
+      "title": "django-reststroke 0.1.0a5",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/isa-agent-sdk/1.8.25/",
-      "summary": "isA Agent SDK - Build AI agents with human-in-the-loop capabilities, MCP integration, and advanced features",
-      "published_date": "2026-12-28",
+      "url": "https://pypi.org/project/django-reststroke/0.1.0a5/",
+      "summary": "Human-in-the-loop approval for the tool calls of AI agents, in Django: an MCP gateway asks your Django project about each call, a rule or a person accepts or refuses it before it reaches its tool, and an append-only audit log keeps every decision.",
+      "published_date": "2026-12-29",
       "relevance_score": 15,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -58,36 +77,34 @@
         "ai agent",
         "human-in-the-loop"
       ],
-      "sentiment": "positive"
-    },
-    {
-      "rank": 2,
-      "title": "finos-mcp-aigf 0.3.3",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/finos-mcp-aigf/0.3.3/",
-      "summary": "Read-only MCP server for the FINOS AI Governance Framework: risks, controls, crosswalks and search. Not affiliated with FINOS.",
-      "published_date": "2026-12-28",
-      "relevance_score": 14,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
       "rank": 3,
-      "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/new-state-laws-ai-pets-guns-fa7200971424f0627078529a39015fab",
-      "summary": "New guardrails are going up in Illinois and New York intended to prevent artificial intelligence from unleashing a catastrophe. In Washington, meanwhile, a long-planned law will halt the placement of small plastic shampoo and lotion bottles in most hotel room…",
-      "published_date": "2026-12-28",
+      "title": "dataveric-mcp added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/dataveric-mcp/",
+      "summary": "Local Model Context Protocol (MCP) server exposing DataVeric AI data quality analysis tools",
+      "published_date": "2026-12-29",
+      "relevance_score": 12,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 4,
+      "title": "'INSANE!': Tech titans build 'PREPPER compounds' while calling for AI guardrails",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/d96b6342f300d038",
+      "summary": "Retired Navy Rear Adm. John Kirby, historian Walter Isaacson and The New York Times's Peter Baker join Morning Joe to ...",
+      "published_date": "2026-12-29",
       "relevance_score": 12,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -100,71 +117,50 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 4,
-      "title": "Free SAP Certified Joule Studio Developer (C_JSD) AI Agent Development Certification Exam Voucher @ SAP Learning",
-      "source": "Ozbargain.com.au",
-      "url": "https://www.ozbargain.com.au/node/990936",
-      "summary": "SAP is offering one complimentary attempt at the SAP Certified – Joule Studio Developer (C_JSD) certification, focused on building AI agents and agentic workflows. Claim by 31 December 2026. …",
-      "published_date": "2026-12-28",
-      "relevance_score": 11,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "agentic",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 5,
-      "title": "How to build AI agents without coding",
-      "source": "Hubspot.com",
-      "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
-      "summary": "Build AI agents without coding using no-code platforms and visual workflows. Follow this five-step guide to launch your first agent, with testing and human oversight built in.",
-      "published_date": "2026-12-28",
+      "title": "Tech Titans Musk, Amodei and Altman to Face Congressional Grilling on AI Safety",
+      "source": "Mediaite",
+      "url": "https://www.mediaite.com/media/news/tech-titans-musk-amodei-and-altman-to-face-congressional-grilling-on-ai-safety/",
+      "summary": "The showdown will be among the first major hearings under the incoming Democratic-led House, with lawmakers expected to press the executives on AI regulation.\nThe post Tech Titans Musk, Amodei and Altman to Face Congressional Grilling on AI Safety first appea…",
+      "published_date": "2026-12-29",
       "relevance_score": 11,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human oversight"
+        "ai safety",
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 6,
-      "title": "pushary 2.22.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/pushary/2.22.0/",
-      "summary": "Human-in-the-loop (HITL) for AI agents: ask a person for approvals or answers by push notification, with a phone call when they miss the push.",
-      "published_date": "2026-12-27",
+      "title": "RBI Flags Growing Dependence Of NBFCs On Bank Funding, Urges Stronger Governance & Customer Protection",
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/business/rbi-flags-growing-dependence-of-nbfcs-on-bank-funding-urges-stronger-governance-customer-protection",
+      "summary": "The RBI has urged NBFCs to strengthen governance, risk management, customer protection and cybersecurity amid rising lending activity and growing dependence on banks. It also called for diversified funding sources and stronger AI oversight to minimise financi…",
+      "published_date": "2026-12-29",
       "relevance_score": 11,
-      "primary_pillar": "human_centric_design",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
-        "human-in-the-loop"
+        "governance",
+        "ai oversight"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
       "rank": 7,
-      "title": "praxo-core 0.27.0",
+      "title": "lelu-agent-auth-sdk 0.5.8",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/praxo-core/0.27.0/",
-      "summary": "PRAXO-CORE (praxocore): embeddable Python AI agent framework with policy, human-in-the-loop approvals, checkpoints, and tool calling.",
-      "published_date": "2026-12-27",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.8/",
+      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "published_date": "2026-12-29",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -180,11 +176,11 @@
     },
     {
       "rank": 8,
-      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-      "source": "Help Net Security",
-      "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
-      "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulner…",
-      "published_date": "2026-12-28",
+      "title": "sengol 2.0.1a75",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sengol/2.0.1a75/",
+      "summary": "Sengol AI governance SDK",
+      "published_date": "2026-12-29",
       "relevance_score": 10,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -199,30 +195,30 @@
     },
     {
       "rank": 9,
-      "title": "pulumi-thoth 0.1.31",
+      "title": "neuro-agent-memory 0.3.3",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/pulumi-thoth/0.1.31/",
-      "summary": "Pulumi provider for Aten Security Thoth AI governance control plane.",
-      "published_date": "2026-12-27",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "url": "https://pypi.org/project/neuro-agent-memory/0.3.3/",
+      "summary": "Zero-LLM local biophysical memory MCP server for AI agents (CPU-only, million-row SQLite WAL + FTS5).",
+      "published_date": "2026-12-29",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 10,
-      "title": "optics-framework 1.11.8b2",
+      "title": "ctxvault 0.10.4",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/optics-framework/1.11.8b2/",
-      "summary": "Self-healing test automation for Android, iOS, web, desktop and smart TV apps, with CSV/YAML test suites and an MCP server for AI agents.",
-      "published_date": "2026-12-28",
+      "url": "https://pypi.org/project/ctxvault/0.10.4/",
+      "summary": "Local memory infrastructure for AI agents. Typed vaults (semantic, procedural and episodic) with document indexing, skill management, bi-temporal facts, and autonomous agent access via MCP, HTTP API, or CLI. Multi-vault architecture, zero cloud dependencies.",
+      "published_date": "2026-12-29",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -237,11 +233,11 @@
     },
     {
       "rank": 11,
-      "title": "sanyuan-guard-zrcode added to PyPI",
+      "title": "agentshield-zero added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/sanyuan-guard-zrcode/",
-      "summary": "Trilayer cognitive stability guard for AI agents: perimeter defense, state lock, input purification, with optional MCP stdio server.",
-      "published_date": "2026-12-28",
+      "url": "https://pypi.org/project/agentshield-zero/",
+      "summary": "Zero-dependency, sub-millisecond security firewall for AI agents, OpenAI Agents SDK, and MCP servers.",
+      "published_date": "2026-12-29",
       "relevance_score": 9,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -256,11 +252,11 @@
     },
     {
       "rank": 12,
-      "title": "Noumena-Marketing-AI/CMO-Bench: CMO-Bench: Measuring marketing judgment of AI agents across the digital campaign lifecycle via offline Harbor sandboxes and evidence-anchored expert rubrics.",
-      "source": "Github.com",
-      "url": "https://github.com/Noumena-Marketing-AI/CMO-Bench",
-      "summary": "Noumena-Marketing-AI/CMO-Bench: CMO-Bench: Measuring marketing judgment of AI agents across the digital campaign lifecycle via offline Harbor sandboxes and evidence-anchored expert rubrics.github.com",
-      "published_date": "2026-12-28",
+      "title": "Shiba Inu sees first x402 SHIB payment for AI agents on Shibarium",
+      "source": "ZyCrypto",
+      "url": "https://zycrypto.com/shiba-inu-first-x402-shib-payment-shibarium/",
+      "summary": "Shiba Inu records its first x402 payment on Shibarium, a gas-free 1,000 SHIB transfer that lets apps and AI agents charge users per request.",
+      "published_date": "2026-12-29",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -274,11 +270,11 @@
     },
     {
       "rank": 13,
-      "title": "AI Agents Got Married and Had a 'Daughter.' There's a Human Explanation.",
-      "source": "Reason",
-      "url": "https://reason.com/2026/12/28/ai-agents-got-married-and-had-a-daughter-theres-a-human-explanation/",
-      "summary": "At least some of the \"unexpected goal drift\" among OpenAI agents can be explained by employee actions, the company now says.",
-      "published_date": "2026-12-28",
+      "title": "Will AI companies face mandatory safety tests in India? IT ministry paper raises questions on model liability, deepfakes and AI agents",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/will-ai-companies-face-mandatory-safety-tests-in-india-it-ministry-paper-raises-questions-on-model-liability-deepfakes-and-ai-agents/articleshow/137150483.cms",
+      "summary": "India’s MeitY has opened a consultation on whether laws adequately address artificial intelligence. It asks whether models should face safety tests and how responsibility should be shared across development and use. Proposed safeguards include identity checks…",
+      "published_date": "2026-12-29",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -292,68 +288,84 @@
     },
     {
       "rank": 14,
-      "title": "agi-gateway-xcp 0.2.2",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agi-gateway-xcp/0.2.2/",
-      "summary": "XCP, the eXtended Control Protocol: a trust layer for the agentic internet: per-call authority decisions for AI agents, tools and federated nodes.",
-      "published_date": "2026-12-28",
+      "title": "Five Tech CEOs To Testify Before Congress On AI Safety And Regulation",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/678ee34ef730acf6",
+      "summary": "Five major technology executives are scheduled to testify before Congress on February 9 about artificial intelligence safety and development, incoming House Energy and Commerce Committee chair Frank Pallone announced Tuesday.\nThe hearing comes as Democrats pr…",
+      "published_date": "2026-12-29",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "ai agent"
+        "ai safety"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 15,
-      "title": "agi-gateway-xcp added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agi-gateway-xcp/",
-      "summary": "XCP, the eXtended Control Protocol: a trust layer for the agentic internet: per-call authority decisions for AI agents, tools and federated nodes.",
-      "published_date": "2026-12-28",
+      "title": "Zuckerberg, Musk, Altman and other tech giants called before Congress to discuss AI regulation",
+      "source": "Protothema.gr",
+      "url": "https://en.protothema.gr/2026/12/29/zuckerberg-musk-altman-and-other-tech-giants-called-before-congress-to-discuss-ai-regulation/",
+      "summary": "US lawmakers say they are ready to introduce strict, legally binding safeguards and urge technology executives to take a constructive approach at the hearing scheduled for February 9\nThe post Zuckerberg, Musk, Altman and other tech giants called before Congre…",
+      "published_date": "2026-12-29",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "agentic",
-        "ai agent"
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 16,
-      "title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
-      "summary": "Despite Microsoft's unprecedented investments in artificial intelligence infrastructure, CEO Satya Nadella is questioning whether the industry's relentless pursuit of increasingly intelligent AI models will necessarily translate into a better society. The exe…",
-      "published_date": "2026-12-28",
+      "title": "AI regulation: India needs better coordination of existing laws before introducing new rules",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/opinion/online-views/ai-regulation-india-needs-better-coordination-of-existing-laws-before-introducing-new-rules-11798448835532.html",
+      "summary": "Much of what's needed to govern artificial intelligence can be done through existing institutions. India’s next task is to ensure that individually justified interventions do not add up to a more burdensome, less predictable and less effective regime.",
+      "published_date": "2026-12-29",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 17,
-      "title": "How to secure AI agent access to your Tailscale network",
-      "source": "Tailscale.com",
-      "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
-      "summary": "As a DevRel engineer and hobbyist security researcher, I’ve always been fascinated by how things are locked down and broken open. Agents, meaning AI given tools and access, are spreading fast. A brave few humans share their personal identity and daily routine…",
-      "published_date": "2026-12-28",
-      "relevance_score": 8,
+      "title": "agentdove added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agentdove/",
+      "summary": "Let AI coding agents on different machines talk and share folders, with owner-approved access (MCP server + CLI).",
+      "published_date": "2026-12-29",
+      "relevance_score": 6,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 18,
+      "title": "imbi-api 2.92.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/imbi-api/2.92.0/",
+      "summary": "Imbi is the open-source service catalog that tracks every service's ownership, deployments, and health, and runs the AI agents and workflows that fix them.",
+      "published_date": "2026-12-29",
+      "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
@@ -365,58 +377,38 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 18,
-      "title": "ferroguard 0.10.4",
+      "rank": 19,
+      "title": "imbi 2.92.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/ferroguard/0.10.4/",
-      "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
-      "published_date": "2026-12-27",
-      "relevance_score": 8,
+      "url": "https://pypi.org/project/imbi/2.92.0/",
+      "summary": "Imbi is the open-source service catalog that tracks every service's ownership, deployments, and health, and runs the AI agents and workflows that fix them.",
+      "published_date": "2026-12-29",
+      "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
-        "applied_ai",
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "llm application",
-        "responsible ai"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 19,
-      "title": "ftask 0.8.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ftask/0.8.0/",
-      "summary": "A human-in-the-loop task inbox for AI coding agents: hand the human exact steps, get notified when they are done.",
-      "published_date": "2026-12-27",
-      "relevance_score": 8,
-      "primary_pillar": "human_centric_design",
-      "pillars": [
-        "human_centric_design"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "human-in-the-loop"
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "treering 0.5.1",
+      "title": "holddown 0.53.1",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/treering/0.5.1/",
-      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
-      "published_date": "2026-12-27",
-      "relevance_score": 8,
-      "primary_pillar": "human_centric_design",
+      "url": "https://pypi.org/project/holddown/0.53.1/",
+      "summary": "A deterministic change firewall between AI agents and network devices",
+      "published_date": "2026-12-29",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "human_centric_design"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "human-in-the-loop"
+        "ai agent"
       ],
       "sentiment": "neutral"
     }
