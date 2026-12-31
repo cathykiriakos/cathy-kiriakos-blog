@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:40:05.491Z",
+  "generated_at": "2026-12-31T17:04:32.948Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 12
+      "item_count": 17
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 8
+      "item_count": 6
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 2
+      "item_count": 3
     }
   ],
   "institutional_signal": {
@@ -41,25 +41,67 @@
   "items": [
     {
       "rank": 1,
-      "title": "House Democrats Schedule AI Safety Hearing With Tech Titans: “We Are Ready To Deliver Strong, Enforceable Guardrails”",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/",
-      "summary": "When the Democrats take control of Congress on Sunday, there will be a blizzard of hearings and investigations, with one of the marquee events now on the schedule. Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam …",
-      "published_date": "2026-12-29",
-      "relevance_score": 18,
-      "primary_pillar": "governance_as_code",
+      "title": "agentic-windows-mcp 0.9.13",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agentic-windows-mcp/0.9.13/",
+      "summary": "Agentic Windows MCP - an MCP server that gives AI agents full, safe control of a Windows PC: desktop automation, remote computer control, browser DevTools inspection, and remote software development.",
+      "published_date": "2026-12-30",
+      "relevance_score": 15,
+      "primary_pillar": "applied_ai",
       "pillars": [
-        "governance_as_code"
+        "applied_ai"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "guardrail",
-        "ai safety"
+        "MCP",
+        "agentic",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 2,
+      "title": "agent-guardrails-harness added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-guardrails-harness/",
+      "summary": "Deterministic tool-call policy gate, kill switch, and baseline regression eval harness for AI agents.",
+      "published_date": "2026-12-30",
+      "relevance_score": 15,
+      "primary_pillar": "governance_as_code",
+      "pillars": [
+        "applied_ai",
+        "governance_as_code"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 3,
+      "title": "isa-agent-sdk 1.8.30",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/isa-agent-sdk/1.8.30/",
+      "summary": "isA Agent SDK - Build AI agents with human-in-the-loop capabilities, MCP integration, and advanced features",
+      "published_date": "2026-12-30",
+      "relevance_score": 15,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "positive"
+    },
+    {
+      "rank": 4,
       "title": "django-reststroke 0.1.0a5",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/django-reststroke/0.1.0a5/",
@@ -80,87 +122,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 3,
-      "title": "dataveric-mcp added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/dataveric-mcp/",
-      "summary": "Local Model Context Protocol (MCP) server exposing DataVeric AI data quality analysis tools",
-      "published_date": "2026-12-29",
-      "relevance_score": 12,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 4,
-      "title": "'INSANE!': Tech titans build 'PREPPER compounds' while calling for AI guardrails",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/d96b6342f300d038",
-      "summary": "Retired Navy Rear Adm. John Kirby, historian Walter Isaacson and The New York Times's Peter Baker join Morning Joe to ...",
-      "published_date": "2026-12-29",
-      "relevance_score": 12,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 5,
-      "title": "Tech Titans Musk, Amodei and Altman to Face Congressional Grilling on AI Safety",
-      "source": "Mediaite",
-      "url": "https://www.mediaite.com/media/news/tech-titans-musk-amodei-and-altman-to-face-congressional-grilling-on-ai-safety/",
-      "summary": "The showdown will be among the first major hearings under the incoming Democratic-led House, with lawmakers expected to press the executives on AI regulation.\nThe post Tech Titans Musk, Amodei and Altman to Face Congressional Grilling on AI Safety first appea…",
-      "published_date": "2026-12-29",
-      "relevance_score": 11,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai safety",
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
-      "title": "RBI Flags Growing Dependence Of NBFCs On Bank Funding, Urges Stronger Governance & Customer Protection",
-      "source": "Free Press Journal",
-      "url": "https://www.freepressjournal.in/business/rbi-flags-growing-dependence-of-nbfcs-on-bank-funding-urges-stronger-governance-customer-protection",
-      "summary": "The RBI has urged NBFCs to strengthen governance, risk management, customer protection and cybersecurity amid rising lending activity and growing dependence on banks. It also called for diversified funding sources and stronger AI oversight to minimise financi…",
-      "published_date": "2026-12-29",
-      "relevance_score": 11,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "governance",
-        "ai oversight"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 7,
-      "title": "lelu-agent-auth-sdk 0.5.8",
+      "title": "lelu-agent-auth-sdk 0.5.9",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.8/",
+      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.9/",
       "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
-      "published_date": "2026-12-29",
+      "published_date": "2026-12-30",
       "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
@@ -175,64 +142,65 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 8,
-      "title": "sengol 2.0.1a75",
+      "rank": 6,
+      "title": "intaris 0.15.5",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a75/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-29",
+      "url": "https://pypi.org/project/intaris/0.15.5/",
+      "summary": "Guardrails service for AI agents — safety evaluation, audit, and approval workflows",
+      "published_date": "2026-12-30",
       "relevance_score": 10,
       "primary_pillar": "governance_as_code",
       "pillars": [
+        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
+        "ai agent",
+        "guardrail"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "magnemo-mcp 0.7.2.2",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/magnemo-mcp/0.7.2.2/",
+      "summary": "Persistent Memory for AI Agents, in plain local files. Decisions wait for your yes. No network calls of its own. (MCP server entry point for magnemo)",
+      "published_date": "2026-12-30",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
+      "title": "marrow-mcp 0.4.8",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/marrow-mcp/0.4.8/",
+      "summary": "Marrow Health: self-hosted mirror and MCP server. Thirteen read tools, four of them scored against your own normal, let AI agents read your Apple Health data. Write tools appear while the connection allows writing in the app (Writes to Apple Health on iPhone,…",
+      "published_date": "2026-12-30",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 9,
-      "title": "neuro-agent-memory 0.3.3",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/neuro-agent-memory/0.3.3/",
-      "summary": "Zero-LLM local biophysical memory MCP server for AI agents (CPU-only, million-row SQLite WAL + FTS5).",
-      "published_date": "2026-12-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 10,
-      "title": "ctxvault 0.10.4",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ctxvault/0.10.4/",
-      "summary": "Local memory infrastructure for AI agents. Typed vaults (semantic, procedural and episodic) with document indexing, skill management, bi-temporal facts, and autonomous agent access via MCP, HTTP API, or CLI. Multi-vault architecture, zero cloud dependencies.",
-      "published_date": "2026-12-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
       "title": "agentshield-zero added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/agentshield-zero/",
@@ -251,12 +219,48 @@
       "sentiment": "neutral"
     },
     {
+      "rank": 10,
+      "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/9fa7a4acae03f2de",
+      "summary": "American car buyers are reportedly turning to artificial intelligence (AI) agents to negotiate with dealers. As The Wall Street Journal (WSJ) reported Wednesday (Dec. 30), these agents can’t be worn down and will keep going until they learn details salespeopl…",
+      "published_date": "2026-12-30",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "Show HN: A fake company network for your AI agent to break into",
+      "source": "Olib.dev",
+      "url": "https://agent-gym.olib.dev/",
+      "summary": "A made-up company network that keeps attack bots busy, so they have less time for real servers. Agent owners can volunteer to help.",
+      "published_date": "2026-12-30",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
       "rank": 12,
-      "title": "Shiba Inu sees first x402 SHIB payment for AI agents on Shibarium",
-      "source": "ZyCrypto",
-      "url": "https://zycrypto.com/shiba-inu-first-x402-shib-payment-shibarium/",
-      "summary": "Shiba Inu records its first x402 payment on Shibarium, a gas-free 1,000 SHIB transfer that lets apps and AI agents charge users per request.",
-      "published_date": "2026-12-29",
+      "title": "When can an AI agent benefit from a Lakehouse?",
+      "source": "Amazon.com",
+      "url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
+      "summary": "AI agents are changing how enterprises use their data, raising a practical architecture question: when does an AI agent need a lakehouse? This post presents a decision framework, working backward from a real insurance use case, for when an agent can read dire…",
+      "published_date": "2026-12-30",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -270,19 +274,19 @@
     },
     {
       "rank": 13,
-      "title": "Will AI companies face mandatory safety tests in India? IT ministry paper raises questions on model liability, deepfakes and AI agents",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/aiq/will-ai-companies-face-mandatory-safety-tests-in-india-it-ministry-paper-raises-questions-on-model-liability-deepfakes-and-ai-agents/articleshow/137150483.cms",
-      "summary": "India’s MeitY has opened a consultation on whether laws adequately address artificial intelligence. It asks whether models should face safety tests and how responsibility should be shared across development and use. Proposed safeguards include identity checks…",
-      "published_date": "2026-12-29",
+      "title": "Congress calls on top tech CEOs to testify on AI regulation",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+      "summary": "Dario Amodei, Sam Altman and Elon Musk are among a number of Chief Executives of top American artificial intelligence companies who have been called to testify before Congress on February 9, as Democrat lawmakers push for increased regulation of the industry.…",
+      "published_date": "2026-12-30",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "ai regulation"
       ],
       "sentiment": "neutral"
     },
@@ -324,29 +328,31 @@
     },
     {
       "rank": 16,
-      "title": "AI regulation: India needs better coordination of existing laws before introducing new rules",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/opinion/online-views/ai-regulation-india-needs-better-coordination-of-existing-laws-before-introducing-new-rules-11798448835532.html",
-      "summary": "Much of what's needed to govern artificial intelligence can be done through existing institutions. India’s next task is to ensure that individually justified interventions do not add up to a more burdensome, less predictable and less effective regime.",
-      "published_date": "2026-12-29",
+      "title": "spanlock added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/spanlock/",
+      "summary": "Spanlock Python SDK: Deterministic Runtime Action Gate, Durable HITL Approvals, Kill Switch, and EU AI Act Audit Vault for Production AI Agents",
+      "published_date": "2026-12-30",
       "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
+      "primary_pillar": "applied_ai",
       "pillars": [
+        "applied_ai",
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai regulation"
+        "ai agent",
+        "eu ai act"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 17,
-      "title": "agentdove added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agentdove/",
-      "summary": "Let AI coding agents on different machines talk and share folders, with owner-approved access (MCP server + CLI).",
-      "published_date": "2026-12-29",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "source": "Amazon.com",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipe…",
+      "published_date": "2026-12-30",
       "relevance_score": 6,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -354,17 +360,17 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP"
+        "orchestration"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 18,
-      "title": "imbi-api 2.92.0",
+      "title": "inspect-scout 0.7.6",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/imbi-api/2.92.0/",
-      "summary": "Imbi is the open-source service catalog that tracks every service's ownership, deployments, and health, and runs the AI agents and workflows that fix them.",
-      "published_date": "2026-12-29",
+      "url": "https://pypi.org/project/inspect-scout/0.7.6/",
+      "summary": "Transcript Analysis for AI Agents",
+      "published_date": "2026-12-30",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -378,11 +384,11 @@
     },
     {
       "rank": 19,
-      "title": "imbi 2.92.0",
+      "title": "deadsimple-email 0.12.2",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/imbi/2.92.0/",
-      "summary": "Imbi is the open-source service catalog that tracks every service's ownership, deployments, and health, and runs the AI agents and workflows that fix them.",
-      "published_date": "2026-12-29",
+      "url": "https://pypi.org/project/deadsimple-email/0.12.2/",
+      "summary": "Dead Simple Email — Python SDK for the email API for AI agents",
+      "published_date": "2026-12-30",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -396,11 +402,11 @@
     },
     {
       "rank": 20,
-      "title": "holddown 0.53.1",
+      "title": "intergentum 0.1.72",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/holddown/0.53.1/",
-      "summary": "A deterministic change firewall between AI agents and network devices",
-      "published_date": "2026-12-29",
+      "url": "https://pypi.org/project/intergentum/0.1.72/",
+      "summary": "A modular system for running fractal swarms of multimodal AI agents, with per-agent tool permissions and a built-in web interface.",
+      "published_date": "2026-12-30",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
