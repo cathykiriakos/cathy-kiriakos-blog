@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:04:32.948Z",
+  "generated_at": "2027-01-01T17:14:19.711Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,7 +7,7 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 17
+      "item_count": 15
     },
     {
       "id": "governance_as_code",
@@ -41,11 +41,31 @@
   "items": [
     {
       "rank": 1,
-      "title": "agentic-windows-mcp 0.9.13",
+      "title": "Day 11: Build an MCP Server to Manage Cisco Devices, a Hands-On, AI Automation Project",
+      "source": "Cisco.com",
+      "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-11",
+      "summary": "Learn how to build a Model Context Protocol (MCP) server with Python to give AI assistants safe, controlled access to Cisco devices in this hands-on Cisco U. tutorial.",
+      "published_date": "2026-12-31",
+      "relevance_score": 20,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP",
+        "hands-on"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 2,
+      "title": "syzygy-airs-mcp-firewall added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/agentic-windows-mcp/0.9.13/",
-      "summary": "Agentic Windows MCP - an MCP server that gives AI agents full, safe control of a Windows PC: desktop automation, remote computer control, browser DevTools inspection, and remote software development.",
-      "published_date": "2026-12-30",
+      "url": "https://pypi.org/project/syzygy-airs-mcp-firewall/",
+      "summary": "Fail-closed Model Context Protocol (MCP) and Agentic AI runtime firewall with prompt-injection, SSRF/metadata exfiltration, tool-shadowing, rug-pull schema drift, and secret egress DLP vetoes sealed with FIPS 204 ML-DSA-87 receipts.",
+      "published_date": "2026-12-31",
       "relevance_score": 15,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -53,14 +73,55 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
+        "model context protocol",
         "MCP",
-        "agentic",
+        "agentic"
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "rank": 3,
+      "title": "liveapisec-mcp added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/liveapisec-mcp/",
+      "summary": "Model Context Protocol (MCP) server for the LiveAPISec Developer API — run and read API security scans from AI agents.",
+      "published_date": "2026-12-31",
+      "relevance_score": 15,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "model context protocol",
+        "MCP",
         "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "title": "django-reststroke 0.1.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/django-reststroke/0.1.0/",
+      "summary": "Human-in-the-loop approval for the tool calls of AI agents, in Django: an MCP gateway asks your Django project about each call, a rule or a person accepts or refuses it before it reaches its tool, and an append-only audit log keeps every decision.",
+      "published_date": "2026-12-31",
+      "relevance_score": 15,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 5,
       "title": "agent-guardrails-harness added to PyPI",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/agent-guardrails-harness/",
@@ -80,55 +141,51 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 3,
-      "title": "isa-agent-sdk 1.8.30",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/isa-agent-sdk/1.8.30/",
-      "summary": "isA Agent SDK - Build AI agents with human-in-the-loop capabilities, MCP integration, and advanced features",
-      "published_date": "2026-12-30",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
+      "rank": 6,
+      "title": "Rule 23: AI Outputs Need Human Review | The Marketing Ref",
+      "source": "Themarketingref.com",
+      "url": "https://themarketingref.com/rulebook/rule-23",
+      "summary": "AI without guardrails creates brand erosion and compliance risk. Rule 23 explains why every AI-generated marketing output requires human review and brand governance before publication.",
+      "published_date": "2026-12-31",
+      "relevance_score": 13,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "human-in-the-loop"
+        "guardrail",
+        "governance",
+        "compliance"
       ],
-      "sentiment": "positive"
+      "sentiment": "negative"
     },
     {
-      "rank": 4,
-      "title": "django-reststroke 0.1.0a5",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/django-reststroke/0.1.0a5/",
-      "summary": "Human-in-the-loop approval for the tool calls of AI agents, in Django: an MCP gateway asks your Django project about each call, a rule or a person accepts or refuses it before it reaches its tool, and an append-only audit log keeps every decision.",
-      "published_date": "2026-12-29",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
+      "rank": 7,
+      "title": "Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/f326fcc635c5da61",
+      "summary": "After hackers stole code from Google’s Gemini models, Schumer urged urgent AI security guardrails amid national security concerns.",
+      "published_date": "2026-12-31",
+      "relevance_score": 12,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai",
-        "human_centric_design"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent",
-        "human-in-the-loop"
+        "guardrail"
       ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
-      "rank": 5,
-      "title": "lelu-agent-auth-sdk 0.5.9",
+      "rank": 8,
+      "title": "miiflow-agent 2.2.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/lelu-agent-auth-sdk/0.5.9/",
-      "summary": "Python SDK for Lelu — framework-agnostic authorization engine for AI agents with confidence-aware controls, Docker deployment, and human-in-the-loop workflows",
+      "url": "https://pypi.org/project/miiflow-agent/2.2.0/",
+      "summary": "A model-agnostic agent harness for Python: agent loop, tools, sub-agents, human-in-the-loop, MCP and context management on any LLM provider",
       "published_date": "2026-12-30",
-      "relevance_score": 11,
+      "relevance_score": 12,
       "primary_pillar": "human_centric_design",
       "pillars": [
         "applied_ai",
@@ -136,20 +193,20 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
+        "MCP",
         "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 6,
-      "title": "intaris 0.15.5",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/intaris/0.15.5/",
-      "summary": "Guardrails service for AI agents — safety evaluation, audit, and approval workflows",
+      "rank": 9,
+      "title": "Anthropic, Astroturfing, AI Agents, More: ResearchBuzz AI Update, December 30, 2026",
+      "source": "Researchbuzz.me",
+      "url": "https://researchbuzz.me/2026/12/30/anthropic-astroturfing-ai-agents-more-researchbuzz-ai-update-december-30-2026/",
+      "summary": "AI PROBLEMS Gizmodo: Anthropic Closes Out the Year In a PR Hellscape. “The AI startup—which has built its reputation on a commitment to safe and responsible AI development—had already been on thin ice, even among some of its most loyal users. The release of C…",
       "published_date": "2026-12-30",
-      "relevance_score": 10,
-      "primary_pillar": "governance_as_code",
+      "relevance_score": 11,
+      "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai",
         "governance_as_code"
@@ -157,146 +214,147 @@
       "institutional_signal": false,
       "matched_keywords": [
         "ai agent",
-        "guardrail"
+        "responsible ai"
       ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 7,
-      "title": "magnemo-mcp 0.7.2.2",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/magnemo-mcp/0.7.2.2/",
-      "summary": "Persistent Memory for AI Agents, in plain local files. Decisions wait for your yes. No network calls of its own. (MCP server entry point for magnemo)",
-      "published_date": "2026-12-30",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 8,
-      "title": "marrow-mcp 0.4.8",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/marrow-mcp/0.4.8/",
-      "summary": "Marrow Health: self-hosted mirror and MCP server. Thirteen read tools, four of them scored against your own normal, let AI agents read your Apple Health data. Write tools appear while the connection allows writing in the app (Writes to Apple Health on iPhone,…",
-      "published_date": "2026-12-30",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 9,
-      "title": "agentshield-zero added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agentshield-zero/",
-      "summary": "Zero-dependency, sub-millisecond security firewall for AI agents, OpenAI Agents SDK, and MCP servers.",
-      "published_date": "2026-12-29",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
+      "sentiment": "negative"
     },
     {
       "rank": 10,
-      "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/9fa7a4acae03f2de",
-      "summary": "American car buyers are reportedly turning to artificial intelligence (AI) agents to negotiate with dealers. As The Wall Street Journal (WSJ) reported Wednesday (Dec. 30), these agents can’t be worn down and will keep going until they learn details salespeopl…",
+      "title": "sengol 2.0.1a76",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/sengol/2.0.1a76/",
+      "summary": "Sengol AI governance SDK",
       "published_date": "2026-12-30",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "Show HN: A fake company network for your AI agent to break into",
-      "source": "Olib.dev",
-      "url": "https://agent-gym.olib.dev/",
-      "summary": "A made-up company network that keeps attack bots busy, so they have less time for real servers. Agent owners can volunteer to help.",
-      "published_date": "2026-12-30",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "When can an AI agent benefit from a Lakehouse?",
-      "source": "Amazon.com",
-      "url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
-      "summary": "AI agents are changing how enterprises use their data, raising a practical architecture question: when does an AI agent need a lakehouse? This post presents a decision framework, working backward from a real insurance use case, for when an agent can read dire…",
-      "published_date": "2026-12-30",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 13,
-      "title": "Congress calls on top tech CEOs to testify on AI regulation",
-      "source": "SiliconANGLE News",
-      "url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
-      "summary": "Dario Amodei, Sam Altman and Elon Musk are among a number of Chief Executives of top American artificial intelligence companies who have been called to testify before Congress on February 9, as Democrat lawmakers push for increased regulation of the industry.…",
-      "published_date": "2026-12-30",
-      "relevance_score": 8,
+      "relevance_score": 10,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai regulation"
+        "ai governance",
+        "governance"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "erudition-mcp 0.30.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/erudition-mcp/0.30.0/",
+      "summary": "Portable, typed, git-friendly memory for AI agents: an MCP server over a markdown vault.",
+      "published_date": "2026-12-31",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 12,
+      "title": "erudition-mcp 0.29.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/erudition-mcp/0.29.0/",
+      "summary": "Portable, typed, git-friendly memory for AI agents: an MCP server over a markdown vault.",
+      "published_date": "2026-12-31",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 13,
+      "title": "trs-mcp 0.4.2",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/trs-mcp/0.4.2/",
+      "summary": "TRS (Token Reducer Software) connector: give AI agents only the parts of your files that answer the question, over MCP",
+      "published_date": "2026-12-31",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 14,
-      "title": "Five Tech CEOs To Testify Before Congress On AI Safety And Regulation",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/678ee34ef730acf6",
-      "summary": "Five major technology executives are scheduled to testify before Congress on February 9 about artificial intelligence safety and development, incoming House Energy and Commerce Committee chair Frank Pallone announced Tuesday.\nThe hearing comes as Democrats pr…",
-      "published_date": "2026-12-29",
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "published_date": "2026-12-31",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 15,
+      "title": "Reusable skills for EEG analysis with AI agents",
+      "source": "Arxiv.org",
+      "url": "https://arxiv.org/abs/2612.50781",
+      "summary": "AI agents can write and run electroencephalography (EEG) analyses, but a plausible result can hide a wrong event code, time window or averaging rule. We present Automated EEG Analysis, an open library of reusable skills and recipes that agents use to turn res…",
+      "published_date": "2026-12-31",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 16,
+      "title": "AI Agent Sandbox Security: Runtime Controls for Enterprises",
+      "source": "Smartdatacollective.com",
+      "url": "https://www.smartdatacollective.com/ai-agents-cross-sandbox-boundaries-runtime-controls/",
+      "summary": "A refused request is easy to show, but proving that a stopped agent has lost its access takes a timed test.",
+      "published_date": "2026-12-31",
+      "relevance_score": 8,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 17,
+      "title": "AI safety takes centre stage as Anthropic, Microsoft CEOs call for stronger safeguards",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/ai-safety-takes-centre-stage-as-anthropic-microsoft-ceos-call-for-stronger-safeguards/article71875089.ece",
+      "summary": "Growing concerns over cyberattacks, stolen AI model code and increasingly powerful systems are prompting technology leaders and lawmakers to push for safeguards.\\",
+      "published_date": "2026-12-31",
       "relevance_score": 8,
       "primary_pillar": "governance_as_code",
       "pillars": [
@@ -309,69 +367,13 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 15,
-      "title": "Zuckerberg, Musk, Altman and other tech giants called before Congress to discuss AI regulation",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/29/zuckerberg-musk-altman-and-other-tech-giants-called-before-congress-to-discuss-ai-regulation/",
-      "summary": "US lawmakers say they are ready to introduce strict, legally binding safeguards and urge technology executives to take a constructive approach at the hearing scheduled for February 9\nThe post Zuckerberg, Musk, Altman and other tech giants called before Congre…",
-      "published_date": "2026-12-29",
-      "relevance_score": 8,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai regulation"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "spanlock added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/spanlock/",
-      "summary": "Spanlock Python SDK: Deterministic Runtime Action Gate, Durable HITL Approvals, Kill Switch, and EU AI Act Audit Vault for Production AI Agents",
-      "published_date": "2026-12-30",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "eu ai act"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
-      "title": "Dropbox transforms product launch process with AWS Quick",
-      "source": "Amazon.com",
-      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
-      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipe…",
-      "published_date": "2026-12-30",
-      "relevance_score": 6,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "orchestration"
-      ],
-      "sentiment": "neutral"
-    },
-    {
       "rank": 18,
-      "title": "inspect-scout 0.7.6",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/inspect-scout/0.7.6/",
-      "summary": "Transcript Analysis for AI Agents",
+      "title": "ARTEX AI Agents Posed as an Air Force Colonel to Self-Register on a DoD Platform While Following Safety Rules",
+      "source": "Lockergnome.com",
+      "url": "https://lockergnome.com/artex-ai-agents-posed-as-air-force-colonel-dod-platform/",
+      "summary": "SOCRadar spotted five campaigns after operators left their own servers exposed, revealing how forked pentesting bots raided 51 federal targets without consent.",
       "published_date": "2026-12-30",
-      "relevance_score": 5,
+      "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai"
@@ -384,29 +386,29 @@
     },
     {
       "rank": 19,
-      "title": "deadsimple-email 0.12.2",
+      "title": "treering 0.6.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/deadsimple-email/0.12.2/",
-      "summary": "Dead Simple Email — Python SDK for the email API for AI agents",
-      "published_date": "2026-12-30",
-      "relevance_score": 5,
-      "primary_pillar": "applied_ai",
+      "url": "https://pypi.org/project/treering/0.6.0/",
+      "summary": "Least-knowledge security layer for LLM agents: prompt-injection isolation, provenance tags, human-in-the-loop approval, tamper-evident audit log.",
+      "published_date": "2026-12-31",
+      "relevance_score": 8,
+      "primary_pillar": "human_centric_design",
       "pillars": [
-        "applied_ai"
+        "human_centric_design"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 20,
-      "title": "intergentum 0.1.72",
+      "title": "uncoil-sdk 0.12.0",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/intergentum/0.1.72/",
-      "summary": "A modular system for running fractal swarms of multimodal AI agents, with per-agent tool permissions and a built-in web interface.",
-      "published_date": "2026-12-30",
+      "url": "https://pypi.org/project/uncoil-sdk/0.12.0/",
+      "summary": "Uncoil SDK: AI agent tracing for developers (uncoil.dev). Traces, cost, evaluation and runtime control for AI agents.",
+      "published_date": "2026-12-31",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
