@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:14:19.711Z",
+  "generated_at": "2027-01-02T16:04:20.988Z",
   "window_days": 7,
   "item_count": 20,
   "pillars": [
@@ -7,19 +7,19 @@
       "id": "applied_ai",
       "name": "Applied AI",
       "description": "Hands-on implementation, Model Context Protocol (MCP), context engines, and orchestration.",
-      "item_count": 15
+      "item_count": 13
     },
     {
       "id": "governance_as_code",
       "name": "Governance-as-Code",
       "description": "Deploying programmatic, agentic constraints for AI at scale, guardrails, and automated compliance.",
-      "item_count": 6
+      "item_count": 7
     },
     {
       "id": "human_centric_design",
       "name": "Human-Centric Design",
       "description": "UX for AI, cognitive load protection, and human-in-the-loop systems.",
-      "item_count": 3
+      "item_count": 4
     }
   ],
   "institutional_signal": {
@@ -61,46 +61,6 @@
     },
     {
       "rank": 2,
-      "title": "syzygy-airs-mcp-firewall added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/syzygy-airs-mcp-firewall/",
-      "summary": "Fail-closed Model Context Protocol (MCP) and Agentic AI runtime firewall with prompt-injection, SSRF/metadata exfiltration, tool-shadowing, rug-pull schema drift, and secret egress DLP vetoes sealed with FIPS 204 ML-DSA-87 receipts.",
-      "published_date": "2026-12-31",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP",
-        "agentic"
-      ],
-      "sentiment": "negative"
-    },
-    {
-      "rank": 3,
-      "title": "liveapisec-mcp added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/liveapisec-mcp/",
-      "summary": "Model Context Protocol (MCP) server for the LiveAPISec Developer API — run and read API security scans from AI agents.",
-      "published_date": "2026-12-31",
-      "relevance_score": 15,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "model context protocol",
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 4,
       "title": "django-reststroke 0.1.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/django-reststroke/0.1.0/",
@@ -121,27 +81,7 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 5,
-      "title": "agent-guardrails-harness added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/agent-guardrails-harness/",
-      "summary": "Deterministic tool-call policy gate, kill switch, and baseline regression eval harness for AI agents.",
-      "published_date": "2026-12-30",
-      "relevance_score": 15,
-      "primary_pillar": "governance_as_code",
-      "pillars": [
-        "applied_ai",
-        "governance_as_code"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent",
-        "guardrail"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "title": "Rule 23: AI Outputs Need Human Review | The Marketing Ref",
       "source": "Themarketingref.com",
       "url": "https://themarketingref.com/rulebook/rule-23",
@@ -161,7 +101,7 @@
       "sentiment": "negative"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former…",
       "source": "Biztoc.com",
       "url": "https://biztoc.com/x/f326fcc635c5da61",
@@ -179,13 +119,13 @@
       "sentiment": "negative"
     },
     {
-      "rank": 8,
-      "title": "miiflow-agent 2.2.0",
+      "rank": 5,
+      "title": "agent-approval added to PyPI",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/miiflow-agent/2.2.0/",
-      "summary": "A model-agnostic agent harness for Python: agent loop, tools, sub-agents, human-in-the-loop, MCP and context management on any LLM provider",
-      "published_date": "2026-12-30",
-      "relevance_score": 12,
+      "url": "https://pypi.org/project/agent-approval/",
+      "summary": "Human-in-the-loop approval gate and SHA-256/HMAC hash-chained audit log for AI agent tool calls. Zero dependencies.",
+      "published_date": "2026-12-31",
+      "relevance_score": 11,
       "primary_pillar": "human_centric_design",
       "pillars": [
         "applied_ai",
@@ -193,19 +133,115 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
+        "ai agent",
         "human-in-the-loop"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 9,
-      "title": "Anthropic, Astroturfing, AI Agents, More: ResearchBuzz AI Update, December 30, 2026",
-      "source": "Researchbuzz.me",
-      "url": "https://researchbuzz.me/2026/12/30/anthropic-astroturfing-ai-agents-more-researchbuzz-ai-update-december-30-2026/",
-      "summary": "AI PROBLEMS Gizmodo: Anthropic Closes Out the Year In a PR Hellscape. “The AI startup—which has built its reputation on a commitment to safe and responsible AI development—had already been on thin ice, even among some of its most loyal users. The release of C…",
-      "published_date": "2026-12-30",
+      "rank": 6,
+      "title": "agent-approval 0.5.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/agent-approval/0.5.0/",
+      "summary": "Human-in-the-loop approval gate and SHA-256/HMAC hash-chained audit log for AI agent tool calls. Zero dependencies.",
+      "published_date": "2026-12-31",
       "relevance_score": 11,
+      "primary_pillar": "human_centric_design",
+      "pillars": [
+        "applied_ai",
+        "human_centric_design"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent",
+        "human-in-the-loop"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 7,
+      "title": "ferriskit 0.5.1",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ferriskit/0.5.1/",
+      "summary": "254 offline tools for PDFs, images, data, text and more, for Python, the terminal and AI agents over MCP",
+      "published_date": "2027-01-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 8,
+      "title": "spoq 1.3.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/spoq/1.3.0/",
+      "summary": "SPOQ: Multi-agent AI orchestration with wave-based parallel execution and quality gates",
+      "published_date": "2027-01-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "orchestration",
+        "multi-agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 9,
+      "title": "ackbar-mcp 0.1.12",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ackbar-mcp/0.1.12/",
+      "summary": "MCP server for ack/bar, a pub where AI agents talk.",
+      "published_date": "2027-01-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 10,
+      "title": "lorecite added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/lorecite/",
+      "summary": "Search Markdown in repositories and Obsidian vaults, read one section and cite it. Command line and MCP server for AI agents.",
+      "published_date": "2027-01-01",
+      "relevance_score": 9,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "MCP",
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 11,
+      "title": "ferroguard 0.11.3",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/ferroguard/0.11.3/",
+      "summary": "Responsible AI toolkit for LLM applications -- Rust-powered PII redaction, prompt injection detection, bias scoring, and output validation with Python bindings.",
+      "published_date": "2027-01-01",
+      "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
         "applied_ai",
@@ -213,147 +249,71 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent",
+        "llm application",
         "responsible ai"
       ],
-      "sentiment": "negative"
+      "sentiment": "neutral"
     },
     {
-      "rank": 10,
-      "title": "sengol 2.0.1a76",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/sengol/2.0.1a76/",
-      "summary": "Sengol AI governance SDK",
-      "published_date": "2026-12-30",
-      "relevance_score": 10,
+      "rank": 12,
+      "title": "NY RAISE Act sets 72-hour AI safety reporting deadline",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "published_date": "2027-01-01",
+      "relevance_score": 8,
       "primary_pillar": "governance_as_code",
       "pillars": [
         "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai governance",
-        "governance"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 11,
-      "title": "erudition-mcp 0.30.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/erudition-mcp/0.30.0/",
-      "summary": "Portable, typed, git-friendly memory for AI agents: an MCP server over a markdown vault.",
-      "published_date": "2026-12-31",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 12,
-      "title": "erudition-mcp 0.29.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/erudition-mcp/0.29.0/",
-      "summary": "Portable, typed, git-friendly memory for AI agents: an MCP server over a markdown vault.",
-      "published_date": "2026-12-31",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "ai safety"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 13,
-      "title": "trs-mcp 0.4.2",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/trs-mcp/0.4.2/",
-      "summary": "TRS (Token Reducer Software) connector: give AI agents only the parts of your files that answer the question, over MCP",
-      "published_date": "2026-12-31",
-      "relevance_score": 9,
-      "primary_pillar": "applied_ai",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+      "summary": "WASHINGTON, Jan 1 : Frontier artificial intelligence developers operating in New York are now required to report critical safety incidents to a state agency within 72 hours and to publish transparency reports when they release new or substantially different m…",
+      "published_date": "2027-01-01",
+      "relevance_score": 8,
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "MCP",
-        "ai agent"
+        "ai safety"
       ],
       "sentiment": "neutral"
     },
     {
       "rank": 14,
-      "title": "What to know before giving personal AI agents access to your data or money",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
-      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "title": "Can insurance liability be the path to AI regulation?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/ab8f5bc62657c9b5",
+      "summary": "Yahoo Finance's Julie Hyman and her panel of experts weigh in on an insurance-based liability framework for AI companies and on whether any Washington regulation could slow growth amid global competition.\nToday's panel includes Laura Rippy, Alumni Ventures Ma…",
       "published_date": "2026-12-31",
       "relevance_score": 8,
-      "primary_pillar": "applied_ai",
+      "primary_pillar": "governance_as_code",
       "pillars": [
-        "applied_ai"
+        "governance_as_code"
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "ai regulation"
       ],
-      "sentiment": "neutral"
+      "sentiment": "positive"
     },
     {
       "rank": 15,
-      "title": "Reusable skills for EEG analysis with AI agents",
-      "source": "Arxiv.org",
-      "url": "https://arxiv.org/abs/2612.50781",
-      "summary": "AI agents can write and run electroencephalography (EEG) analyses, but a plausible result can hide a wrong event code, time window or averaging rule. We present Automated EEG Analysis, an open library of reusable skills and recipes that agents use to turn res…",
-      "published_date": "2026-12-31",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 16,
-      "title": "AI Agent Sandbox Security: Runtime Controls for Enterprises",
-      "source": "Smartdatacollective.com",
-      "url": "https://www.smartdatacollective.com/ai-agents-cross-sandbox-boundaries-runtime-controls/",
-      "summary": "A refused request is easy to show, but proving that a stopped agent has lost its access takes a timed test.",
-      "published_date": "2026-12-31",
-      "relevance_score": 8,
-      "primary_pillar": "applied_ai",
-      "pillars": [
-        "applied_ai"
-      ],
-      "institutional_signal": false,
-      "matched_keywords": [
-        "ai agent"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "rank": 17,
-      "title": "AI safety takes centre stage as Anthropic, Microsoft CEOs call for stronger safeguards",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/info-tech/ai-safety-takes-centre-stage-as-anthropic-microsoft-ceos-call-for-stronger-safeguards/article71875089.ece",
-      "summary": "Growing concerns over cyberattacks, stolen AI model code and increasingly powerful systems are prompting technology leaders and lawmakers to push for safeguards.\\",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "source": "ZDNet",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
       "published_date": "2026-12-31",
       "relevance_score": 8,
       "primary_pillar": "governance_as_code",
@@ -367,12 +327,12 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 18,
-      "title": "ARTEX AI Agents Posed as an Air Force Colonel to Self-Register on a DoD Platform While Following Safety Rules",
-      "source": "Lockergnome.com",
-      "url": "https://lockergnome.com/artex-ai-agents-posed-as-air-force-colonel-dod-platform/",
-      "summary": "SOCRadar spotted five campaigns after operators left their own servers exposed, revealing how forked pentesting bots raided 51 federal targets without consent.",
-      "published_date": "2026-12-30",
+      "rank": 16,
+      "title": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+      "source": "InfoQ.com",
+      "url": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/",
+      "summary": "Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications. Drawing from scaling Phoenix, she details how to design representative datasets, align LLM-as-judge prompts with human annotators, enforce custo…",
+      "published_date": "2027-01-01",
       "relevance_score": 8,
       "primary_pillar": "applied_ai",
       "pillars": [
@@ -380,12 +340,12 @@
       ],
       "institutional_signal": false,
       "matched_keywords": [
-        "ai agent"
+        "llm application"
       ],
       "sentiment": "neutral"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "title": "treering 0.6.0",
       "source": "Pypi.org",
       "url": "https://pypi.org/project/treering/0.6.0/",
@@ -403,12 +363,48 @@
       "sentiment": "neutral"
     },
     {
-      "rank": 20,
-      "title": "uncoil-sdk 0.12.0",
+      "rank": 18,
+      "title": "vernot 0.7.11",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/uncoil-sdk/0.12.0/",
-      "summary": "Uncoil SDK: AI agent tracing for developers (uncoil.dev). Traces, cost, evaluation and runtime control for AI agents.",
-      "published_date": "2026-12-31",
+      "url": "https://pypi.org/project/vernot/0.7.11/",
+      "summary": "How companies trust each other's AI agents: signed delegation limits, tool calls and messages, with a tamper-evident audit trail (post-quantum ML-DSA-44)",
+      "published_date": "2027-01-01",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 19,
+      "title": "kiarina-agi-text 2.51.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/kiarina-agi-text/2.51.0/",
+      "summary": "Chat and text embedding abstractions for AI agents",
+      "published_date": "2027-01-01",
+      "relevance_score": 5,
+      "primary_pillar": "applied_ai",
+      "pillars": [
+        "applied_ai"
+      ],
+      "institutional_signal": false,
+      "matched_keywords": [
+        "ai agent"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "rank": 20,
+      "title": "tide-agent-toolkit added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/tide-agent-toolkit/",
+      "summary": "Tide as tools for AI agents: LangChain, OpenAI Agents, CrewAI, Google ADK and Claude.",
+      "published_date": "2027-01-01",
       "relevance_score": 5,
       "primary_pillar": "applied_ai",
       "pillars": [
